@@ -1,0 +1,1372 @@
+<!doctype html>
+<html lang="bn" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NiyogRadar — সরকারি চাকরির Circular, Deadline ও Exam Date</title>
+<meta name="description" content="NiyogRadar: Bangladesh government job circulars with deadline, fee, grade and official source links. Track your applications from Saved to Result.">
+<link rel="icon" href="data:,">
+<script>
+(function(){try{var t=localStorage.getItem('nr-theme');if(!t)t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);var l=localStorage.getItem('nr-lang');if(l)document.documentElement.lang=l;}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f2f5f2;--surface:#fff;--surface2:#eaf1ec;--text:#14231a;--dim:#51645a;--border:#d8e3da;--accent:#0b5d34;--accent2:#128a4c;--on-accent:#fff;--accent-soft:#e2efe6;--info:#1e6aa8;--info-soft:#e8f1f9;--amber:#b96a00;--amber-soft:#fdf3e3;--danger:#b91c1c;--danger-soft:#fdeeee;--shadow:0 2px 10px rgba(11,60,35,.07);--shadow-lg:0 16px 38px rgba(11,60,35,.18)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c120e;--surface:#151e17;--surface2:#1c2820;--text:#e8f0e9;--dim:#9db3a4;--border:#2a3a2f;--accent:#2f9e63;--accent2:#3cb878;--on-accent:#08130c;--accent-soft:#1a2f21;--info:#7ab5e6;--info-soft:#16283a;--amber:#e8a33d;--amber-soft:#2c2110;--danger:#f07676;--danger-soft:#331616;--shadow:0 2px 10px rgba(0,0,0,.35);--shadow-lg:0 16px 38px rgba(0,0,0,.5)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:#f2c94c;color:#14231a}
+:focus-visible{outline:3px solid rgba(242,201,76,.8);outline-offset:2px;border-radius:8px}
+a{color:var(--accent)}button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.topbar{display:flex;align-items:center;gap:14px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:1.35rem;letter-spacing:-.02em;white-space:nowrap}
+.brand .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--accent2),var(--accent));display:grid;place-items:center;color:#fff;flex:none}
+.brand b{color:var(--accent)}:root[data-theme="dark"] .brand b{color:var(--accent2)}
+nav.tabs{display:flex;gap:2px;margin-left:8px;flex:1;overflow:hidden}
+nav.tabs button{border:0;background:none;color:var(--dim);font-weight:600;font-size:.95rem;padding:10px 11px;border-radius:10px;white-space:nowrap;min-height:40px}
+nav.tabs button:hover{color:var(--text);background:var(--surface2)}
+nav.tabs button.on{color:var(--accent);background:var(--accent-soft)}
+:root[data-theme="dark"] nav.tabs button.on{color:var(--accent2)}
+.top-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.pillbtn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 14px;font-weight:600;font-size:.9rem;min-height:38px;display:inline-flex;align-items:center;gap:6px}
+.pillbtn:hover{border-color:var(--accent)}
+.pillbtn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.iconbtn{width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--text);display:grid;place-items:center;font-size:1rem}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:700;font-size:.95rem;flex:none}
+.hero{background:linear-gradient(135deg,#073d22,#0b5d34 55%,#128a4c);color:#fff;padding:38px 0 34px;text-align:center}
+.hero h1{margin:0 auto 8px;font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2;letter-spacing:-.01em;max-width:820px}
+.hero p{margin:0 auto;opacity:.92;max-width:700px;font-size:1.02rem}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:10px;margin:20px auto 0;max-width:820px}
+.stat{flex:1 1 140px;max-width:196px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:12px 16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:78px}
+.stat b{display:block;font-size:1.45rem;line-height:1.15}
+.stat span{font-size:.85rem;opacity:.9}
+.searchbar{margin:22px auto 0;display:flex;gap:10px;flex-wrap:wrap;width:min(820px,100%)}
+.searchbar .box{position:relative;flex:1;min-width:min(240px,100%);display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#fff,#f3faf5);color:#14231a;border:1px solid rgba(255,255,255,.7);border-radius:18px;padding:7px 10px 7px 8px;min-height:62px;overflow:hidden;box-shadow:0 18px 42px rgba(2,32,18,.34),inset 0 1px 0 #fff;transition:transform .32s cubic-bezier(.22,1,.36,1),box-shadow .32s ease}
+.searchbar .box::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 32%,rgba(18,138,76,.13) 50%,transparent 68%);transform:translateX(-130%);transition:transform .75s ease;pointer-events:none}
+.searchbar .box::after{content:"";position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .3s ease;pointer-events:none}
+@media(hover:hover){.searchbar .box:hover{transform:translateY(-2px);box-shadow:0 24px 50px rgba(2,32,18,.4),inset 0 1px 0 #fff}.searchbar .box:hover::before{transform:translateX(130%)}}
+.searchbar .box:focus-within{transform:translateY(-2px) scale(1.008);box-shadow:0 24px 52px rgba(2,32,18,.42),0 0 0 4px rgba(242,201,76,.5)}
+.searchbar .box:focus-within::before{transform:translateX(130%)}
+.searchbar .box:focus-within::after{box-shadow:inset 0 0 0 1.5px #e8b93c}
+.search-ic{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,#16a35c,#0b5d34);color:#fff;display:grid;place-items:center;flex:none;box-shadow:0 9px 20px rgba(11,93,52,.38),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .38s cubic-bezier(.34,1.56,.64,1)}
+.searchbar .box:focus-within .search-ic{transform:scale(1.07) rotate(-7deg)}
+.searchbar input{flex:1;border:0;outline:0;font:inherit;font-size:1.06rem;font-weight:500;background:none;min-width:0;color:#14231a;position:relative;z-index:1}
+.searchbar input::placeholder{color:#7d9184}
+.searchbar input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.search-clear{position:relative;z-index:1;width:36px;height:36px;border-radius:50%;border:0;background:#e2efe6;color:#0b5d34;font-size:1.15rem;line-height:1;display:none;place-items:center;flex:none;transition:background .2s ease,transform .2s ease}
+.search-clear.show{display:grid;animation:clearPop .32s cubic-bezier(.34,1.56,.64,1)}
+@keyframes clearPop{from{opacity:0;transform:scale(.5) rotate(-50deg)}to{opacity:1;transform:none}}
+.search-clear:hover{background:#cfe6d7}
+.search-kbd{position:relative;z-index:1;flex:none;border:1px solid #d8e3da;border-bottom-width:2.5px;border-radius:8px;background:#fff;color:#7d9184;font-family:inherit;font-size:.85rem;font-weight:700;padding:2px 9px;transition:opacity .2s ease}
+.searchbar .box:focus-within .search-kbd,.searchbar .box.has-text .search-kbd{opacity:0}
+@media(max-width:640px){.search-kbd{display:none}.searchbar .box{min-height:58px}.search-ic{width:42px;height:42px}.stats{display:grid;grid-template-columns:1fr 1fr}.stat{max-width:none;min-width:0;padding-inline:8px}.home-toolbar select{max-width:100%}}
+main{padding:22px 0 90px}
+.pagehead h2{margin:0 0 4px;font-size:1.55rem}
+.pagehead p{margin:0 0 16px;color:var(--dim);max-width:720px}
+.home-head{text-align:center}
+.home-head p{margin-inline:auto}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.home-chips{justify-content:center}
+.chip{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--border);background:var(--surface);color:var(--dim);border-radius:999px;padding:10px 18px;font-weight:600;font-size:.97rem;min-height:44px;transition:transform .26s cubic-bezier(.22,1,.36,1),color .25s ease,border-color .25s ease,box-shadow .26s ease}
+.chip::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(120deg,var(--accent-soft),color-mix(in srgb,var(--accent2) 22%,var(--surface)));transform:translateY(102%);transition:transform .34s cubic-bezier(.22,1,.36,1)}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:var(--accent2);flex:none;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.chip[data-chip="open"] .dot{background:#18a058;animation:dotPulse 1.9s ease-out infinite}
+.chip[data-chip="closing"] .dot{background:#e07b00;animation:dotPulseAmber 1.9s ease-out infinite}
+.chip[data-chip="fee"] .dot{background:#d9a400}
+@keyframes dotPulse{0%{box-shadow:0 0 0 0 rgba(24,160,88,.45)}70%{box-shadow:0 0 0 7px rgba(24,160,88,0)}100%{box-shadow:0 0 0 0 rgba(24,160,88,0)}}
+@keyframes dotPulseAmber{0%{box-shadow:0 0 0 0 rgba(224,123,0,.45)}70%{box-shadow:0 0 0 7px rgba(224,123,0,0)}100%{box-shadow:0 0 0 0 rgba(224,123,0,0)}}
+.chip .chip-n{background:var(--surface2);color:var(--dim);border-radius:999px;padding:1px 9px;font-size:.82rem;font-weight:700;line-height:1.5;transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .25s ease,color .25s ease}
+@media(hover:hover){
+ .chip:hover{transform:translateY(-3px);color:var(--accent);border-color:var(--accent2);box-shadow:0 12px 24px rgba(11,93,52,.18)}
+ .chip:hover::before{transform:none}
+ .chip:hover .dot{transform:scale(1.45)}
+ .chip:hover .chip-n{transform:scale(1.12);background:var(--surface);color:var(--accent)}
+ :root[data-theme="dark"] .chip:hover{color:var(--accent2)}
+}
+.chip:active{transform:translateY(-1px) scale(.96)}
+.chip:focus-visible{outline:3px solid rgba(242,201,76,.75);outline-offset:2px}
+.chip.on{background:linear-gradient(135deg,var(--accent2),var(--accent));border-color:transparent;color:var(--on-accent);transform:translateY(-1px);box-shadow:0 12px 26px rgba(11,93,52,.34)}
+.chip.on::before{display:none}
+.chip.on .dot{background:#f2c94c;animation:none;box-shadow:0 0 0 3px rgba(242,201,76,.3)}
+.chip.on .chip-n{background:rgba(255,255,255,.24);color:inherit}
+@media(hover:hover){.chip.on:hover{color:var(--on-accent);transform:translateY(-3px);box-shadow:0 16px 32px rgba(11,93,52,.4)}.chip.on:hover .chip-n{background:rgba(255,255,255,.34);color:inherit}}
+.toolbar select,.toolbar .btn{transition:transform .24s cubic-bezier(.22,1,.36,1),border-color .24s ease,box-shadow .24s ease}
+@media(hover:hover){.toolbar select:hover,.toolbar .btn:hover{transform:translateY(-2px);border-color:var(--accent2);box-shadow:0 9px 20px rgba(11,93,52,.15)}}
+.toolbar select:focus,.field select:focus,.field input:focus{outline:0;border-color:var(--accent2);box-shadow:0 0 0 3.5px rgba(242,201,76,.45)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.home-toolbar{justify-content:center;text-align:center}
+.home-toolbar .spacer{display:none}
+.home-toolbar #resultCount{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:9px 14px;min-height:44px;display:inline-flex;align-items:center}
+.toolbar select,.field select,.field input{font:inherit;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:11px;padding:10px 12px;min-height:44px}
+.filters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:stretch;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
+.filter-clear{grid-column:1/-1;display:flex;justify-content:center}
+.field{display:flex;flex-direction:column;min-width:0}.field label{display:block;font-size:.85rem;font-weight:600;color:var(--dim);margin-bottom:6px;line-height:1.35}.field select,.field input{margin-top:auto}
+.field select,.field input{width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px;margin-top:18px;align-items:stretch}
+.card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow);min-width:0;height:100%;text-align:left;transition:transform .25s ease,box-shadow .25s ease}
+@supports (grid-template-rows:subgrid){.card{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:12px;align-content:start}}
+.card>.fee-chip{margin-top:auto}
+@supports (grid-template-rows:subgrid){.card>.fee-chip{margin-top:0;align-self:start}}
+.card::before{content:"";position:absolute;inset:-1px;border-radius:19px;padding:1.5px;background:linear-gradient(120deg,var(--accent2),#f2c94c,var(--accent),#2f9e63);background-size:220% 220%;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .25s ease;pointer-events:none;z-index:1}
+.card::after{content:"";position:absolute;inset:0;border-radius:18px;background:radial-gradient(420px 200px at 20% 0%,color-mix(in srgb,var(--accent2) 16%,transparent),transparent 70%);opacity:0;transition:opacity .25s ease;pointer-events:none}
+@media(hover:hover){.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}.card:hover::before,.card:hover::after{opacity:1}}
+.card>*{position:relative;z-index:2}
+.card-top{display:flex;gap:12px;align-items:flex-start;width:100%;min-width:0}.card-top>div{flex:1;min-width:0}
+.logo{width:52px;height:52px;border-radius:50%;object-fit:contain;background:#fff;border:1px solid var(--border);padding:4px;flex:none}
+.logo-fallback{width:52px;height:52px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:1.25rem;flex:none;border:1px solid var(--border)}
+.org{font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.post{color:var(--dim);line-height:1.45;overflow-wrap:anywhere}
+.card .org{font-size:1.03rem;min-height:2.7em}
+.card .post{font-size:.95rem;min-height:2.9em;margin-top:2px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start;align-content:flex-start;width:100%}.card .badges{min-height:28px}
+.badge{display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:999px;padding:4px 10px;min-height:28px;line-height:1.3;text-align:center;font-size:.8rem;font-weight:600;background:var(--surface2);color:var(--dim);border:1px solid var(--border);max-width:100%;overflow-wrap:anywhere}
+.badge.green{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.badge.amber{background:var(--amber-soft);color:var(--amber);border-color:var(--amber)}
+.badge.red{background:var(--danger);color:#fff;border-color:var(--danger)}
+.badge.info{background:var(--info-soft);color:var(--info);border-color:transparent}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;align-items:start;align-content:start}
+.meta>div{background:var(--surface2);border:1px solid var(--border);border-radius:11px;padding:8px 11px;min-height:58px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.meta>div:only-child,.meta>div:nth-child(3):last-child{grid-column:1/-1}
+.meta span{display:block;color:var(--dim);font-size:.78rem;font-weight:600;line-height:1.35}
+.meta b{display:block;font-weight:700;font-size:.96rem;line-height:1.4;overflow-wrap:anywhere}
+.fee-chip{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;background:var(--accent-soft);color:var(--accent);border:1.5px solid var(--accent);border-radius:12px;padding:10px 14px;min-height:52px;font-weight:700;font-size:1.08rem;line-height:1.35;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+:root[data-theme="dark"] .fee-chip{color:var(--accent2)}
+.fee-chip.unknown{background:var(--amber-soft);color:var(--amber);border-color:var(--amber);border-style:dashed}
+.card-actions{display:flex;gap:8px;width:100%;align-items:stretch}
+.btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:12px;padding:11px 14px;font-weight:600;min-height:46px;line-height:1.3;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font-size:.97rem}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{background:var(--accent2)}
+.btn.grow{flex:1}
+.btn.small{min-height:44px;padding:9px 12px;font-size:.92rem}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.card-sub{display:flex;gap:8px;width:100%;align-items:stretch}
+.card-sub .btn,.card-actions .btn{flex:1 1 0;min-width:0}
+.empty{background:var(--surface);border:1px dashed var(--border);border-radius:18px;padding:36px 22px;text-align:center;color:var(--dim);margin-top:16px}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;box-shadow:var(--shadow);margin-bottom:16px}
+.panel h3{margin:0 0 10px;font-size:1.15rem;line-height:1.35}
+.panel p{color:var(--dim);line-height:1.6}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.spacer{flex:1}
+.total{font-size:1.6rem;font-weight:700;color:var(--accent)}
+:root[data-theme="dark"] .total{color:var(--accent2)}
+.listrow{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--border)}
+.listrow:last-child{border-bottom:0}
+.stepper{display:flex;flex-wrap:wrap;gap:0;margin:12px 0 4px}
+.step{flex:1;min-width:74px;text-align:center;position:relative;padding-top:20px;font-size:.78rem;color:var(--dim);font-weight:600}
+.step::before{content:"";position:absolute;top:6px;left:0;right:0;height:3px;background:var(--border)}
+.step::after{content:"";position:absolute;top:1px;left:50%;transform:translateX(-50%);width:13px;height:13px;border-radius:50%;background:var(--surface);border:3px solid var(--border);z-index:1}
+.step.done{color:var(--accent)} .step.done::before{background:var(--accent)} .step.done::after{background:var(--accent);border-color:var(--accent)}
+.step.now{color:var(--text)} .step.now::after{border-color:var(--accent);background:#f2c94c}
+.timeline-item{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--border)}
+.timeline-item:last-child{border-bottom:0}
+.datebox{flex:none;width:76px;min-height:78px;text-align:center;background:var(--accent-soft);border:1px solid var(--border);border-radius:14px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.datebox b{display:block;font-size:1.3rem;line-height:1.1;color:var(--accent)}
+:root[data-theme="dark"] .datebox b{color:var(--accent2)}
+.datebox span{font-size:.8rem;color:var(--dim);font-weight:600}
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0;align-items:stretch}
+.guide .g{background:var(--surface2);border:1px solid var(--border);border-radius:14px;padding:16px;height:100%}
+.guide .g b{display:block;margin-bottom:6px;line-height:1.4}
+.guide .g p{margin:0;font-size:.92rem;line-height:1.6}
+.orggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;align-items:stretch}
+.orgcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:flex-start;box-shadow:var(--shadow);min-width:0;height:100%}.orgcard>div{flex:1;min-width:0;display:flex;flex-direction:column;align-self:stretch}.orgcard>div>a{margin-top:auto;padding-top:8px}
+.modal-back{position:fixed;inset:0;background:rgba(5,20,12,.55);z-index:100;display:flex;align-items:flex-end;justify-content:center;padding:0}
+.modal{background:var(--surface);color:var(--text);width:100%;max-width:760px;max-height:92dvh;overflow:auto;border-radius:22px 22px 0 0;padding:24px;animation:up .28s ease}
+@keyframes up{from{transform:translateY(26px);opacity:.4}to{transform:none;opacity:1}}
+@media(min-width:760px){.modal-back{align-items:center;padding:22px}.modal{border-radius:22px}}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:10px;margin:16px 0;align-items:stretch}
+.kv div{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:12px;height:100%;min-width:0}
+.kv span{display:block;font-size:.82rem;color:var(--dim);font-weight:600;line-height:1.35;margin-bottom:3px}
+.kv b{display:block;line-height:1.45;overflow-wrap:anywhere}
+.linklist{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+ol.steps{margin:8px 0;padding-left:22px;color:var(--dim)} ol.steps li{margin:4px 0}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(86px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:#10241a;color:#fff;border-radius:999px;padding:12px 20px;font-weight:600;z-index:200;box-shadow:var(--shadow-lg);max-width:92vw;text-align:center}
+.bottomnav{display:none}
+footer{border-top:1px solid var(--border);padding:28px 0 110px;color:var(--dim);font-size:.92rem;line-height:1.7;background:var(--surface)}#foot{max-width:880px}
+pre.rules{background:#0d1a12;color:#c9ecd6;border-radius:14px;padding:16px;overflow:auto;font-size:.82rem;line-height:1.5}
+.authgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{background:var(--info-soft);border-radius:12px;padding:12px 14px;color:var(--text);font-size:.94rem}
+.warn{background:var(--amber-soft)}
+/* ---------- basket ---------- */
+.basket-head{text-align:center}
+.basket-head p{margin-inline:auto}
+.basket-layout{display:grid;grid-template-columns:minmax(0,1fr) 364px;gap:18px;align-items:start}
+.basket-items{min-width:0;display:flex;flex-direction:column;gap:14px}
+.basket-listhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:2px 2px 0}
+.basket-listhead h3{margin:0;font-size:1.12rem}
+.basket-listhead span{color:var(--dim);font-size:.9rem;font-weight:600}
+.basket-alert{margin:0;display:flex;gap:10px;align-items:flex-start;line-height:1.55}
+.basket-alert.danger{background:var(--danger-soft)}
+.basket-item{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;box-shadow:var(--shadow);min-width:0}
+.bi-top{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:start}
+.bi-main{min-width:0}
+.bi-main .org{font-size:1.05rem}
+.bi-main .post{margin-top:2px}
+.bi-main .badges{margin-top:8px}
+.bi-fee{min-width:132px;max-width:190px;text-align:right;background:var(--accent-soft);border:1.5px solid var(--accent);border-radius:14px;padding:10px 14px;text-decoration:none}
+.bi-fee b{display:block;font-size:1.28rem;line-height:1.25;color:var(--accent);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+:root[data-theme="dark"] .bi-fee b{color:var(--accent2)}
+.bi-fee span{display:block;color:var(--dim);font-size:.82rem;font-weight:600;line-height:1.4;margin-top:2px;overflow-wrap:anywhere}
+.bi-fee.unknown{background:var(--amber-soft);border-color:var(--amber);border-style:dashed}
+.bi-fee.unknown b{color:var(--amber);font-size:1.02rem}
+.bi-meta{grid-template-columns:repeat(4,1fr);margin-top:14px}
+.bi-method{margin-top:12px;color:var(--dim);line-height:1.55;overflow-wrap:anywhere}
+.bi-method b{color:var(--text)}
+.bi-pay{margin-top:8px;border-top:1px solid var(--border)}
+.bi-pay summary{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:600;cursor:pointer;min-height:46px;padding:6px 0;list-style:none}
+.bi-pay summary::-webkit-details-marker{display:none}
+.bi-pay .chev{flex:none;width:26px;height:26px;border-radius:50%;background:var(--surface2);border:1px solid var(--border);display:grid;place-items:center;font-size:.8rem;transition:transform .25s ease}
+.bi-pay[open ] .chev{transform:rotate(180deg)}
+.bi-pay ol.steps{margin:2px 0 10px}
+.bi-actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
+.bi-actions .btn{width:100%;min-width:0}
+.btn.danger-ghost{color:var(--danger)}
+.btn.danger-ghost:hover{border-color:var(--danger);background:var(--danger-soft)}
+.btn.danger-solid{background:var(--danger);border-color:var(--danger);color:#fff}
+.basket-summary{position:sticky;top:82px;margin:0}
+.bs-head{display:flex;align-items:center;gap:11px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.bs-ic{width:42px;height:42px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
+:root[data-theme="dark"] .bs-ic{color:var(--accent2)}
+.bs-head h3{margin:0}
+.bs-head p{margin:0;font-size:.9rem}
+.bs-rows{margin:6px 0 0}
+.bs-rows>div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--border)}
+.bs-rows dt{color:var(--dim);font-weight:600;min-width:0}
+.bs-rows dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.bs-rows dd.amber{color:var(--amber)}
+.bs-rows dd.red{color:var(--danger)}
+.bs-bar{height:8px;border-radius:999px;background:var(--surface2);border:1px solid var(--border);overflow:hidden;margin-top:12px}
+.bs-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:999px}
+.bs-total{margin-top:16px;background:var(--accent-soft);border:1.5px solid var(--accent);border-radius:16px;padding:16px;text-align:center}
+.bs-total span{display:block;color:var(--dim);font-weight:700;font-size:.92rem}
+.bs-total b{display:block;font-size:2.05rem;line-height:1.2;color:var(--accent);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+:root[data-theme="dark"] .bs-total b{color:var(--accent2)}
+.bs-total b.amber{color:var(--amber);font-size:1.35rem}
+.bs-total small{display:block;color:var(--amber);font-weight:700;line-height:1.45;margin-top:2px}
+.basket-summary .note{margin:14px 0 0}
+.bs-actions{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.bs-actions .btn{width:100%}
+.basket-empty{text-align:center;padding:48px 22px}
+.basket-empty .bs-ic{width:72px;height:72px;border-radius:22px;margin:0 auto 16px}
+.basket-empty h3{margin:0 0 8px;font-size:1.25rem}
+.basket-empty p{margin:0 auto 20px;max-width:520px}
+.basket-stickybar{display:none}
+@media(max-width:900px){
+ .basket-layout{grid-template-columns:1fr}
+ .basket-summary{position:static}
+ .bi-meta{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+ .basket-item{padding:16px}
+ .bi-top{grid-template-columns:52px minmax(0,1fr)}
+ .bi-fee{grid-column:1/-1;max-width:none;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left}
+ .bi-fee span{margin-top:0;text-align:right}
+ .bi-actions .btn{padding-inline:6px;font-size:.92rem}
+ .basket-layout{margin-bottom:74px}
+ .basket-stickybar{display:flex;align-items:center;gap:12px;position:fixed;left:10px;right:10px;bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;background:color-mix(in srgb,var(--surface) 97%,transparent);backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:16px;padding:10px 12px;box-shadow:var(--shadow-lg)}
+ .basket-stickybar .bsb-total{min-width:0;flex:1}
+ .basket-stickybar .bsb-total span{display:block;color:var(--dim);font-size:.78rem;font-weight:700;line-height:1.3}
+ .basket-stickybar .bsb-total b{display:block;font-size:1.25rem;line-height:1.25;color:var(--accent);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ :root[data-theme="dark"] .basket-stickybar .bsb-total b{color:var(--accent2)}
+ .basket-stickybar .bsb-total b.amber{color:var(--amber);font-size:1rem}
+ .basket-stickybar .btn{flex:none}
+}
+/* ---------- tracking ---------- */
+.trk-head{text-align:center}.trk-head p{margin-inline:auto}
+.trk-sync{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+.trk-sync .bs-ic{width:40px;height:40px}
+.trk-sync p{margin:0;flex:1;min-width:min(260px,100%);line-height:1.55}
+.trk-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.trk-stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px 12px;text-align:center;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:96px;min-width:0}
+.trk-stat b{display:block;font-size:1.55rem;line-height:1.2;color:var(--accent);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+:root[data-theme="dark"] .trk-stat b{color:var(--accent2)}
+.trk-stat b.amber{color:var(--amber)}
+.trk-stat span{display:block;color:var(--dim);font-weight:600;font-size:.88rem;line-height:1.4;margin-top:3px}
+.trk-overview{margin-bottom:16px}
+.trk-overview .row h3{margin:0}
+.trk-dist{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.trk-dist .badge{min-height:32px;padding:5px 12px;font-size:.86rem}
+.trk-dist .badge b{font-variant-numeric:tabular-nums}
+.trk-bar-row{display:flex;align-items:center;gap:12px;margin-top:14px}
+.trk-bar-row .bs-bar{flex:1;margin-top:0}
+.trk-bar-row b{font-variant-numeric:tabular-nums;color:var(--accent)}
+:root[data-theme="dark"] .trk-bar-row b{color:var(--accent2)}
+.trk-filters{justify-content:center;margin:4px 0 16px}
+.trk-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;box-shadow:var(--shadow);margin-bottom:14px;min-width:0}
+.trk-top{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:start}
+.trk-top .org{font-size:1.05rem}
+.trk-top .post{margin-top:2px}
+.trk-top .badges{margin-top:8px}
+.trk-status-pill{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:7px 14px;font-weight:700;font-size:.9rem;line-height:1.3;text-align:center;max-width:190px}
+.trk-progress-row{display:flex;align-items:center;gap:12px;margin-top:16px}
+.trk-progress-row .bs-bar{flex:1;margin-top:0}
+.trk-progress-row span{color:var(--dim);font-weight:700;font-size:.88rem;white-space:nowrap}
+.trk-progress-row b{color:var(--accent);font-variant-numeric:tabular-nums}
+:root[data-theme="dark"] .trk-progress-row b{color:var(--accent2)}
+.trk-stepper{display:grid;grid-template-columns:repeat(7,1fr);margin:16px 0 2px}
+.trk-step{position:relative;text-align:center;padding:26px 2px 0;font-size:.76rem;line-height:1.35;color:var(--dim);font-weight:600;overflow-wrap:anywhere;min-width:0}
+.trk-step::before{content:"";position:absolute;top:9px;left:-50%;width:100%;height:3px;border-radius:999px;background:var(--border)}
+.trk-step:first-child::before{display:none}
+.trk-step::after{content:"";position:absolute;top:1px;left:50%;transform:translateX(-50%);width:19px;height:19px;border-radius:50%;background:var(--surface);border:3px solid var(--border);z-index:1;display:grid;place-items:center;font-size:.62rem;font-weight:700;line-height:1;color:#fff}
+.trk-step.done{color:var(--accent)}
+:root[data-theme="dark"] .trk-step.done{color:var(--accent2)}
+.trk-step.done::before{background:var(--accent2)}
+.trk-step.done::after{content:"✓";background:var(--accent);border-color:var(--accent)}
+.trk-step.now{color:var(--text);font-weight:700}
+.trk-step.now::after{content:"";background:#f2c94c;border-color:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
+.trk-guide{display:flex;gap:12px;align-items:flex-start;background:var(--accent-soft);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-top:16px;line-height:1.6}
+.trk-guide .bs-ic{width:38px;height:38px;border-radius:11px;background:var(--surface)}
+.trk-guide b{display:block;line-height:1.4}
+.trk-guide p{margin:2px 0 0;color:var(--dim)}
+.trk-guide p b{display:inline;color:var(--text)}
+.trk-actions{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:8px;margin-top:14px;align-items:end}
+.trk-actions .field label{margin-bottom:5px}
+.trk-actions .btn{width:100%;min-width:0;min-height:46px}
+.trk-empty{text-align:center;padding:48px 22px}
+.trk-empty .bs-ic{width:72px;height:72px;border-radius:22px;margin:0 auto 16px}
+.trk-empty h3{margin:0 0 8px;font-size:1.25rem}
+.trk-empty p{margin:0 auto 20px;max-width:520px;color:var(--dim)}
+/* ---------- timeline ---------- */
+.tl-head{text-align:center}.tl-head p{margin-inline:auto}
+.tl-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.tl-toolbar{display:flex;flex-direction:column;align-items:center;gap:12px;margin:4px 0 18px}
+.tl-filters{justify-content:center;margin:0}
+.tl-orgrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;width:100%}
+.tl-orgrow label{font-weight:700;color:var(--dim)}
+.tl-orgrow select{font:inherit;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:12px;padding:10px 12px;min-height:46px;max-width:min(420px,100%);flex:1 1 240px}
+.tl-orgrow select:focus{outline:0;border-color:var(--accent2);box-shadow:0 0 0 3.5px rgba(242,201,76,.45)}
+.tl-guide{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 2px;align-items:stretch}
+.tl-guide .g{background:var(--surface2);border:1px solid var(--border);border-radius:16px;padding:18px;height:100%;text-align:center;display:flex;flex-direction:column;align-items:center}
+.tl-guide .g .bs-ic{width:46px;height:46px;border-radius:14px;background:var(--surface);margin-bottom:10px;font-size:1.25rem}
+.tl-guide .g b{display:block;line-height:1.4;margin-bottom:6px}
+.tl-guide .g p{margin:0;font-size:.93rem;line-height:1.6}
+.tl-section{padding:22px}
+.tl-sec-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--border);margin-bottom:6px}
+.tl-sec-head .bs-ic{width:44px;height:44px}
+.tl-sec-head h3{margin:0;flex:1;min-width:min(220px,100%)}
+.tl-count{background:var(--accent);color:var(--on-accent);border-radius:999px;padding:5px 14px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl-month{display:flex;align-items:center;gap:12px;margin:18px 0 4px;color:var(--dim);font-weight:700;font-size:.95rem}
+.tl-month::after{content:"";flex:1;height:1px;background:var(--border)}
+.tl-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--border);align-items:start}
+.tl-row:last-child{border-bottom:0;padding-bottom:4px}
+.tl-date{width:84px;min-height:92px;text-align:center;background:var(--accent-soft);border:1.5px solid var(--accent);border-radius:16px;padding:12px 4px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+.tl-date b{display:block;font-size:1.65rem;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+:root[data-theme="dark"] .tl-date b{color:var(--accent2)}
+.tl-date span{display:block;font-size:.82rem;color:var(--dim);font-weight:700;line-height:1.35}
+.tl-date small{display:block;margin-top:6px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:2px 8px;font-size:.74rem;font-weight:700;line-height:1.4;color:var(--dim)}
+.tl-date.amber{background:var(--amber-soft);border-color:var(--amber)}
+.tl-date.amber b{color:var(--amber)}
+.tl-date.red{background:var(--danger-soft);border-color:var(--danger)}
+.tl-date.red b{color:var(--danger)}
+.tl-date.grey{background:var(--surface2);border-color:var(--border)}
+.tl-date.grey b{color:var(--dim);font-size:1.3rem}
+.tl-main{min-width:0}
+.tl-main .org{font-size:1.04rem}
+.tl-main .post{margin-top:2px}
+.tl-main .badges{margin:8px 0}
+.tl-note{margin:6px 0;color:var(--dim);line-height:1.6;overflow-wrap:anywhere}
+.tl-fee{margin-top:8px}
+.tl-fee .fee-chip{min-height:46px;font-size:1rem}
+.tl-actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
+.tl-actions .btn{width:100%;min-width:0}
+.tl-empty{padding:26px 16px;text-align:center;color:var(--dim)}
+@media(max-width:900px){
+ .trk-stats,.tl-stats{grid-template-columns:1fr 1fr}
+ .tl-guide{grid-template-columns:1fr}
+ .trk-actions{grid-template-columns:1fr 1fr}
+ .trk-actions .field{grid-column:1/-1}
+}
+@media(max-width:640px){
+ .trk-card,.tl-section{padding:16px}
+ .trk-top{grid-template-columns:52px minmax(0,1fr)}
+ .trk-status-pill{grid-column:1/-1;max-width:none;justify-content:center}
+ .trk-step{font-size:.66rem;padding-inline:1px}
+ .tl-filters{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .tl-filters .chip{justify-content:center;width:100%;min-height:52px;padding-inline:8px;gap:6px;font-size:.94rem}
+ .tl-row{grid-template-columns:70px minmax(0,1fr);gap:12px}
+ .tl-date{width:70px;min-height:86px;padding-inline:2px}
+ .tl-date b{font-size:1.4rem}
+ .tl-actions .btn{padding-inline:6px;font-size:.92rem}
+}
+@media(max-width:900px){nav.tabs{display:none}.filters{grid-template-columns:1fr 1fr}.authgrid{grid-template-columns:1fr}}
+@media(max-width:640px){
+ .wrap{padding:0 14px}
+ .grid{grid-template-columns:1fr;gap:14px}.filters{grid-template-columns:1fr}
+ .card{padding:16px}
+ .home-chips{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .home-chips .chip{justify-content:center;width:100%;height:100%;min-height:52px;padding-inline:8px;gap:6px;font-size:.95rem}.home-chips .chip-n{padding-inline:7px}
+ .home-toolbar{width:100%}
+ .home-toolbar select{flex:1 1 150px;min-width:0}
+ .home-toolbar #resultCount{justify-content:center}
+ .modal{padding:20px 16px}
+ .kv{grid-template-columns:1fr 1fr;gap:8px}
+ .timeline-item{gap:12px}.datebox{width:66px}
+ .bottomnav button{white-space:nowrap}
+ .brand{font-size:1.18rem}.hero{padding:26px 0 24px}
+ main{padding-bottom:110px}
+ .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:80;background:color-mix(in srgb,var(--surface) 96%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--border);padding:6px 4px calc(6px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ .bottomnav button{flex:1;border:0;background:none;color:var(--dim);font-size:.72rem;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border-radius:12px;min-height:52px;position:relative}
+ .bottomnav button .ic{font-size:1.25rem;line-height:1}
+ .bottomnav button.on{color:var(--accent);background:var(--accent-soft)}
+ .bottomnav .count{position:absolute;top:2px;right:calc(50% - 22px);background:var(--danger);color:#fff;border-radius:999px;font-size:.68rem;min-width:19px;height:19px;display:grid;place-items:center;padding:0 5px}
+ .hide-sm{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap topbar">
+  <a class="brand" href="#" id="brandLink" aria-label="NiyogRadar home"><span class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><path d="M12 12 18.5 5.5"/><path d="M5.6 5.6a9 9 0 1 0 12.8 0"/><path d="M8.5 8.5a5 5 0 1 0 7 0"/></svg></span><span>Niyog<b>Radar</b></span></a>
+  <nav class="tabs" id="topTabs" aria-label="Main"></nav>
+  <div class="top-actions">
+    <button class="pillbtn" id="langBtn" type="button">EN</button>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Theme">☾</button>
+    <span id="authArea"></span>
+  </div>
+</div></header>
+<div id="heroSlot"></div>
+<main class="wrap" id="app" aria-live="polite"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<nav class="bottomnav" id="bottomNav" aria-label="Mobile"></nav>
+<div id="modalSlot"></div>
+<div id="toastSlot"></div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+"use strict";
+var DATA = {"circulars": [{"id": 1, "title": "ফেনী জেলা  প্রশাসক কার্যালয়, নিয়োগ ২০২৬", "organization": "জেলা প্রশাসকের কার্যালয়, ফেনী", "post_name": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক", "grade": "গ্রেড-১৬", "vacancies": 22, "fee_bdt": null, "deadline": "2027-01-17", "published_date": "2026-12-03", "apply_method": "Online via Teletalk (dcfeni.teletalk.com.bd)", "apply_url": "https://dcfeni.teletalk.com.bd", "official_url": "https://feni.gov.bd/", "pdf_url": "http://dcfeni.teletalk.com.bd/dcfeni202608/docs/20261201.pdf", "min_education": "HSC", "max_age": 32, "districts": "ফেনী", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "These are temporary posts under the National Pay Scale 2026 in the Feni district revenue administration, open only to permanent residents of Feni district. There are 22 vacancies in Grades 16 and 20, mostly requiring HSC, while Office Sohayok and Security Guard require SSC.", "source_url": "https://chakrirkhobor.com.bd/feni-gov-bd/", "logo": null}, {"id": 2, "title": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট (SYLVAT)", "organization": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট", "post_name": "কম্পিউটার অপারেটর", "grade": "গ্রেড-১১", "vacancies": 2, "fee_bdt": 150, "deadline": "2026-12-28", "published_date": "2026-12-02", "apply_method": "Online via Teletalk (https://sylvat.teletalk.com.bd)", "apply_url": "https://sylvat.teletalk.com.bd", "official_url": "https://customs.sylhetdiv.gov.bd/", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-customs-sylhetdiv/2026/11/963fdbdc-e68e-4dfe-918d-643071de706f.pdf", "min_education": "Honours", "max_age": 32, "districts": "সিলেট, মৌলভীবাজার, সুনামগঞ্জ, হবিগঞ্জ", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": "https://sylvat.teletalk.com.bd", "decoder_note": "This is a temporary-basis direct recruitment for two posts at the Customs, Excise & VAT Commissionerate, Sylhet, open only to permanent residents of Sylhet, Moulvibazar, Sunamganj and Habiganj districts. For the main Computer Operator post (Grade-11), applicants aged 18–32 on 1 December 2026 must apply online by 28 December 2026 and pay Tk 150 as fee plus Tk 18 Teletalk service charge, Tk 168 in total.", "source_url": "https://chakrirkhobor.com.bd/sylvat/", "logo": "logo-4d38e257.png"}, {"id": 3, "title": "প্রধানমন্ত্রীর কার্যালয় (PMO) নিয়োগ বিজ্ঞপ্তি ২০২৬", "organization": "প্রধানমন্ত্রীর কার্যালয়", "post_name": "সহকারী পরিচালক", "grade": "গ্রেড-৯", "vacancies": 746, "fee_bdt": 200, "deadline": "2026-12-23", "published_date": "2026-11-30", "apply_method": "Online via Teletalk (ndr.teletalk.com.bd)", "apply_url": "http://ndr.teletalk.com.bd", "official_url": "http://ndr.teletalk.com.bd", "pdf_url": "https://ndr.teletalk.com.bd/docs/NDR20261127.pdf", "min_education": "Honours", "max_age": 32, "districts": "all", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a regular government recruitment under the Prime Minister's Office on the National Pay Scale 2026, offering 746 posts across 17 categories, with the top Assistant Director post at Grade-9 (Tk 44,000-105,900). Applicants pay Tk 200 for posts 1-4 plus VAT/commission via Teletalk SMS, and must apply online by 23 December 2026.", "source_url": "https://chakrirkhobor.com.bd/pmo/", "logo": "logo-4f910d56.png"}, {"id": 4, "title": "পােস্টমাস্টার জেনারেল এর কার্যালয়, ঢাকা (PMGCC) নিয়োগ ২৬", "organization": "পোস্টমাস্টার জেনারেল এর কার্যালয়, ঢাকা", "post_name": "মেইল ক্যারিয়ার", "grade": "গ্রেড-১৯", "vacancies": 48, "fee_bdt": 50, "deadline": "2026-12-30", "published_date": "2026-11-27", "apply_method": "Online via Teletalk (https://pmgcc.teletalk.com.bd)", "apply_url": "https://pmgcc.teletalk.com.bd", "official_url": "https://pmgcc.bdpost.gov.bd", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pmgcc-bdpost/2026/10/73cfe23f-de67-4f58-9ac0-acfbbd1917c6.pdf", "min_education": "SSC", "max_age": null, "districts": "ঢাকা, গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, নেত্রকোণা, জামালপুর, শেরপুর, চট্টগ্রাম, কক্সবাজার, বান্দরবান, রাঙ্গামাটি, খাগড়াছড়ি, কুমিল্লা, চাঁদপুর, ব্রাহ্মণবাড়িয়া, নোয়াখালী, লক্ষ্মীপুর, ফেনী, সিলেট, সুনামগঞ্জ, মৌলভীবাজার, হবিগঞ্জ", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "Mail Carrier is a Grade-19 post on the 20,500-49,600 taka pay scale requiring SSC and good health, with 47 of its 48 posts in the RMS Division, Dhaka and one in Mymensingh Division. Applications are online via pmgcc.teletalk.com.bd and close on 30 December 2026; the circular (clause 14) states the cost as Tk 50 as fee plus Tk 6 Teletalk service charge, Tk 56 in total, payable within 72 hours of applying. No exam date is announced in the circular.", "source_url": "https://chakrirkhobor.com.bd/pmgcc/", "logo": null}, {"id": 5, "title": "বাংলাদেশ পানি উন্নয়ন বোর্ড (BWDB) নিয়োগ ২০২৬", "organization": "বাংলাদেশ পানি উন্নয়ন বোর্ড", "post_name": "সহকারী পরিচালক (প্রশাসন)", "grade": "Grade-9", "vacancies": 879, "fee_bdt": 200, "deadline": "2027-01-04", "published_date": "2026-11-26", "apply_method": "Online via BWDB Online Recruitment Portal (jobs.bwdb.gov.bd)", "apply_url": "https://jobs.bwdb.gov.bd", "official_url": "https://www.bwdb.gov.bd", "pdf_url": "https://www.bwdb.gov.bd/archive/pdf/20146.pdf", "min_education": "Masters", "max_age": 32, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": "Written exam; admit card to be downloaded with User ID & Password, venue/date/time to be published later on BWDB website.", "admit_card_url": null, "decoder_note": "This is a direct recruitment for 879 vacant posts across four positions, applied for online only through jobs.bwdb.gov.bd with no hard-copy application accepted. The fee is non-refundable — 200 BDT for Assistant Director (Admin), 100 BDT for Work Assistant and Accounts Clerk, and 50 BDT for Office Assistant — and the last date is 4 January 2027 at 4:00 pm.", "source_url": "https://chakrirkhobor.com.bd/bwdb-gov-bd/", "logo": "logo-19faa8e4.png"}, {"id": 6, "title": "বাংলাদেশ ব্যাংক।", "organization": "বাংলাদেশ ব্যাংক", "post_name": "সহকারী পরিচালক", "grade": "নবম গ্রেড", "vacancies": 150, "fee_bdt": 200, "deadline": "2026-12-27", "published_date": "2026-11-26", "apply_method": "Online via erecruitment.bb.org.bd (Online Application Form)", "apply_url": "https://erecruitment.bb.org.bd", "official_url": "https://erecruitment.bb.org.bd", "pdf_url": "https://erecruitment.bb.org.bd/career/20261126_bb_90_1795696310.pdf", "min_education": "Honours", "max_age": 32, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a Bangladesh Bank recruitment for 150 Assistant Director posts in Grade 9, applied for online only between 30 November and 27 December 2026, with selection through preliminary, written and viva exams. The only stated cost is a non-refundable Tk 200 application fee paid via Bangla QR, with payment verification due by 30 December 2026.", "source_url": "https://chakrirkhobor.com.bd/bb-org-bd/", "logo": "logo-42274437.png"}, {"id": 7, "title": "জাতীয় নিরাপত্তা গোয়েন্দা (NSI) নিয়োগ ২৬", "organization": "জাতীয় নিরাপত্তা গোয়েন্দা (NSI)", "post_name": "সহকারী পরিচালক", "grade": "গ্রেড-৯", "vacancies": 158, "fee_bdt": 200, "deadline": "2026-12-20", "published_date": "2026-11-25", "apply_method": "Online via Teletalk (ndr.teletalk.com.bd)", "apply_url": "http://ndr.teletalk.com.bd", "official_url": "http://ndr.teletalk.com.bd", "pdf_url": "https://bdgovtnotice.com/wp-content/uploads/2026/11/nsi-job-circular-2026-pdf.pdf", "min_education": "Honours", "max_age": 32, "districts": "all", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a Grade-9 Assistant Director government post (158 vacancies) in a directorate under the Prime Minister's Office, paid on the National Pay Scale 2026 at Tk 44,000-105,900. The application fee is Tk 200, plus VAT and commission as per rules, so the total cost will be slightly more than Tk 200.", "source_url": "https://chakrirkhobor.com.bd/nsi-2/", "logo": null}, {"id": 8, "title": "বরিশাল বিভাগ নিয়োগ ২০২৬", "organization": "বিভাগীয় কমিশনারের কার্যালয়, বরিশাল", "post_name": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক", "grade": "Grade-16", "vacancies": 11, "fee_bdt": 112, "deadline": "2026-12-24", "published_date": "2026-11-24", "apply_method": "Online via Teletalk (divcombsl.teletalk.com.bd)", "apply_url": "http://divcombsl.teletalk.com.bd", "official_url": "https://barishaldiv.gov.bd", "pdf_url": "http://divcombsl.teletalk.com.bd/docs/20261125.pdf", "min_education": "HSC", "max_age": 32, "districts": "বরিশাল, পটুয়াখালী, ভোলা, পিরোজপুর, বরগুনা, ঝালকাঠি", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "These are 11 revenue posts in the Barishal Divisional Commissioner's Office to be filled on a temporary basis by direct recruitment, open only to permanent residents of the six Barishal Division districts. The main post requires HSC, applicants must be 18-32 years old on 25 November 2026, and the total payable fee is Tk 112 for post 1 and Tk 56 for posts 2-4.", "source_url": "https://chakrirkhobor.com.bd/barishal-division/", "logo": null}, {"id": 9, "title": "সমাজকল্যাণ মন্ত্রণালয় (MSW) নিয়োগ বিজ্ঞপ্তি ২০২৬", "organization": "সমাজকল্যাণ মন্ত্রণালয়", "post_name": "সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর", "grade": "১৩তম গ্রেড", "vacancies": 33, "fee_bdt": 112, "deadline": "2026-12-20", "published_date": "2026-11-24", "apply_method": "Online via Teletalk (https://msw.teletalk.com.bd)", "apply_url": "https://msw.teletalk.com.bd", "official_url": "https://www.msw.gov.bd", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-msw/2026/10/25a1c276-e376-471f-8a83-0f0dc57cf342.pdf", "min_education": "Honours", "max_age": 32, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": "https://msw.teletalk.com.bd", "decoder_note": "This is direct recruitment to 33 revenue posts in the Ministry of Social Welfare, starting with Stenographer-cum-Computer Operator (Grade-13) requiring a bachelor's degree. Applications are online only via msw.teletalk.com.bd by 20 December 2026, with a total payable fee of Tk 112 for posts 1-6 (Tk 100 fee plus Tk 12 Teletalk charge) and Tk 56 for post 7.", "source_url": "https://chakrirkhobor.com.bd/ministry-of-social-welfare/", "logo": "logo-453320b1.png"}, {"id": 10, "title": "৫১ তম বি.সি.এস (বিশেষ) পরীক্ষা-২০২৬ এর লিখিত পরীক্ষা (MCQ Type) সংক্রান্ত প্রেস বিজ্ঞপ্তি", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "৫১ তম বি.সি.এস (বিশেষ) পরীক্ষা-২০২৬", "grade": null, "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-07", "apply_method": "Online via bpsc.teletalk.com.bd", "apply_url": "https://bpsc.teletalk.com.bd", "official_url": "https://bpsc.gov.bd/pages/psc-exams/৫১-তম-বিসিএস-বিশেষ-পরীক্ষা-২০২৬-এর-লিখিত-পরীক্ষা-mcq-type-সংক্রান্ত-প্রেস-বিজ্ঞপ্তি-yj646t-6b16837cba9964213101ea27", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/e03250c3-df19-4e62-a9b8-c93005e48bea.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a press notice about the written (MCQ-type) exam for the 51st BCS (Special) Examination-2026, not a fresh job circular calling for new applications. No deadline, fee, vacancy count, grade, or exam date is stated in the text provided, so applicants should check the official PDF for the exam schedule and instructions.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/৫১-তম-বিসিএস-বিশেষ-পরীক্ষা-২০২৬-এর-লিখিত-পরীক্ষা-mcq-type-সংক্রান্ত-প্রেস-বিজ্ঞপ্তি-yj646t-6b16837cba9964213101ea27", "logo": "logo-d069c871.png"}, {"id": 11, "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'ব্যক্তিগত কর্মকর্তা' (১০ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "ব্যক্তিগত কর্মকর্তা", "grade": "১০ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-11-22", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-ব্যক্তিগত-কর্মকর্তা-১০ম-গ্রেড-পদে-নিয়োগের-প্রজ্ঞাপন-nzfatj-6b02b16088a6e7617a0319bc", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/10/a963c67f-82e8-43f2-9232-cc937ba7af9f.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is an appointment notification (প্রজ্ঞাপন), not a call for applications, for the Personal Officer (10th grade) post at the Bangladesh Public Service Commission Secretariat; the notice itself gives no deadline, fee, vacancy or eligibility details.", "source_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-ব্যক্তিগত-কর্মকর্তা-১০ম-গ্রেড-পদে-নিয়োগের-প্রজ্ঞাপন-nzfatj-6b02b16088a6e7617a0319bc", "logo": "logo-d069c871.png"}, {"id": 12, "title": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতালের এনেসথেসিওলজিস্ট (৯ম গ্রেড) পদের প্রার্থীদের মৌখিক পরীক্ষার তারিখ, সময়সূচি এবং পরীক্ষা সংক্রান্ত নির্দেশনাবলি", "organization": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতাল", "post_name": "এনেসথেসিওলজিস্ট", "grade": "৯ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-07", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-এনেসথেসিওলজিস্ট-৯ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশনাবলি-tueyjn-6b16918f48165b9764d25550", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/88d3d623-f6c5-4846-985a-c6d64d2eb027.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is not a call for new applications; it announces the oral (viva) exam schedule for candidates who already applied for the Grade-9 Anesthesiologist post at the Government Employees Hospital. Only those candidates should check the PDF for their date, time and instructions.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-এনেসথেসিওলজিস্ট-৯ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশনাবলি-tueyjn-6b16918f48165b9764d25550", "logo": null}, {"id": 13, "title": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতালের পাবলিক রিলেশন অফিসার (১০ম গ্রেড) পদের প্রার্থীদের মৌখিক পরীক্ষার তারিখ, সময়সূচি এবং পরীক্ষা সংক্রান্ত নির্দেশনাবলি।", "organization": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতাল", "post_name": "পাবলিক রিলেশন অফিসার", "grade": "১০ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-07", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-পাবলিক-রিলেশন-অফিসার-১০ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশনাবলি-89glbb-6b16915f6e285cfb90b38cc6", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/ccb9136a-9300-4c32-a192-c84d6e0f5cac.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is not a new application call; it is a notice about the oral (viva) examination for candidates for the 10th-grade Public Relation Officer post at the Government Employees Hospital under the Ministry of Public Administration.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-পাবলিক-রিলেশন-অফিসার-১০ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশনাবলি-89glbb-6b16915f6e285cfb90b38cc6", "logo": null}, {"id": 14, "title": "সাধারণ পুলের আওতায় নিয়োগযোগ্য বিভিন্ন মন্ত্রণালয়/বিভাগ/অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) (১০ম গ্রেড) পদের লিখিত পরীক্ষায় উত্তীর্ণ প্রার্থীদের মৌখিক পরীক্ষার তারিখ ও সময়সূচি", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "উপসহকারী প্রকৌশলী (সিভিল)", "grade": "১০ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-08", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/সাধারণ-পুলের-আওতায়-নিয়োগযোগ্য-বিভিন্ন-মন্ত্রণালয়বিভাগঅধিদপ্তরের-উপসহকারী-প্রকৌশলী-সিভিল-১০ম-গ্রেড-পদের-লিখিত-পরীক্ষায়-উত্তীর্ণ-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-ও-সময়সূচি-cq7x3f-6b17d6bbff11db09a3a966a6", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/c836c108-2b9f-4535-9e1f-eb39337d9c85.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": "Oral exam (মৌখিক পরীক্ষা) schedule announced for written-exam-passed candidates; details are in the official PDF.", "admit_card_url": null, "decoder_note": "This is not a new application call; it announces the oral (viva) exam schedule for candidates who have already passed the written exam for the 10th-grade Sub-Assistant Engineer (Civil) posts under the general pool in various ministries, divisions and directorates.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/সাধারণ-পুলের-আওতায়-নিয়োগযোগ্য-বিভিন্ন-মন্ত্রণালয়বিভাগঅধিদপ্তরের-উপসহকারী-প্রকৌশলী-সিভিল-১০ম-গ্রেড-পদের-লিখিত-পরীক্ষায়-উত্তীর্ণ-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-ও-সময়সূচি-cq7x3f-6b17d6bbff11db09a3a966a6", "logo": "logo-d069c871.png"}, {"id": 15, "title": "বাংলাদেশ সেনাবাহিনী কন্ট্রোলার অব সিভিলিয়ান পার্সোনেল (BACCP)", "organization": "বাংলাদেশ সেনাবাহিনী কন্ট্রোলার অব সিভিলিয়ান পার্সোনেল (BACCP)", "post_name": null, "grade": null, "vacancies": 136, "fee_bdt": null, "deadline": "2027-01-08", "published_date": "2026-12-08", "apply_method": "Online via Teletalk (baccp.teletalk.com.bd)", "apply_url": "https://baccp.teletalk.com.bd/", "official_url": "https://www.army.mil.bd/", "pdf_url": "https://baccp.teletalk.com.bd/baccp202610/docs/20261208.pdf", "min_education": "SSC", "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": "https://baccp.teletalk.com.bd", "decoder_note": "This is for civilian (non-military) posts under the Bangladesh Army, with 136 vacancies to apply for online via Teletalk by 8 January 2027. Post names, grades, qualifications and fees vary by post, so the official PDF must be checked — the article itself does not give a single post, grade or fee.", "source_url": "https://chakrirkhobor.com.bd/baccp/", "logo": "logo-baf4ffcf.png"}, {"id": 16, "title": "সিভিল সার্জনের কার্যালয়, সিলেট (CSS) নিয়োগ বিজ্ঞপ্তি ২০২৬", "organization": "Civil Surgeon's Office, Sylhet", "post_name": "স্বাস্থ্য সহকারী", "grade": "গ্রেড-১৬", "vacancies": 178, "fee_bdt": 112, "deadline": "2026-12-25", "published_date": "2026-11-24", "apply_method": "Online via Teletalk (cssylhet.teletalk.com.bd)", "apply_url": "https://cssylhet.teletalk.com.bd/", "official_url": "https://cs.sylhet.gov.bd/", "pdf_url": null, "min_education": "HSC", "max_age": 32, "districts": "Sylhet", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a Sylhet district government health office recruitment for 178 posts, to be applied for online via Teletalk by 25 December 2026. However, the specific posts, qualifications, age limit, pay grade and fee are not confirmed in this post — the listed roles are only possible examples — so applicants must verify the official circular before applying.", "source_url": "https://chakrirkhobor.com.bd/civil-surgeon-office-sylhet/", "logo": "logo-ba5d66a9.png"}, {"id": 17, "title": "প্রাণিসম্পদ অধিদপ্তর (DLS)", "organization": "Department of Livestock Services (DLS)", "post_name": "এ.আই টেকনিশিয়ান (ক্যাটাগরি-১)", "grade": null, "vacancies": 495, "fee_bdt": null, "deadline": "2026-12-06", "published_date": "2026-11-20", "apply_method": "Online via Teletalk (dls.teletalk.com.bd)", "apply_url": "https://dls.teletalk.com.bd/", "official_url": "https://dls.gov.bd", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dls/2026/10/1bfc1793-2f55-447d-b735-52dceeddf074.pdf", "min_education": "SSC", "max_age": 60, "districts": "all", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": "Oral and practical exam; schedule to be notified by SMS, no TA/DA will be paid.", "admit_card_url": null, "decoder_note": "This is a government Department of Livestock Services recruitment for 495 posts, to be applied for online via Teletalk by 6 December 2026, but this article does not list the individual posts, grades, qualifications or fee, so check the official PDF before applying. DLS works under the Ministry of Fisheries and Livestock with field offices at divisional, district and upazila level.", "source_url": "https://chakrirkhobor.com.bd/dls-gov-bd/", "logo": null}, {"id": 18, "title": "সিরাজগঞ্জ জেলা প্রশাসক কার্যালয়, নিয়োগ ২০২৬", "organization": "Sirajganj District", "post_name": null, "grade": null, "vacancies": 43, "fee_bdt": 112, "deadline": "2026-12-15", "published_date": "2026-11-20", "apply_method": "Online via Teletalk (dcsirajganj.teletalk.com.bd)", "apply_url": "https://dcsirajganj.teletalk.com.bd/", "official_url": "https://sirajganj.gov.bd/", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-sirajganj/2026/10/fa84d242-e78c-414a-a460-f3f7e8190711.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a recruitment for 43 posts at the Sirajganj District Commissioner's Office, with applications closing on 15 December 2026. Applications are submitted online via Teletalk; no post names, grades, fees or eligibility details are given in the post text itself, so applicants should check the official PDF.", "source_url": "https://chakrirkhobor.com.bd/sirajganj-gov-bd/", "logo": null}, {"id": 19, "title": "বাংলাদেশ পেট্রোলিয়াম কর্পোরেশন (BPC )", "organization": "Bangladesh Petroleum Corporation (BPC)", "post_name": "সহকারী ব্যবস্থাপক (প্রশাসন), সহকারী ব্যবস্থাপক (বণ্টন ও বিপণন), সহকারী প্রোগ্রামার (আইটি), কনিষ্ঠ কর্মকর্তা (প্রশাসন), উপসহকারী প্রকৌশলী, অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক", "grade": "৯ম, ১০ম ও ১৬তম গ্রেড", "vacancies": 19, "fee_bdt": 200, "deadline": "2026-12-06", "published_date": "2026-11-20", "apply_method": "Online via Teletalk (bpc.teletalk.com.bd)", "apply_url": "https://bpc.teletalk.com.bd/", "official_url": "https://bpc.gov.bd/", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpc/2026/10/5b5a6993-504c-4795-8bd8-977e91378e58.pdf", "min_education": "HSC", "max_age": 32, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a government recruitment for 19 posts at Bangladesh Petroleum Corporation, a statutory body under the Energy and Mineral Resources Division, with online applications via Teletalk by 6 December 2026. The text provided does not specify the post names, grades, education, age limit or fee, so applicants should check the official PDF before applying.", "source_url": "https://chakrirkhobor.com.bd/bpc-gov-bd/", "logo": null}, {"id": 20, "title": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন (BIWTC)", "organization": "Bangladesh Inland Water Transport Corporation (BIWTC)", "post_name": null, "grade": null, "vacancies": 33, "fee_bdt": null, "deadline": "2026-12-24", "published_date": "2026-11-19", "apply_method": "Online via Teletalk (biwtc.teletalk.com.bd)", "apply_url": "https://biwtc.teletalk.com.bd/", "official_url": "https://biwtc.gov.bd/", "pdf_url": "https://biwtc.teletalk.com.bd/docs/BIWTC_final.pdf", "min_education": null, "max_age": null, "districts": "all", "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "The official circular lists 33 posts across 4 categories — Deputy Nautical Officer (1), 1st Class Master (3), 2nd Class Master (16) and Line Gang Lascar (13). Apply online by 24 December 2026, 5:00 PM; the fee is paid by Teletalk SMS within 72 hours of receiving a User ID, and the amount varies by post, so check the official PDF before paying.", "source_url": "https://chakrirkhobor.com.bd/biwtc-gov-bd/", "logo": null}, {"id": 21, "title": "কর কমিশনারের কার্যালয় নিয়োগ বিজ্ঞপ্তি ২৬", "organization": "Office of the Commissioner of Taxes, Taxes Zone-15, Dhaka", "post_name": null, "grade": null, "vacancies": 41, "fee_bdt": null, "deadline": "2026-12-14", "published_date": "2026-11-19", "apply_method": "Online via Teletalk (tax15.teletalk.com.bd)", "apply_url": "https://tax15.teletalk.com.bd/", "official_url": "https://taxeszone15dhaka.gov.bd/", "pdf_url": "https://tax15.teletalk.com.bd/docs/TAX1520261118.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a government recruitment for Taxes Zone-15, Dhaka, with 41 posts, to be applied for online via Teletalk by 14 December 2026. The excerpt does not state the specific post names, grades, qualifications, age limit or fee, so applicants must check the official PDF for those details; the page also lists separate circulars for Zones 10, 14 and 17.", "source_url": "https://chakrirkhobor.com.bd/taxeszone16dhaka-gov-bd/", "logo": "logo-45a9afa3.png"}, {"id": 22, "title": "খুলনা শিপইয়ার্ড লিমিটেড (KSL)  নিয়োগ ২০২৬", "organization": "Khulna Shipyard Limited", "post_name": null, "grade": null, "vacancies": 20, "fee_bdt": null, "deadline": "2026-11-18", "published_date": "2026-11-17", "apply_method": "Online via official website", "apply_url": "https://www.khulnashipyard.gov.bd/", "official_url": "https://www.khulnashipyard.gov.bd/", "pdf_url": "http://119.18.151.9:9201/ksybn/hrm/Job_cercular/2532_P-S-%20Add-%2016%20Nov%202026.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a 20-post recruitment by the Bangladesh Navy-run government shipyard in Khulna, advertised on 16 November 2026 with applications closing on 18 November 2026 — only two days later. The article lists possible posts such as assistant engineer and welder only as examples, not as the actual vacancy list, and gives no grade, fee, education or age limit in the text, so applicants must check the official circular PDF before applying.", "source_url": "https://chakrirkhobor.com.bd/khulnashipyard-gov-bd/", "logo": "logo-3c0271f3.png"}, {"id": 23, "title": "যশোর জেলা প্রশাসক কার্যালয়, নিয়োগ ২৬", "organization": "যশোর জেলা প্রশাসক কার্যালয়", "post_name": null, "grade": null, "vacancies": 23, "fee_bdt": null, "deadline": "2026-12-17", "published_date": "2026-11-16", "apply_method": "Online via Teletalk (dcjashore.teletalk.com.bd)", "apply_url": "https://dcjashore.teletalk.com.bd/", "official_url": "https://jessore.gov.bd/", "pdf_url": "https://dcjashore.teletalk.com.bd/docs/dcja.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a government recruitment for 23 posts at the Jashore District Commissioner's Office, with applications submitted online via Teletalk by 17 December 2026.", "source_url": "https://chakrirkhobor.com.bd/jessore-gov-bd/", "logo": null}, {"id": 24, "title": "বাংলাদেশ রপ্তানী প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ (BEPZA)", "organization": "Bangladesh Export Processing Zones Authority (BEPZA)", "post_name": null, "grade": null, "vacancies": 332, "fee_bdt": null, "deadline": "2026-12-14", "published_date": "2026-11-16", "apply_method": "Online via Teletalk (bepza.teletalk.com.bd)", "apply_url": "https://bepza.teletalk.com.bd/", "official_url": "https://www.bepza.gov.bd/", "pdf_url": "https://bepza.gov.bd/public/storage/upload/job_circular/261119025358-44492558.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a large government recruitment for 332 posts at BEPZA, the Prime Minister's Office authority that creates and manages export processing zones in Bangladesh. The summary does not name the specific posts, grades, education, age limit or fee, so applicants must check the official PDF for those details before applying by 14 December 2026.", "source_url": "https://chakrirkhobor.com.bd/bepza/", "logo": null}, {"id": 25, "title": "জাতীয় কম্পিউটার প্রশিক্ষণ ও গবেষণা একাডেমী (NACTAR) নিয়োগ বিজ্ঞপ্তি ২০২৬।", "organization": "National Academy for Computer Training and Research (NACTAR)", "post_name": "Assistant Instructor (English), Assistant Engineer (Computer)", "grade": null, "vacancies": 23, "fee_bdt": null, "deadline": "2026-12-06", "published_date": "2026-11-14", "apply_method": "Online via Teletalk (nactar.teletalk.com.bd)", "apply_url": "https://nactar.teletalk.com.bd/", "official_url": "https://nactar.gov.bd/", "pdf_url": "https://nactar.teletalk.com.bd/nactar2026/docs/NACTARS_final.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a government job circular from NACTAR, a Ministry of Education institution based in Bogura, for Assistant Instructor (English) and Assistant Engineer (Computer), applied for online via Teletalk by 6 December 2026. The excerpt lists 9 + 14 posts in total but does not state grades, fees, qualifications or age limits, so applicants must check the official PDF for those details before applying.", "source_url": "https://chakrirkhobor.com.bd/nactar-gov-bd/", "logo": null}, {"id": 26, "title": "নর্থ-ওয়েস্ট পাওয়ার জেনারেশন কোম্পানি লিমিটেড (NWPGCL) নিয়োগ বিজ্ঞপ্তি ২০২৬।", "organization": "North-West Power Generation Company Limited (NWPGCL)", "post_name": null, "grade": null, "vacancies": 10, "fee_bdt": null, "deadline": "2026-12-02", "published_date": "2026-11-12", "apply_method": "Online via career.nwpgcl.gov.bd", "apply_url": "https://career.nwpgcl.gov.bd/", "official_url": "https://nwpgcl.gov.bd/", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nwpgcl/2026/10/e1f92f8d-91f7-4d00-8a94-4c4ff75492ce.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a recruitment for 10 posts at NWPGCL, a BPDB public limited power-generation company, with applications online by 2 December 2026. The article does not state the specific post names, grade, qualifications, age limit or fee in its text, so applicants must read the official PDF before applying.", "source_url": "https://chakrirkhobor.com.bd/nwpgcl-gov-bd/", "logo": "logo-d38d0de6.png"}, {"id": 27, "title": "বাংলাদেশ জাতীয় সংসদ সচিবালয় (BPS) নিয়োগ বিজ্ঞপ্তি ২০২৬", "organization": "Bangladesh Parliament Secretariat (BPS)", "post_name": null, "grade": null, "vacancies": 155, "fee_bdt": null, "deadline": "2026-12-02", "published_date": "2026-11-11", "apply_method": "Online via Teletalk (bps.teletalk.com.bd)", "apply_url": "https://bps.teletalk.com.bd/", "official_url": "https://www.parliament.gov.bd/", "pdf_url": "https://bps.teletalk.com.bd/docs/20261110.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is a government recruitment for 155 posts at the Bangladesh Parliament Secretariat, to be applied for online via Teletalk by 2 December 2026. The article does not list the actual post names, grades, educational qualifications, age limit or application fee, so those must be checked in the official PDF before applying.", "source_url": "https://chakrirkhobor.com.bd/bps/", "logo": null}, {"id": 28, "title": "সহকারী সচিব [ক্যাডার বহির্ভূত] কর্মকর্তাদের সিনিয়র স্কেল পদোন্নতি পরীক্ষা, ডিসেম্বর ২০২৬।", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "সহকারী সচিব [ক্যাডার বহির্ভূত]", "grade": null, "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-09", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/সহকারী-সচিব-ক্যাডার-বহির্ভূত-কর্মকর্তাদের-সিনিয়র-স্কেল-পদোন্নতি-পরীক্ষা-ডিসেম্বর-২০২৬-v71x90-6b19338588dac9ad30fbd892", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/bf379a3b-3c8b-4188-ad41-b8ed4792de32.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": "Senior Scale promotion examination scheduled in December 2026.", "admit_card_url": null, "decoder_note": "This is a Senior Scale promotion examination for serving Assistant Secretary (non-cadre) officers, not an open recruitment for new applicants.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/সহকারী-সচিব-ক্যাডার-বহির্ভূত-কর্মকর্তাদের-সিনিয়র-স্কেল-পদোন্নতি-পরীক্ষা-ডিসেম্বর-২০২৬-v71x90-6b19338588dac9ad30fbd892", "logo": "logo-d069c871.png"}, {"id": 29, "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'সহকারী পরিচালক' (৯ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "সহকারী পরিচালক", "grade": "৯ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-11-05", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-সহকারী-পরিচালক-৯ম-গ্রেড-পদে-নিয়োগপত্র-vrue77-6aec66ba47e3ef92265f2843", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/10/de401f92-e7d4-4c93-8323-2bb8c5448fdd.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is an appointment notification for the Assistant Director (9th Grade) post at the Bangladesh Public Service Commission Secretariat, not a new application call, so it concerns only already-selected candidates.", "source_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-সহকারী-পরিচালক-৯ম-গ্রেড-পদে-নিয়োগপত্র-vrue77-6aec66ba47e3ef92265f2843", "logo": "logo-d069c871.png"}, {"id": 30, "title": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতালের পেডি. সাইকিয়াট্রিস্ট (৯ম গ্রেড) পদের প্রার্থীদের মৌখিক পরীক্ষার তারিখ, সময়সূচি এবং পরীক্ষা সংক্রান্ত নির্দেশাবলি।", "organization": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতাল", "post_name": "পেডি. সাইকিয়াট্রিস্ট", "grade": "৯ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-08", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-পেডি-সাইকিয়াট্রিস্ট-৯ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশাবলি-mnr5rn-6b177fadc8fd856ceedac082", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/d535cecd-8655-4ad8-94cb-f02674b0fced.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": "মৌখিক পরীক্ষার তারিখ ও সময়সূচি সংক্রান্ত নোটিশ।", "admit_card_url": null, "decoder_note": "This is not a new application call; it is a viva (oral exam) notice for candidates who have already applied for the 9th-grade Paediatric Psychiatrist post at the Government Employees Hospital under the Ministry of Public Administration. Check the official PDF for the exam date, time and instructions.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-পেডি-সাইকিয়াট্রিস্ট-৯ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশাবলি-mnr5rn-6b177fadc8fd856ceedac082", "logo": null}, {"id": 31, "title": "বাংলাদেশ সিভিল সার্ভিস ক্যাডারভুক্ত কর্মকর্তাদের সিনিয়র স্কেল পদোন্নতি পরীক্ষা, ফেব্রুয়ারি ২০২৭ এর অনলাইনে আবেদনপত্র গ্রহণের বর্ধিত সময়সীমা।", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "বাংলাদেশ সিভিল সার্ভিস ক্যাডারভুক্ত কর্মকর্তাদের সিনিয়র স্কেল পদোন্নতি পরীক্ষা, ফেব্রুয়ারি ২০২৭", "grade": null, "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-08", "apply_method": "Online via bpsc.teletalk.com.bd", "apply_url": "https://bpsc.teletalk.com.bd", "official_url": "https://bpsc.gov.bd/pages/psc-exams/বাংলাদেশ-সিভিল-সার্ভিস-ক্যাডারভুক্ত-কর্মকর্তাদের-সিনিয়র-স্কেল-পদোন্নতি-পরীক্ষা-ফেব্রুয়ারি-২০২৭-এর-অনলাইনে-আবেদনপত্র-গ্রহণের-বর্ধিত-সময়সীমা-thrtoa-6b17aee44d23e11647825033", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/93f13bb7-aa11-4395-96b9-4bbfa5e90a63.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": "Senior Scale Promotion Examination, February 2027", "admit_card_url": null, "decoder_note": "This is not a new job recruitment; it is the February 2027 Senior Scale promotion examination for serving Bangladesh Civil Service cadre officers, with the online application deadline extended. No vacancy, fee, grade or specific deadline date is stated in the notice text provided.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/বাংলাদেশ-সিভিল-সার্ভিস-ক্যাডারভুক্ত-কর্মকর্তাদের-সিনিয়র-স্কেল-পদোন্নতি-পরীক্ষা-ফেব্রুয়ারি-২০২৭-এর-অনলাইনে-আবেদনপত্র-গ্রহণের-বর্ধিত-সময়সীমা-thrtoa-6b17aee44d23e11647825033", "logo": "logo-d069c871.png"}, {"id": 32, "title": "৫১ তম বি.সি.এস (বিশেষ) পরীক্ষা-২০২৬ এর লিখিত পরীক্ষার (MCQ Type) আসন ব্যবস্থা, সময়সূচি ও নির্দেশনা।", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "৫১ তম বি.সি.এস (বিশেষ) পরীক্ষা-২০২৬", "grade": null, "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-07", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/৫১-তম-বিসিএস-বিশেষ-পরীক্ষা-২০২৬-এর-লিখিত-পরীক্ষার-mcq-type-আসন-ব্যবস্থা-সময়সূচি-ও-নির্দেশনা-v4w0ez-6b16818e3d4bbba323ee92ce", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/51894412-58ea-4f5c-b470-d1e72163f9e6.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is not a new application call; it announces the seating arrangement, schedule and instructions for the written (MCQ-type) exam of the 51st BCS (Special) Examination-2026. Candidates should check the official PDF for their seat and exam details.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/৫১-তম-বিসিএস-বিশেষ-পরীক্ষা-২০২৬-এর-লিখিত-পরীক্ষার-mcq-type-আসন-ব্যবস্থা-সময়সূচি-ও-নির্দেশনা-v4w0ez-6b16818e3d4bbba323ee92ce", "logo": "logo-d069c871.png"}, {"id": 33, "title": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতালের বায়োকেমিস্ট (৯ম গ্রেড) পদের প্রার্থীদের মৌখিক পরীক্ষার তারিখ, সময়সূচি এবং পরীক্ষা সংক্রান্ত নির্দেশাবলি।", "organization": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতাল", "post_name": "বায়োকেমিস্ট", "grade": "৯ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-06", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-বায়োকেমিস্ট-৯ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশাবলি-400eov-6b1531e90b0f6c4c6a4dd605", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/691d67ac-8a6d-443d-9045-97f616ca5296.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": "মৌখিক পরীক্ষা (oral/viva exam)", "admit_card_url": null, "decoder_note": "This is not a new application call; it announces the oral (viva) exam schedule and instructions for candidates already in the recruitment process for the 9th-grade Biochemist post at the Government Employee Hospital under the Ministry of Public Administration.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/জনপ্রশাসন-মন্ত্রণালয়ের-অধীন-সরকারি-কর্মচারী-হাসপাতালের-বায়োকেমিস্ট-৯ম-গ্রেড-পদের-প্রার্থীদের-মৌখিক-পরীক্ষার-তারিখ-সময়সূচি-এবং-পরীক্ষা-সংক্রান্ত-নির্দেশাবলি-400eov-6b1531e90b0f6c4c6a4dd605", "logo": null}, {"id": 34, "title": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয়ের অধীন নগর উন্নয়ন অধিদপ্তরের সহকারী প্রকৌশলী (৯ম গ্রেড) পদের মৌখিক পরীক্ষার সময়সূচি।", "organization": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয়ের অধীন নগর উন্নয়ন অধিদপ্তর", "post_name": "সহকারী প্রকৌশলী", "grade": "৯ম গ্রেড", "vacancies": null, "fee_bdt": null, "deadline": null, "published_date": "2026-12-06", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/psc-exams/গৃহায়ন-ও-গণপূর্ত-মন্ত্রণালয়ের-অধীন-নগর-উন্নয়ন-অধিদপ্তরের-সহকারী-প্রকৌশলী-৯ম-গ্রেড-পদের-মৌখিক-পরীক্ষার-সময়সূচি-q22jde-6b151b7b48165b9764d1b46f", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/24c2f1ae-2fe7-459f-ad88-c28b615c535a.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is not a call for new applications; it only announces the oral (viva-voce) examination schedule for the 9th-grade Assistant Engineer post under the Urban Development Directorate, so only candidates already qualified for the viva need to follow it.", "source_url": "https://bpsc.gov.bd/pages/psc-exams/গৃহায়ন-ও-গণপূর্ত-মন্ত্রণালয়ের-অধীন-নগর-উন্নয়ন-অধিদপ্তরের-সহকারী-প্রকৌশলী-৯ম-গ্রেড-পদের-মৌখিক-পরীক্ষার-সময়সূচি-q22jde-6b151b7b48165b9764d1b46f", "logo": null}, {"id": 35, "title": "(একই তারিখ ও স্মারকে প্রতিস্থাপিত) সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত ৩ (তিন) জন প্রার্থীর নিয়োগপত্র।", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর", "grade": null, "vacancies": 3, "fee_bdt": null, "deadline": null, "published_date": "2026-10-15", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/notices", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/9/bfcf888a-0135-4858-9e64-ae1386ae74f6.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is not a new application call. It is an appointment letter for three candidates already recommended from the waiting list for the Stenographer-typist cum Computer Operator post.", "source_url": "https://bpsc.gov.bd/pages/notices/সাঁট-মুদ্রাক্ষরিক-কাম-কম্পিউটার-অপারেটর-পদে-অপেক্ষমান-তালিকা-হতে-সুপারিশপ্রাপ্ত-৩-তিন-জন-প্রার্থীর-নিয়োগপত্র-kp1gql-6ad08100e15b7dace3838bb9", "logo": "logo-d069c871.png"}, {"id": 36, "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত ৬ (ছয়) জন প্রার্থীর নিয়োগপত্র।", "organization": "Bangladesh Public Service Commission (BPSC)", "post_name": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক", "grade": null, "vacancies": 6, "fee_bdt": null, "deadline": null, "published_date": "2026-10-15", "apply_method": null, "apply_url": null, "official_url": "https://bpsc.gov.bd/pages/notices", "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/9/e317c696-d6f8-4299-afea-985b39c9b887.pdf", "min_education": null, "max_age": null, "districts": null, "syllabus_url": null, "prev_question_url": null, "exam_date": null, "exam_note": null, "admit_card_url": null, "decoder_note": "This is not a new job application call. It only concerns appointment letters for six candidates already recommended from the waiting list for Office Assistant cum Computer Typist, so no new applicant can apply through this notice.", "source_url": "https://bpsc.gov.bd/pages/notices/অফিস-সহকারী-কাম-কম্পিউটার-মুদ্রাক্ষরিক-পদে-অপেক্ষমান-তালিকা-হতে-সুপারিশপ্রাপ্ত-৬-ছয়-জন-প্রার্থীর-নিয়োগপত্র-1s3ta0-6ad07f63e0cf9948293053ea", "logo": "logo-d069c871.png"}], "orgs": [{"name": "জেলা প্রশাসকের কার্যালয়, ফেনী", "site": "https://feni.gov.bd/", "logo": null}, {"name": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট", "site": "https://customs.sylhetdiv.gov.bd/", "logo": "logo-4d38e257.png"}, {"name": "পোস্টমাস্টার জেনারেল এর কার্যালয়, ঢাকা", "site": "https://pmgcc.bdpost.gov.bd", "logo": null}, {"name": "বাংলাদেশ পানি উন্নয়ন বোর্ড", "site": "https://www.bwdb.gov.bd", "logo": "logo-19faa8e4.png"}, {"name": "বাংলাদেশ ব্যাংক", "site": "https://www.bb.org.bd/", "logo": "logo-42274437.png"}, {"name": "বিভাগীয় কমিশনারের কার্যালয়, বরিশাল", "site": "https://barishaldiv.gov.bd", "logo": null}, {"name": "সমাজকল্যাণ মন্ত্রণালয়", "site": "https://msw.gov.bd/", "logo": "logo-453320b1.png"}, {"name": "bangladesh public service commission (bpsc)", "site": "https://bpsc.gov.bd/pages/psc-exams/৫১-তম-বিসিএস-বিশেষ-পরীক্ষা-২০২৬-এর-লিখিত-পরীক্ষা-mcq-type-সংক্রান্ত-প্রেস-বিজ্ঞপ্তি-yj646t-6b16837cba9964213101ea27", "logo": "logo-d069c871.png"}, {"name": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়", "site": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-ব্যক্তিগত-কর্মকর্তা-১০ম-গ্রেড-পদে-নিয়োগের-প্রজ্ঞাপন-nzfatj-6b02b16088a6e7617a0319bc", "logo": "logo-54b14737.png"}, {"name": "বাংলাদেশ সেনাবাহিনী কন্ট্রোলার অব সিভিলিয়ান পার্সোনেল (baccp)", "site": "https://www.army.mil.bd/", "logo": "logo-baf4ffcf.png"}, {"name": "civil surgeon's office, sylhet", "site": "https://cs.sylhet.gov.bd/", "logo": "logo-ba5d66a9.png"}, {"name": "department of livestock services (dls)", "site": "https://dls.gov.bd", "logo": null}, {"name": "sirajganj district", "site": "https://sirajganj.gov.bd/", "logo": null}, {"name": "bangladesh petroleum corporation (bpc)", "site": "https://bpc.gov.bd/", "logo": null}, {"name": "bangladesh inland water transport corporation (biwtc)", "site": "https://biwtc.gov.bd/", "logo": null}, {"name": "office of the commissioner of taxes, taxes zone-15, dhaka", "site": "https://taxeszone15dhaka.gov.bd/", "logo": "logo-45a9afa3.png"}, {"name": "khulna shipyard limited", "site": "https://www.khulnashipyard.gov.bd/", "logo": "logo-3c0271f3.png"}, {"name": "যশোর জেলা প্রশাসক কার্যালয়", "site": "https://jessore.gov.bd/", "logo": null}, {"name": "bangladesh export processing zones authority (bepza)", "site": "https://www.bepza.gov.bd/", "logo": null}, {"name": "national academy for computer training and research (nactar)", "site": "https://nactar.gov.bd/", "logo": null}, {"name": "north-west power generation company limited (nwpgcl)", "site": "https://nwpgcl.gov.bd/", "logo": "logo-d38d0de6.png"}, {"name": "bangladesh parliament secretariat (bps)", "site": "https://www.parliament.gov.bd/", "logo": null}, {"name": "প্রধানমন্ত্রীর কার্যালয়", "site": "https://www.pmo.gov.bd/", "logo": "logo-4f910d56.png"}, {"name": "জাতীয় নিরাপত্তা গোয়েন্দা (nsi)", "site": "https://nsi.gov.bd/", "logo": null}, {"name": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতাল", "site": "https://skh.gov.bd/", "logo": null}, {"name": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতাল", "site": "https://skh.gov.bd/", "logo": null}]};
+var CIRCULARS = DATA.circulars, ORGS = DATA.orgs;
+var STATUSES = ["saved","applied","paid","admit","exam","viva","result"];
+var EDU_ORDER = {SSC:1,HSC:2,Honours:3,Masters:4};
+var DISTRICTS = ["Bagerhat","Bandarban","Barguna","Barishal","Bhola","Bogura","Brahmanbaria","Chandpur","Chapainawabganj","Chattogram","Chuadanga","Comilla","Cox's Bazar","Dhaka","Dinajpur","Faridpur","Feni","Gaibandha","Gazipur","Gopalganj","Habiganj","Jamalpur","Jashore","Jhalokati","Jhenaidah","Joypurhat","Khagrachari","Khulna","Kishoreganj","Kurigram","Kushtia","Lakshmipur","Lalmonirhat","Madaripur","Magura","Manikganj","Meherpur","Moulvibazar","Munshiganj","Mymensingh","Naogaon","Narail","Narayanganj","Narsingdi","Natore","Netrokona","Nilphamari","Noakhali","Pabna","Panchagarh","Patuakhali","Pirojpur","Rajbari","Rajshahi","Rangamati","Rangpur","Satkhira","Shariatpur","Sherpur","Sirajganj","Sunamganj","Sylhet","Tangail","Thakurgaon"];
+var DISTRICT_BN = {Bagerhat:"বাগেরহাট",Bandarban:"বান্দরবান",Barguna:"বরগুনা",Barishal:"বরিশাল",Bhola:"ভোলা",Bogura:"বগুড়া",Brahmanbaria:"ব্রাহ্মণবাড়িয়া",Chandpur:"চাঁদপুর",Chapainawabganj:"চাঁপাইনবাবগঞ্জ",Chattogram:"চট্টগ্রাম",Chuadanga:"চুয়াডাঙ্গা",Comilla:"কুমিল্লা","Cox's Bazar":"কক্সবাজার",Dhaka:"ঢাকা",Dinajpur:"দিনাজপুর",Faridpur:"ফরিদপুর",Feni:"ফেনী",Gaibandha:"গাইবান্ধা",Gazipur:"গাজীপুর",Gopalganj:"গোপালগঞ্জ",Habiganj:"হবিগঞ্জ",Jamalpur:"জামালপুর",Jashore:"যশোর",Jhalokati:"ঝালকাঠি",Jhenaidah:"ঝিনাইদহ",Joypurhat:"জয়পুরহাট",Khagrachari:"খাগড়াছড়ি",Khulna:"খুলনা",Kishoreganj:"কিশোরগঞ্জ",Kurigram:"কুড়িগ্রাম",Kushtia:"কুষ্টিয়া",Lakshmipur:"লক্ষ্মীপুর",Lalmonirhat:"লালমনিরহাট",Madaripur:"মাদারীপুর",Magura:"মাগুরা",Manikganj:"মানিকগঞ্জ",Meherpur:"মেহেরপুর",Moulvibazar:"মৌলভীবাজার",Munshiganj:"মুন্সীগঞ্জ",Mymensingh:"ময়মনসিংহ",Naogaon:"নওগাঁ",Narail:"নড়াইল",Narayanganj:"নারায়ণগঞ্জ",Narsingdi:"নরসিংদী",Natore:"নাটোর",Netrokona:"নেত্রকোণা",Nilphamari:"নীলফামারী",Noakhali:"নোয়াখালী",Pabna:"পাবনা",Panchagarh:"পঞ্চগড়",Patuakhali:"পটুয়াখালী",Pirojpur:"পিরোজপুর",Rajbari:"রাজবাড়ী",Rajshahi:"রাজশাহী",Rangamati:"রাঙ্গামাটি",Rangpur:"রংপুর",Satkhira:"সাতক্ষীরা",Shariatpur:"শরীয়তপুর",Sherpur:"শেরপুর",Sirajganj:"সিরাজগঞ্জ",Sunamganj:"সুনামগঞ্জ",Sylhet:"সিলেট",Tangail:"টাঙ্গাইল",Thakurgaon:"ঠাকুরগাঁও"};
+var STR = {
+bn:{tag:"সরকারি চাকরির সব Circular, Deadline ও Exam Date — Official Source থেকে, এক জায়গায়।",home:"Home",basket:"Basket",tracking:"Tracking",timeline:"Timeline",orgs:"Organisations",profile:"Profile",login:"Login",logout:"Logout",
+hero_h:"সরকারি চাকরির Circular, এক Radar-এ",hero_p:"Deadline, Fee, Grade আর Official Apply Link — সব এক জায়গায়। Login ছাড়াই সব দেখা যাবে; Login করলে তোমার Tracking সব Device-এ Sync থাকবে।",
+st_circ:"টা Circular track হচ্ছে",st_open:"টা Open আছে",st_closing:"টা 7 দিনে Closing",st_orgs:"টা Organisation",
+search_ph:"Organisation, Post বা Keyword খুঁজো…",latest:"Latest Circulars",latest_sub:"যেগুলোর Deadline কাছে, সেগুলো আগে। Search আর Filter দিয়ে তোমার Post খুঁজে নাও।",
+chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee জানা আছে",
+sort_deadline:"Sort: Deadline অনুযায়ী",sort_newest:"Sort: Newest First",sort_fee_low:"Sort: Fee Low to High",sort_fee_high:"Sort: Fee High to Low",
+filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear All Filters",
+fee_100:"৳100 পর্যন্ত",fee_200:"৳101 – ৳200",fee_500:"৳201 – ৳500",fee_500plus:"৳500+",
+results:function(n){return n+"টা Circular পাওয়া গেছে";},no_match:"কোনো Circular মিলছে না — Filter কমিয়ে আবার চেষ্টা করো।",
+details:"Details",apply_now:"Apply Now",closed:"Closed",notice_exam:"Exam Notice",notice_app:"Appointment Notification",
+days_left:function(n){return n===0?"আজই Last Date":n+" দিন বাকি";},deadline:"Deadline",grade:"Grade",vacancy:"Vacancy",post:"Post",
+fee:"Fee",fee_pdf:"ফি: PDF দেখো",fee_unknown:"ফি: জানা নেই",charge:"চার্জ",plus_charge:"+ চার্জ",other_posts:"অন্য Post",no_fee:"No Fee",
+add_basket:"Basket-এ রাখো",in_basket:"✓ Basket-এ আছে",track:"Track করো",tracking_on:"✓ Tracking চলছে",
+eligible_yes:"✓ তুমি Eligible",eligible_no:"Eligible না",eligible_only:"শুধু আমার Eligible Post গুলো",
+basket_h:"Apply Basket & Total Cost",basket_sub:"Apply করতে চাওয়া Post গুলোর মোট Fee, Payment Method আর Steps — এক পেজে পরিষ্কার করে।",
+basket_empty:"Basket এখনো খালি। Home থেকে পছন্দের Post-এ “Basket-এ রাখো” চাপ দিলে এখানে Total Cost দেখা যাবে।",
+basket_total:"Total Apply Cost",selected:function(n){return n+"টা Post selected";},
+known_plus:function(k,n){return "৳"+k+" জানা আছে + "+n+"টির ফি জানা নেই";},all_unknown:"ফি জানা নেই — PDF দেখো",
+partial_note:"মোট আংশিক — যেগুলোর Fee জানা নেই, Official PDF দেখে যোগ করো। অজানা Fee কখনো ৳0 ধরা হয় না।",
+remove:"Remove",track_all:"সবগুলো Tracking-এ নাও",how_pay:"Fee কিভাবে দিবা",
+browse:"Circular দেখো",cost_summary:"Cost Summary",education:"Education",nearest_deadline:"সবচেয়ে কাছের Deadline",
+selected_posts:"Selected Post গুলো",sorted_deadline:"Deadline অনুযায়ী সাজানো — কাছেরটা আগে",
+known_subtotal:"জানা Fee-র Subtotal",unknown_fees:function(n){return n+"টির Fee জানা নেই";},
+copy_summary:"Summary Copy করো",clear_basket:"Basket Clear করো",clear_sure:"Sure? আবার চাপ দাও",
+basket_cleared:"Basket Clear হয়েছে",summary_copied:"Basket Summary Copy হয়েছে",
+urgent_note:function(n){return n+"টা Post-এর Deadline ৩ দিনের মধ্যে — আগে ওগুলোই Apply করো।";},
+closed_note:function(n){return n+"টা Post-এর Deadline শেষ হয়ে গেছে — ওগুলো Remove করে দিতে পারো।";},
+basket_empty_h:"Basket এখনো খালি",tracking_empty_h:"এখনো কিছু Track করছো না",
+trk_total:"মোট Track করা",trk_active:"চলমান Application",trk_done:"Result পর্যন্ত পৌঁছেছে",overall_progress:"সার্বিক Progress",
+next_step_h:"পরের ধাপে কী করবা",change_status:"Status বদলাও",filter_active:"চলমান",filter_done:"Result",
+guide:{saved:"Online Form পূরণ করে Fee দিয়ে দাও — Deadline-এর আগেই Apply complete করো, শেষ দিনের জন্য রেখো না।",
+applied:"Fee দেওয়া বাকি থাকলে এখনই দিয়ে দাও। Confirmation SMS-এর User ID ও Password যত্নে Save রাখো।",
+paid:"Admit Card-এর Notice-এর জন্য অপেক্ষা করো। User ID ও Password হাতের কাছে রাখো — Download-এ লাগবে।",
+admit:"Exam Date, Centre আর Seat Plan ভালো করে দেখে নাও। Admit Card Print করে রাখো।",
+exam:"Result-এর Notice-এর জন্য অপেক্ষা করো। এর মধ্যে পরের Circular গুলোর প্রস্তুতি চালিয়ে যাও।",
+viva:"সব Original Document আর Certificate গুছিয়ে রাখো। Viva-র Date ও জায়গা আবার Check করো।",
+result:"Official Source-এ Final Result Check করো। হয়ে গেলে পরের লক্ষ্যের জন্য নতুন Circular Track করো।"},
+tl_open:"Open Deadline",tl_closing:"৭ দিনে Closing",tl_exam_n:"Exam / Viva Notice",tl_await_n:"Exam Date-এর অপেক্ষায়",
+tl_filter_deadlines:"Deadline",tl_filter_exams:"Exam Notice",tl_filter_awaiting:"অপেক্ষায়",tl_org_all:"সব Organisation",
+tracking_h:"My Applications & Tracking",tracking_sub:"Saved থেকে Result পর্যন্ত — তোমার প্রতিটা Application এখন কোন ধাপে আছে, এক নজরে।",
+tracking_empty:"এখনো কোনো Application Track করছো না। Home থেকে যেকোনো Circular-এ “Track করো” চাপ দিলেই এখানে Progress দেখা যাবে।",
+status:{saved:"Saved",applied:"Applied",paid:"Fee Paid",admit:"Admit Card পেয়েছি",exam:"Exam দিয়েছি",viva:"Viva",result:"Result"},
+next_step:"পরের ধাপে নাও →",untrack:"Tracking বন্ধ করো",
+sync_on:"Login করা আছে — Tracking তোমার Account-এ Save হচ্ছে, সব Device-এ দেখা যাবে।",
+sync_off:"Login করা নেই — Tracking এই Device-এর Browser-এ Save হচ্ছে। সব Device-এ পেতে Login করো।",
+timeline_h:"Exam Timeline",timeline_sub:"কোন Circular-এর Deadline কবে, কোনটার Exam Date announce হয়েছে — ধাপে ধাপে সাজানো।",
+guide_h:"এই Page-টা কিভাবে পড়বা",guide1_h:"১. Application Deadlines",guide1:"যেগুলোতে এখনো Apply করা যাচ্ছে, কাছের Deadline আগে। লাল মানে ৩ দিনের মধ্যে শেষ!",
+guide2_h:"২. Announced Exam / Viva",guide2:"যেসব Circular-এর Exam বা Viva-র Notice এসেছে। Exact Date না থাকলে Notice-এর কথা লেখা আছে — Official PDF দেখো।",
+guide3_h:"৩. Exam-এর অপেক্ষায়",guide3:"Apply শেষ, কিন্তু Exam Date এখনো announce হয়নি। Date এলেই উপরের অংশে চলে যাবে।",
+tl_deadlines:"Application Deadlines",tl_exams:"Announced Exam / Viva Notices",tl_awaiting:"Exam Date-এর অপেক্ষায়",
+exam_tba:"Exam Date এখনো announce হয়নি",exam_date:"Exam Date",
+orgs_h:"Organisations",orgs_sub:"কোন Organisation কতগুলো Circular দিয়েছে, কয়টা এখন Open — Official Website সহ।",
+circ_count:function(n,o){return n+"টা Circular · "+o+"টা Open";},official_site:"Official Website →",
+profile_h:"Profile, Login & Eligibility",profile_sub:"Login করলে Tracking সব Device-এ Sync থাকবে। Education, Age ও District দিলে প্রতিটা Circular-এ Eligibility Check দেখা যাবে।",
+login_h:"Login / Account খোলো",login_p:"Circular দেখতে Login লাগবে না। শুধু Tracking Save/Sync করতে Login লাগবে।",
+email:"Email",password:"Password",signin:"Login করো",signup:"নতুন Account খোলো",google:"Google দিয়ে Login",
+logged_as:"Login করা আছে:",elig_h:"Eligibility Checker",edu:"তোমার Education",age:"তোমার Age",district:"তোমার District",
+save_elig:"Save করো",elig_saved:"Eligibility info Save হয়েছে — এখন Home-এ “শুধু আমার Eligible” চালু করতে পারো।",
+not_stated:"Circular-এ উল্লেখ নেই",min_edu:"Minimum Education",max_age:"Max Age",districts:"District",all_districts:"সব District",
+apply_method:"Apply Method",decoder:"সহজ ভাষায় মানে",official_source:"Official Source",official_pdf:"Official PDF",
+syllabus:"Syllabus",prev_q:"Previous Question",admit:"Admit Card Download",source_post:"Circular Post",
+published:"Published",close:"বন্ধ করো",added_basket:"Basket-এ যোগ হয়েছে",removed_basket:"Basket থেকে সরানো হয়েছে",
+added_track:"Tracking শুরু হয়েছে",removed_track:"Tracking বন্ধ হয়েছে",status_moved:"Status Update হয়েছে",
+rules_h:"Firestore Rules (Admin-এর জন্য)",rules_p:"Firebase Console → Firestore Database → Rules-এ নিচের Rules বসিয়ে Publish করলেই প্রত্যেক User শুধু নিজের Tracking Data পড়তে/লিখতে পারবে। Circular Data Page-এর ভিতরেই থাকে — সবার জন্য Read-only।",
+copy_rules:"Rules Copy করো",copied:"Copy হয়েছে",
+fb_off:"Firebase Load হয়নি (Internet/Connection সমস্যা হতে পারে) — Login ছাড়া সব চলবে, Tracking এই Device-এ Save থাকবে।",
+auth_err:"Login হয়নি — Email/Password ঠিক আছে কিনা দেখো। নতুন হলে “নতুন Account খোলো” চাপ দাও।",
+welcome:"Welcome! Tracking এখন Sync হবে।",bye:"Logout হয়েছে।",
+foot:"সব তথ্য Official Source/PDF থেকে নেওয়া; Apply করার আগে Official Circular-টা নিজে পড়ে নিও। Fee জানা না থাকলে আমরা অনুমান করি না — PDF দেখতে বলি।",
+data_asof:"Circular Data Update:",sms:["Teletalk Pre-paid SIM থেকে SMS করো: NCS <space> User ID লিখে 16222 নম্বরে পাঠাও।","ফিরতি SMS-এ PIN আসবে। তারপর: NCS <space> YES <space> PIN লিখে আবার 16222-এ পাঠাও।","Fee কেটে নেওয়ার পর Confirmation SMS-এ User ID ও Password আসবে — যত্নে রাখো।","Admit Card এলে ওই User ID ও Password দিয়ে Download করতে হবে।"],
+generic:["Apply Link-এ গিয়ে Online Form পূরণ করো।","Circular-এ বলা Method-এ Fee দাও (Bank / Mobile Banking / Teletalk SMS — যেটা বলা আছে)।","Confirmation / User ID যত্নে Save রাখো — Admit Card Download-এ লাগবে।"]},
+en:{tag:"Every government job circular, deadline and exam date — from official sources, in one place.",home:"Home",basket:"Basket",tracking:"Tracking",timeline:"Timeline",orgs:"Organisations",profile:"Profile",login:"Login",logout:"Logout",
+hero_h:"Government job circulars, on one radar",hero_p:"Deadline, fee, grade and the official apply link — all in one place. Browse without logging in; log in to sync your tracking across devices.",
+st_circ:"circulars tracked",st_open:"open now",st_closing:"closing in 7 days",st_orgs:"organisations",
+search_ph:"Search organisation, post or keyword…",latest:"Latest Circulars",latest_sub:"Soonest deadlines first. Use search and filters to find your post.",
+chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee known",
+sort_deadline:"Sort: by deadline",sort_newest:"Sort: newest first",sort_fee_low:"Sort: fee low to high",sort_fee_high:"Sort: fee high to low",
+filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear all filters",
+fee_100:"Up to ৳100",fee_200:"৳101 – ৳200",fee_500:"৳201 – ৳500",fee_500plus:"৳500+",
+results:function(n){return n+" circulars found";},no_match:"No circulars match — try fewer filters.",
+details:"Details",apply_now:"Apply Now",closed:"Closed",notice_exam:"Exam Notice",notice_app:"Appointment Notification",
+days_left:function(n){return n===0?"Last date today":n+" days left";},deadline:"Deadline",grade:"Grade",vacancy:"Vacancy",post:"Post",
+fee:"Fee",fee_pdf:"Fee: check PDF",fee_unknown:"Fee: not stated",charge:"charge",plus_charge:"+ charge",other_posts:"other posts",no_fee:"No Fee",
+add_basket:"Add to Basket",in_basket:"✓ In Basket",track:"Track",tracking_on:"✓ Tracking",
+eligible_yes:"✓ You are eligible",eligible_no:"Not eligible",eligible_only:"Only posts I am eligible for",
+basket_h:"Apply Basket & Total Cost",basket_sub:"Total fee, payment method and steps for every post you want to apply to — on one clear page.",
+basket_empty:"Your basket is empty. Tap “Add to Basket” on any post on Home and the total cost will show here.",
+basket_total:"Total Apply Cost",selected:function(n){return n+" posts selected";},
+known_plus:function(k,n){return "৳"+k+" known + fee unknown for "+n;},all_unknown:"Fee not stated — check the PDF",
+partial_note:"Partial total — add the unknown fees from the official PDFs. An unknown fee is never counted as ৳0.",
+remove:"Remove",track_all:"Track all of these",how_pay:"How to pay the fee",
+browse:"Browse circulars",cost_summary:"Cost Summary",education:"Education",nearest_deadline:"Nearest deadline",
+selected_posts:"Selected posts",sorted_deadline:"Sorted by deadline — soonest first",
+known_subtotal:"Known fees subtotal",unknown_fees:function(n){return "Fee unknown for "+n;},
+copy_summary:"Copy summary",clear_basket:"Clear basket",clear_sure:"Sure? Tap again",
+basket_cleared:"Basket cleared",summary_copied:"Basket summary copied",
+urgent_note:function(n){return n+" post(s) close within 3 days — apply to those first.";},
+closed_note:function(n){return "The deadline has passed for "+n+" post(s) — you can remove them.";},
+basket_empty_h:"Your basket is empty",tracking_empty_h:"Nothing tracked yet",
+trk_total:"Total tracked",trk_active:"In progress",trk_done:"Reached Result",overall_progress:"Overall progress",
+next_step_h:"What to do next",change_status:"Change status",filter_active:"In progress",filter_done:"Result",
+guide:{saved:"Fill in the online form and pay the fee — complete your application before the deadline, don't leave it for the last day.",
+applied:"If the fee is still unpaid, pay it now. Keep the User ID and Password from the confirmation SMS safe.",
+paid:"Wait for the admit card notice. Keep your User ID and Password handy — you will need them to download it.",
+admit:"Check the exam date, centre and seat plan carefully. Print your admit card.",
+exam:"Wait for the result notice. Meanwhile, keep preparing for the next circulars.",
+viva:"Keep all original documents and certificates ready. Re-check the viva date and venue.",
+result:"Check the final result on the official source. Then track a new circular for your next goal."},
+tl_open:"Open deadlines",tl_closing:"Closing in 7 days",tl_exam_n:"Exam / Viva notices",tl_await_n:"Awaiting exam date",
+tl_filter_deadlines:"Deadlines",tl_filter_exams:"Exam notices",tl_filter_awaiting:"Awaiting",tl_org_all:"All organisations",
+tracking_h:"My Applications & Tracking",tracking_sub:"From Saved to Result — where each of your applications stands, at a glance.",
+tracking_empty:"You are not tracking any application yet. Tap “Track” on any circular on Home and its progress will show here.",
+status:{saved:"Saved",applied:"Applied",paid:"Fee Paid",admit:"Admit Card",exam:"Exam Done",viva:"Viva",result:"Result"},
+next_step:"Move to next step →",untrack:"Stop tracking",
+sync_on:"You are logged in — tracking is saved to your account and shows on every device.",
+sync_off:"Not logged in — tracking is saved in this device's browser. Log in to get it on every device.",
+timeline_h:"Exam Timeline",timeline_sub:"When each deadline falls and which exam dates have been announced — laid out step by step.",
+guide_h:"How to read this page",guide1_h:"1. Application Deadlines",guide1:"Posts you can still apply to, soonest deadline first. Red means it closes within 3 days!",
+guide2_h:"2. Announced Exam / Viva",guide2:"Circulars whose exam or viva notice is out. If no exact date is given, the notice text is shown — check the official PDF.",
+guide3_h:"3. Awaiting exam date",guide3:"Applications closed, exam date not announced yet. It moves up as soon as a date is published.",
+tl_deadlines:"Application Deadlines",tl_exams:"Announced Exam / Viva Notices",tl_awaiting:"Awaiting Exam Date",
+exam_tba:"Exam date not announced yet",exam_date:"Exam Date",
+orgs_h:"Organisations",orgs_sub:"How many circulars each organisation has published and how many are open — with official websites.",
+circ_count:function(n,o){return n+" circulars · "+o+" open";},official_site:"Official Website →",
+profile_h:"Profile, Login & Eligibility",profile_sub:"Log in to sync tracking across devices. Add your education, age and district to see an eligibility check on every circular.",
+login_h:"Login / Create account",login_p:"No login needed to browse circulars. Login is only for saving and syncing your tracking.",
+email:"Email",password:"Password",signin:"Log in",signup:"Create account",google:"Continue with Google",
+logged_as:"Logged in as:",elig_h:"Eligibility Checker",edu:"Your education",age:"Your age",district:"Your district",
+save_elig:"Save",elig_saved:"Eligibility info saved — now turn on “Only posts I am eligible for” on Home.",
+not_stated:"Not stated in the circular",min_edu:"Minimum Education",max_age:"Max Age",districts:"District",all_districts:"All districts",
+apply_method:"Apply Method",decoder:"In plain words",official_source:"Official Source",official_pdf:"Official PDF",
+syllabus:"Syllabus",prev_q:"Previous Question",admit:"Admit Card Download",source_post:"Circular Post",
+published:"Published",close:"Close",added_basket:"Added to basket",removed_basket:"Removed from basket",
+added_track:"Tracking started",removed_track:"Tracking stopped",status_moved:"Status updated",
+rules_h:"Firestore Rules (for the admin)",rules_p:"Paste these in Firebase Console → Firestore Database → Rules and Publish: each user can then read/write only their own tracking data. Circular data lives inside this page — read-only for everyone.",
+copy_rules:"Copy rules",copied:"Copied",
+fb_off:"Firebase did not load (connection issue?) — everything works without login; tracking stays saved on this device.",
+auth_err:"Login failed — check your email/password, or create an account if you are new.",
+welcome:"Welcome! Your tracking will now sync.",bye:"Logged out.",
+foot:"Everything comes from official sources/PDFs; always read the official circular before applying. When a fee is not stated we never guess — we point you to the PDF.",
+data_asof:"Circular data updated:",sms:["From a Teletalk pre-paid SIM, SMS: NCS <space> User ID to 16222.","You will get a PIN back. Then SMS: NCS <space> YES <space> PIN to 16222 again.","After the fee is deducted, a confirmation SMS brings your User ID and Password — keep them safe.","Download your admit card later with that User ID and Password."],
+generic:["Open the apply link and fill in the online form.","Pay the fee by the method the circular states (bank / mobile banking / Teletalk SMS).","Save the confirmation / User ID carefully — you will need it for the admit card."]}
+};
+var FIRESTORE_RULES = "rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    // Each signed-in user can only read/write their own data\n    match /users/{uid} {\n      allow read, write: if request.auth != null && request.auth.uid == uid;\n    }\n    match /users/{uid}/{document=**} {\n      allow read, write: if request.auth != null && request.auth.uid == uid;\n    }\n    // Everything else (including any circulars collection) is denied:\n    // circular data is embedded read-only in the page itself.\n    match /{document=**} {\n      allow read, write: if false;\n    }\n  }\n}";
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+var state = {
+  lang: (function(){try{return localStorage.getItem('nr-lang')||'bn';}catch(e){return 'bn';}})(),
+  page: 'home', search:'', chip:'all', sort:'deadline',
+  fOrg:'all', fGrade:'all', fEdu:'all', fFee:'all', eligibleOnly:false, showFilters:false,
+  trackFilter:'all', tlFilter:'all', tlOrg:'all',
+  basket: lsGet('nr-basket',[]), tracked: lsGet('nr-tracked',{}),
+  profile: lsGet('nr-profile',{education:'',age:'',district:''}),
+  user:null, fbReady:false, fbError:false
+};
+function t(){return STR[state.lang];}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+var BN_DIGITS=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+function num(n){var s=String(n);return state.lang==='bn'?s.replace(/\d/g,function(d){return BN_DIGITS[Number(d)];}):s;}
+function dhakaToday(){try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dhaka',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}catch(e){return new Date().toISOString().slice(0,10);}}
+var TODAY = dhakaToday();
+function daysUntil(ds){if(!ds)return null;var a=new Date(ds+'T00:00:00Z').getTime(),b=new Date(TODAY+'T00:00:00Z').getTime();if(isNaN(a)||isNaN(b))return null;return Math.round((a-b)/86400000);}
+function fmtDate(ds){if(!ds)return '—';var d=new Date(ds+'T00:00:00');if(isNaN(d.getTime()))return ds;try{return new Intl.DateTimeFormat(state.lang==='bn'?'bn-BD':'en-GB',{day:'numeric',month:'short',year:'numeric'}).format(d);}catch(e){return ds;}}
+function byId(id){for(var i=0;i<CIRCULARS.length;i++)if(String(CIRCULARS[i].id)===String(id))return CIRCULARS[i];return null;}
+function noticeKind(c){
+  var title=(c.title||'').toLowerCase(), notes=((c.decoder_note||'')+' '+(c.exam_note||'')).toLowerCase();
+  if(/appointment|নিয়োগপত্র|নিয়োগ আদেশ|যোগদান/.test(title)||/appointment (notification|letter|order)|নিয়োগপত্র|যোগদান/.test(notes))return 'appointment';
+  if(/প্রেস বিজ্ঞপ্তি|press notice|press release|লিখিত পরীক্ষা|written exam|পরীক্ষা সংক্রান্ত|exam notice|পদোন্নতি পরীক্ষা|senior scale promotion/.test(title)||/প্রেস বিজ্ঞপ্তি|press notice|exam notice|not a (call for|fresh|new) application|not an application circular|senior scale promotion|promotion examination for serving|not a new (job )?recruitment/.test(notes))return 'exam';
+  return null;
+}
+function isOpen(c){var d=daysUntil(c.deadline);return d!==null&&d>=0&&!noticeKind(c);}
+function feeInfo(c){
+  if(c.fee_bdt==null)return {kind:'unknown'};
+  if(c.fee_bdt===0)return {kind:'free'};
+  var note=c.decoder_note||'', base=c.fee_bdt;
+  function amounts(re){var out=[],m;while((m=re.exec(note))!==null){var v=parseInt(String(m[1]).replace(/,/g,''),10);if(isFinite(v))out.push(v);}return out;}
+  var total=amounts(/(\d[\d,]*)\s+in total/gi)[0]; if(total===undefined)total=null;
+  var charge=amounts(/plus\s+(?:Tk\s*)?(\d[\d,]*)\s+(?:Teletalk\s+)?(?:service\s+)?charge/gi)[0]; if(charge===undefined)charge=null;
+  var plusCharge=/plus VAT/i.test(note);
+  var others=amounts(/(\d[\d,]*)\s*(?:BDT|Tk)\s+for\s+[A-Z]/g).filter(function(v){return v!==base;});
+  others=others.filter(function(v,i){return others.indexOf(v)===i;});
+  return {kind:'known',base:base,total:total,charge:charge,plusCharge:plusCharge,others:others};
+}
+function payable(c){var i=feeInfo(c);if(i.kind==='unknown')return null;if(i.kind==='free')return 0;return i.total!=null?i.total:i.base;}
+function feeChip(c){
+  var i=feeInfo(c);
+  if(i.kind==='unknown'){
+    if(c.pdf_url)return '<a class="fee-chip unknown" target="_blank" rel="noreferrer" href="'+esc(c.pdf_url)+'" aria-label="'+esc(t().fee_pdf)+'">'+esc(t().fee_pdf)+' ↗</a>';
+    return '<span class="fee-chip unknown">'+esc(t().fee_unknown)+'</span>';
+  }
+  if(i.kind==='free')return '<span class="fee-chip">'+esc(t().no_fee)+'</span>';
+  var text;
+  if(i.total!=null&&i.total!==i.base){
+    text=t().fee+': ৳'+num(i.total)+(i.charge!=null?' (৳'+num(i.base)+' + ৳'+num(i.charge)+' '+t().charge+')':'');
+  }else if(i.plusCharge){text=t().fee+': ৳'+num(i.base)+' '+t().plus_charge;}
+  else if(i.others.length&&c.post_name){text=c.post_name+': ৳'+num(i.base)+' · '+t().other_posts+': '+i.others.map(function(o){return '৳'+num(o);}).join('/');}
+  else text=t().fee+': ৳'+num(i.base);
+  return '<span class="fee-chip">'+esc(text)+'</span>';
+}
+function districtMatches(districts,district){
+  var list=districts.toLowerCase();
+  if(list.indexOf(district.toLowerCase())>=0)return true;
+  var bn=DISTRICT_BN[district];return !!bn&&list.indexOf(bn)>=0;
+}
+function eligibility(c){
+  var p=state.profile;
+  if(!p||(!p.education&&!p.age&&!p.district))return 'unknown';
+  var checked=false;
+  if(c.min_education&&p.education){checked=true;if((EDU_ORDER[p.education]||0)<(EDU_ORDER[c.min_education]||0))return 'no';}
+  if(c.max_age!=null&&p.age){checked=true;if(Number(p.age)>c.max_age)return 'no';}
+  if(c.districts&&c.districts!=='all'&&p.district){checked=true;if(!districtMatches(c.districts,p.district))return 'no';}
+  return checked?'yes':'unknown';
+}
+function gradeNum(g){
+  if(!g)return null;
+  var latin=String(g).replace(/[০-৯]/g,function(d){return String('০১২৩৪৫৬৭৮৯'.indexOf(d));});
+  var m=latin.match(/\d+/);return m?parseInt(m[0],10):null;
+}
+function logoHtml(c,size){
+  if(c.logo)return '<img class="logo" src="assets/'+esc(c.logo)+'" alt="'+esc(c.organization||'')+' logo" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;logo-fallback&quot;>◉</span>\'">';
+  var ch=(c.organization||c.title||'?').trim().charAt(0);
+  return '<span class="logo-fallback" aria-hidden="true">'+esc(ch)+'</span>';
+}
+function deadlineBadge(c){
+  var d=daysUntil(c.deadline);if(d===null)return '';
+  if(d<0)return '<span class="badge">'+esc(t().closed)+'</span>';
+  var cls=d<=3?'red':(d<=7?'amber':'green');
+  return '<span class="badge '+cls+'">⏳ '+esc(t().days_left(num(d)))+'</span>';
+}
+function toast(msg){
+  var slot=document.getElementById('toastSlot');
+  slot.innerHTML='<div class="toast" role="status">'+esc(msg)+'</div>';
+  setTimeout(function(){slot.innerHTML='';},2600);
+}
+/* ---------- persistence: localStorage always; Firestore when logged in ---------- */
+var saveTimer=null;
+function persist(){
+  lsSet('nr-basket',state.basket);lsSet('nr-tracked',state.tracked);lsSet('nr-profile',state.profile);
+  if(state.user&&state.fbReady){
+    clearTimeout(saveTimer);
+    saveTimer=setTimeout(function(){
+      try{
+        firebase.firestore().collection('users').doc(state.user.uid).set({
+          basket:state.basket,tracked:state.tracked,profile:state.profile,
+          email:state.user.email||null,updatedAt:new Date().toISOString()
+        },{merge:true}).catch(function(e){console.warn('Firestore save failed',e);});
+      }catch(e){console.warn(e);}
+    },400);
+  }
+}
+function mergeRemote(data){
+  if(!data)return;
+  if(Array.isArray(data.basket))data.basket.forEach(function(id){if(state.basket.indexOf(id)<0)state.basket.push(id);});
+  if(data.tracked)Object.keys(data.tracked).forEach(function(id){
+    var cur=state.tracked[id], rem=data.tracked[id];
+    if(!cur||STATUSES.indexOf(rem)>STATUSES.indexOf(cur))state.tracked[id]=rem;
+  });
+  if(data.profile&&(!state.profile.education&&!state.profile.age&&!state.profile.district))state.profile=data.profile;
+  persist();
+}
+/* ---------- Firebase (free Spark plan; config is public by design) ---------- */
+var FIREBASE_CONFIG={apiKey:"AIzaSyAi52hFuhWxfSe5I7t-beIdnC8beFUK8_k",authDomain:"niyogradar.firebaseapp.com",projectId:"niyogradar",storageBucket:"niyogradar.firebasestorage.app",messagingSenderId:"510298210884",appId:"1:510298210884:web:335a1289d092e332ae3211"};
+function initFirebase(){
+  if(typeof firebase==='undefined'){state.fbError=true;renderAuth();return;}
+  try{
+    firebase.initializeApp(FIREBASE_CONFIG);
+    state.fbReady=true;
+    firebase.auth().onAuthStateChanged(function(user){
+      var was=state.user;state.user=user;renderAuth();
+      if(user){
+        firebase.firestore().collection('users').doc(user.uid).get()
+          .then(function(doc){if(doc.exists)mergeRemote(doc.data());else persist();render();})
+          .catch(function(e){console.warn('Firestore load failed (rules not published yet?)',e);render();});
+        if(!was&&state.page==='profile')toast(t().welcome);
+      }else{render();}
+    });
+  }catch(e){console.warn(e);state.fbError=true;renderAuth();}
+}
+/* ---------- chrome ---------- */
+var PAGES=[['home','⌂'],['basket','🧺'],['tracking','📌'],['timeline','🗓'],['orgs','🏛'],['profile','👤']];
+function pageLabel(p){return {home:t().home,basket:t().basket,tracking:t().tracking,timeline:t().timeline,orgs:t().orgs,profile:t().profile}[p];}
+function renderChrome(){
+  document.getElementById('topTabs').innerHTML=PAGES.map(function(p){
+    return '<button type="button" data-page="'+p[0]+'" class="'+(state.page===p[0]?'on':'')+'">'+esc(pageLabel(p[0]))+'</button>';
+  }).join('');
+  document.getElementById('bottomNav').innerHTML=PAGES.map(function(p){
+    var count=p[0]==='basket'&&state.basket.length?'<span class="count">'+num(state.basket.length)+'</span>':'';
+    return '<button type="button" data-page="'+p[0]+'" class="'+(state.page===p[0]?'on':'')+'"><span class="ic" aria-hidden="true">'+p[1]+'</span>'+esc(pageLabel(p[0]))+count+'</button>';
+  }).join('');
+  document.getElementById('langBtn').textContent=state.lang==='bn'?'EN':'বাংলা';
+  document.getElementById('themeBtn').textContent=document.documentElement.getAttribute('data-theme')==='dark'?'☀':'☾';
+  var latest=CIRCULARS.map(function(c){return c.published_date;}).filter(Boolean).sort().pop();
+  document.getElementById('foot').innerHTML='<b style="color:var(--text)">NiyogRadar</b> — '+esc(t().tag)+'<br>'+esc(t().foot)+(latest?'<br>'+esc(t().data_asof)+' '+esc(fmtDate(latest)):'');
+  renderAuth();
+}
+function renderAuth(){
+  var el=document.getElementById('authArea');if(!el)return;
+  if(state.user){
+    var name=state.user.displayName||state.user.email||'U';
+    el.innerHTML='<button type="button" class="pillbtn" data-page="profile"><span class="avatar">'+esc(name.trim().charAt(0).toUpperCase())+'</span><span class="hide-sm">'+esc(name.split('@')[0])+'</span></button>';
+  }else{
+    el.innerHTML='<button type="button" class="pillbtn primary" data-page="profile">'+esc(t().login)+'</button>';
+  }
+}
+function renderHero(){
+  var slot=document.getElementById('heroSlot');
+  if(state.page!=='home'){slot.innerHTML='';return;}
+  var open=CIRCULARS.filter(isOpen).length;
+  var closing=CIRCULARS.filter(function(c){var d=daysUntil(c.deadline);return isOpen(c)&&d!==null&&d<=7;}).length;
+  slot.innerHTML='<section class="hero"><div class="wrap"><h1>'+esc(t().hero_h)+'</h1><p>'+esc(t().hero_p)+'</p>'
+    +'<div class="stats">'
+    +'<div class="stat"><b>'+num(CIRCULARS.length)+'</b><span>'+esc(t().st_circ)+'</span></div>'
+    +'<div class="stat"><b>'+num(open)+'</b><span>'+esc(t().st_open)+'</span></div>'
+    +'<div class="stat"><b>'+num(closing)+'</b><span>'+esc(t().st_closing)+'</span></div>'
+    +'<div class="stat"><b>'+num(ORGS.length)+'</b><span>'+esc(t().st_orgs)+'</span></div>'
+    +'</div>'
+    +'<div class="searchbar"><label class="box'+(state.search?' has-text':'')+'" id="searchBox"><span class="search-ic" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg></span><input id="searchInput" type="search" placeholder="'+esc(t().search_ph)+'" value="'+esc(state.search)+'" aria-label="'+esc(t().search_ph)+'" autocomplete="off"><button type="button" class="search-clear'+(state.search?' show':'')+'" id="searchClear" aria-label="Clear search">✕</button><span class="search-kbd" aria-hidden="true">/</span></label></div>'
+    +'</div></section>';
+  var inp=document.getElementById('searchInput'), box=document.getElementById('searchBox'), clr=document.getElementById('searchClear');
+  inp.addEventListener('input',function(){
+    state.search=inp.value;
+    box.classList.toggle('has-text',!!inp.value);
+    clr.classList.toggle('show',!!inp.value);
+    renderHomeList();
+  });
+  clr.addEventListener('click',function(){
+    inp.value='';state.search='';
+    box.classList.remove('has-text');clr.classList.remove('show');
+    renderHomeList();inp.focus();
+  });
+}
+/* ---------- home ---------- */
+function filtered(){
+  var q=state.search.trim().toLowerCase();
+  var list=CIRCULARS.filter(function(c){
+    if(q){var hay=((c.organization||'')+' '+(c.post_name||'')+' '+(c.title||'')+' '+(c.grade||'')).toLowerCase();if(hay.indexOf(q)<0)return false;}
+    if(state.chip==='open'&&!isOpen(c))return false;
+    if(state.chip==='closing'){var d=daysUntil(c.deadline);if(!(isOpen(c)&&d!==null&&d<=7))return false;}
+    if(state.chip==='fee'&&c.fee_bdt==null)return false;
+    if(state.fOrg!=='all'&&c.organization!==state.fOrg)return false;
+    if(state.fGrade!=='all'&&String(gradeNum(c.grade))!==state.fGrade)return false;
+    if(state.fEdu!=='all'&&c.min_education!==state.fEdu)return false;
+    if(state.fFee!=='all'){var f=payable(c);if(f==null)return false;
+      if(state.fFee==='100'&&!(f>0&&f<=100))return false;
+      if(state.fFee==='200'&&!(f>100&&f<=200))return false;
+      if(state.fFee==='500'&&!(f>200&&f<=500))return false;
+      if(state.fFee==='500plus'&&!(f>500))return false;}
+    if(state.eligibleOnly&&eligibility(c)!=='yes')return false;
+    return true;
+  });
+  list.sort(function(a,b){
+    if(state.sort==='newest')return String(b.published_date||'').localeCompare(String(a.published_date||''));
+    if(state.sort==='fee_low')return (payable(a)==null?1e9:payable(a))-(payable(b)==null?1e9:payable(b));
+    if(state.sort==='fee_high')return (payable(b)==null?-1:payable(b))-(payable(a)==null?-1:payable(a));
+    var ao=isOpen(a)?0:1,bo=isOpen(b)?0:1;if(ao!==bo)return ao-bo;
+    var ad=a.deadline||'9999',bd=b.deadline||'9999';return ad<bd?-1:ad>bd?1:0;
+  });
+  return list;
+}
+function cardHtml(c){
+  var nk=noticeKind(c), d=daysUntil(c.deadline), closed=d!==null&&d<0;
+  var inBasket=state.basket.indexOf(String(c.id))>=0, tracked=!!state.tracked[c.id];
+  var elig=eligibility(c);
+  var badges='';
+  if(nk)badges+='<span class="badge info">'+esc(nk==='exam'?t().notice_exam:t().notice_app)+'</span>';
+  badges+=deadlineBadge(c);
+  if(c.grade)badges+='<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>';
+  if(elig==='yes')badges+='<span class="badge green">'+esc(t().eligible_yes)+'</span>';
+  if(elig==='no')badges+='<span class="badge amber">'+esc(t().eligible_no)+'</span>';
+  var meta='';
+  if(c.deadline)meta+='<div><span>'+esc(t().deadline)+'</span><b>'+esc(fmtDate(c.deadline))+'</b></div>';
+  if(c.vacancies)meta+='<div><span>'+esc(t().vacancy)+'</span><b>'+num(c.vacancies)+'</b></div>';
+  if(c.min_education)meta+='<div><span>Education</span><b>'+esc(c.min_education)+'</b></div>';
+  if(c.exam_date)meta+='<div><span>'+esc(t().exam_date)+'</span><b>'+esc(fmtDate(c.exam_date))+'</b></div>';
+  var applyBtn;
+  if(nk||closed||!c.apply_url)applyBtn='<button type="button" class="btn grow" disabled>'+esc(nk?(nk==='exam'?t().notice_exam:t().notice_app):t().closed)+'</button>';
+  else applyBtn='<a class="btn primary grow" target="_blank" rel="noreferrer" href="'+esc(c.apply_url)+'">'+esc(t().apply_now)+' ↗</a>';
+  return '<article class="card">'
+    +'<div class="card-top">'+logoHtml(c)+'<div style="min-width:0"><div class="org" title="'+esc(c.organization||c.title)+'">'+esc(c.organization||c.title)+'</div>'
+    +(c.post_name?'<div class="post" title="'+esc(c.post_name)+'">'+esc(t().post)+': '+esc(c.post_name)+'</div>':'<div class="post" title="'+esc(c.title||'')+'">'+esc(c.title||'')+'</div>')
+    +'</div></div>'
+    +'<div class="badges">'+badges+'</div>'
+    +'<div class="meta">'+meta+'</div>'
+    +feeChip(c)
+    +'<div class="card-sub"><button type="button" class="btn small" data-basket="'+esc(c.id)+'">'+esc(inBasket?t().in_basket:t().add_basket)+'</button>'
+    +'<button type="button" class="btn small" data-track="'+esc(c.id)+'">'+esc(tracked?t().tracking_on:t().track)+'</button></div>'
+    +'<div class="card-actions"><button type="button" class="btn grow" data-detail="'+esc(c.id)+'">'+esc(t().details)+'</button>'+applyBtn+'</div>'
+    +'</article>';
+}
+function renderHomeList(){
+  var slot=document.getElementById('homeList');if(!slot)return;
+  var list=filtered();
+  document.getElementById('resultCount').textContent=t().results(num(list.length));
+  slot.innerHTML=list.length?'<div class="grid">'+list.map(cardHtml).join('')+'</div>':'<div class="empty">'+esc(t().no_match)+'</div>';
+}
+function opt(v,label,cur){return '<option value="'+esc(v)+'"'+(String(cur)===String(v)?' selected':'')+'>'+esc(label)+'</option>';}
+function renderHome(){
+  var orgNames=[];CIRCULARS.forEach(function(c){if(c.organization&&orgNames.indexOf(c.organization)<0)orgNames.push(c.organization);});orgNames.sort();
+  var grades=[];CIRCULARS.forEach(function(c){var g=gradeNum(c.grade);if(g&&grades.indexOf(g)<0)grades.push(g);});grades.sort(function(a,b){return a-b;});
+  var chipCounts={
+    all:CIRCULARS.length,
+    open:CIRCULARS.filter(isOpen).length,
+    closing:CIRCULARS.filter(function(c){var d=daysUntil(c.deadline);return isOpen(c)&&d!==null&&d<=7;}).length,
+    fee:CIRCULARS.filter(function(c){return c.fee_bdt!=null;}).length
+  };
+  var chips=[['all',t().chip_all],['open',t().chip_open],['closing',t().chip_closing],['fee',t().chip_fee]];
+  var html='<div class="pagehead home-head"><h2>'+esc(t().latest)+'</h2><p>'+esc(t().latest_sub)+'</p></div>'
+    +'<div class="chips home-chips">'+chips.map(function(ch){return '<button type="button" class="chip '+(state.chip===ch[0]?'on':'')+'" data-chip="'+ch[0]+'" aria-pressed="'+(state.chip===ch[0])+'"><span class="dot" aria-hidden="true"></span>'+esc(ch[1])+'<span class="chip-n">'+num(chipCounts[ch[0]])+'</span></button>';}).join('')+'</div>'
+    +'<div class="toolbar home-toolbar"><select id="sortSel" aria-label="Sort">'
+    +opt('deadline',t().sort_deadline,state.sort)+opt('newest',t().sort_newest,state.sort)+opt('fee_low',t().sort_fee_low,state.sort)+opt('fee_high',t().sort_fee_high,state.sort)
+    +'</select><button type="button" class="btn small" id="filterToggle">⚙ '+esc(t().filters)+'</button>'
+    +'<label class="row" style="gap:7px;font-weight:600"><input type="checkbox" id="eligOnly" '+(state.eligibleOnly?'checked':'')+' style="width:20px;height:20px"> '+esc(t().eligible_only)+'</label>'
+    +'<span class="spacer"></span><span id="resultCount" style="color:var(--dim);font-weight:600"></span></div>';
+  if(state.showFilters){
+    html+='<div class="filters">'
+      +'<div class="field"><label>'+esc(t().f_org)+'</label><select id="fOrg">'+opt('all',t().all,state.fOrg)+orgNames.map(function(o){return opt(o,o,state.fOrg);}).join('')+'</select></div>'
+      +'<div class="field"><label>'+esc(t().f_grade)+'</label><select id="fGrade">'+opt('all',t().all,state.fGrade)+grades.map(function(g){return opt(String(g),t().grade+'-'+num(g),state.fGrade);}).join('')+'</select></div>'
+      +'<div class="field"><label>'+esc(t().f_edu)+'</label><select id="fEdu">'+opt('all',t().all,state.fEdu)+['SSC','HSC','Honours','Masters'].map(function(e){return opt(e,e,state.fEdu);}).join('')+'</select></div>'
+      +'<div class="field"><label>'+esc(t().f_fee)+'</label><select id="fFee">'+opt('all',t().all,state.fFee)+opt('100',t().fee_100,state.fFee)+opt('200',t().fee_200,state.fFee)+opt('500',t().fee_500,state.fFee)+opt('500plus',t().fee_500plus,state.fFee)+'</select></div>'
+      +'<div class="filter-clear"><button type="button" class="btn small" id="clearFilters">'+esc(t().clear)+'</button></div></div>';
+  }
+  html+='<div id="homeList"></div>';
+  document.getElementById('app').innerHTML=html;
+  renderHomeList();
+  document.getElementById('sortSel').addEventListener('change',function(e){state.sort=e.target.value;renderHomeList();});
+  document.getElementById('filterToggle').addEventListener('click',function(){state.showFilters=!state.showFilters;renderHome();});
+  document.getElementById('eligOnly').addEventListener('change',function(e){state.eligibleOnly=e.target.checked;renderHomeList();});
+  [['fOrg','fOrg'],['fGrade','fGrade'],['fEdu','fEdu'],['fFee','fFee']].forEach(function(pair){
+    var el=document.getElementById(pair[0]);if(el)el.addEventListener('change',function(e){state[pair[1]]=e.target.value;renderHomeList();});
+  });
+  var cf=document.getElementById('clearFilters');
+  if(cf)cf.addEventListener('click',function(){state.fOrg=state.fGrade=state.fEdu=state.fFee='all';state.chip='all';state.search='';state.eligibleOnly=false;render();});
+}
+/* ---------- detail modal ---------- */
+function paySteps(c){
+  var hay=((c.apply_method||'')+' '+(c.apply_url||'')).toLowerCase();
+  return hay.indexOf('teletalk')>=0?t().sms:t().generic;
+}
+function openDetail(id){
+  var c=byId(id);if(!c)return;
+  var nk=noticeKind(c), d=daysUntil(c.deadline), closed=d!==null&&d<0;
+  var links='';
+  if(c.apply_url&&!nk&&!closed)links+='<a class="btn primary" target="_blank" rel="noreferrer" href="'+esc(c.apply_url)+'">'+esc(t().apply_now)+' ↗</a>';
+  if(c.pdf_url)links+='<a class="btn" target="_blank" rel="noreferrer" href="'+esc(c.pdf_url)+'">'+esc(t().official_pdf)+' ↗</a>';
+  if(c.official_url)links+='<a class="btn" target="_blank" rel="noreferrer" href="'+esc(c.official_url)+'">'+esc(t().official_source)+' ↗</a>';
+  if(c.source_url)links+='<a class="btn" target="_blank" rel="noreferrer" href="'+esc(c.source_url)+'">'+esc(t().source_post)+' ↗</a>';
+  if(c.syllabus_url)links+='<a class="btn" target="_blank" rel="noreferrer" href="'+esc(c.syllabus_url)+'">'+esc(t().syllabus)+' ↗</a>';
+  if(c.prev_question_url)links+='<a class="btn" target="_blank" rel="noreferrer" href="'+esc(c.prev_question_url)+'">'+esc(t().prev_q)+' ↗</a>';
+  if(c.admit_card_url)links+='<a class="btn" target="_blank" rel="noreferrer" href="'+esc(c.admit_card_url)+'">'+esc(t().admit)+' ↗</a>';
+  function kv(label,val){return '<div><span>'+esc(label)+'</span><b>'+esc(val||t().not_stated)+'</b></div>';}
+  var inBasket=state.basket.indexOf(String(c.id))>=0, tracked=!!state.tracked[c.id];
+  document.getElementById('modalSlot').innerHTML='<div class="modal-back" id="modalBack"><div class="modal" role="dialog" aria-modal="true" aria-label="'+esc(c.organization||c.title)+'">'
+    +'<div class="row"><div class="card-top" style="flex:1;min-width:0">'+logoHtml(c)+'<div style="min-width:0"><div class="org" style="font-size:1.2rem">'+esc(c.organization||c.title)+'</div>'
+    +(c.post_name?'<div class="post">'+esc(t().post)+': '+esc(c.post_name)+'</div>':'')+'</div></div>'
+    +'<button type="button" class="iconbtn" id="modalClose" aria-label="'+esc(t().close)+'">✕</button></div>'
+    +'<div class="badges" style="margin-top:12px">'+(nk?'<span class="badge info">'+esc(nk==='exam'?t().notice_exam:t().notice_app)+'</span>':'')+deadlineBadge(c)+(c.grade?'<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>':'')+'</div>'
+    +'<div style="margin-top:14px">'+feeChip(c)+'</div>'
+    +'<div class="kv">'
+    +kv(t().deadline,c.deadline?fmtDate(c.deadline):null)
+    +kv(t().vacancy,c.vacancies?num(c.vacancies):null)
+    +kv(t().min_edu,c.min_education)
+    +kv(t().max_age,c.max_age?num(c.max_age):null)
+    +kv(t().districts,c.districts==='all'?t().all_districts:c.districts)
+    +kv(t().apply_method,c.apply_method)
+    +kv(t().exam_date,c.exam_date?fmtDate(c.exam_date):(c.exam_note||t().exam_tba))
+    +kv(t().published,c.published_date?fmtDate(c.published_date):null)
+    +'</div>'
+    +(c.decoder_note?'<div class="panel" style="box-shadow:none"><h3>'+esc(t().decoder)+'</h3><p style="margin:0">'+esc(c.decoder_note)+'</p></div>':'')
+    +'<h3 style="margin:16px 0 4px">'+esc(t().how_pay)+'</h3><ol class="steps">'+paySteps(c).map(function(s){return '<li>'+esc(s)+'</li>';}).join('')+'</ol>'
+    +'<div class="linklist">'+links+'</div>'
+    +'<div class="card-sub"><button type="button" class="btn" data-basket="'+esc(c.id)+'">'+esc(inBasket?t().in_basket:t().add_basket)+'</button>'
+    +'<button type="button" class="btn" data-track="'+esc(c.id)+'">'+esc(tracked?t().tracking_on:t().track)+'</button></div>'
+    +'</div></div>';
+  document.getElementById('modalClose').addEventListener('click',closeDetail);
+  document.getElementById('modalBack').addEventListener('click',function(e){if(e.target.id==='modalBack')closeDetail();});
+}
+function closeDetail(){document.getElementById('modalSlot').innerHTML='';}
+/* ---------- basket ---------- */
+function basketFeeHtml(c){
+  var i=feeInfo(c);
+  if(i.kind==='unknown'){
+    var inner='<b>'+esc(c.pdf_url?t().fee_pdf:t().fee_unknown)+'</b><span>'+esc(t().fee)+'</span>';
+    if(c.pdf_url)return '<a class="bi-fee unknown" target="_blank" rel="noreferrer" href="'+esc(c.pdf_url)+'" aria-label="'+esc(t().fee_pdf)+'">'+inner+'</a>';
+    return '<div class="bi-fee unknown">'+inner+'</div>';
+  }
+  if(i.kind==='free')return '<div class="bi-fee"><b>'+esc(t().no_fee)+'</b><span>'+esc(t().fee)+'</span></div>';
+  var sub=t().fee;
+  if(i.total!=null&&i.total!==i.base&&i.charge!=null)sub='৳'+num(i.base)+' + ৳'+num(i.charge)+' '+t().charge;
+  else if(i.plusCharge)sub=t().fee+' '+t().plus_charge;
+  else if(i.others.length&&c.post_name)sub=t().other_posts+': '+i.others.map(function(o){return '৳'+num(o);}).join(' / ');
+  return '<div class="bi-fee"><b>৳'+num(payable(c))+'</b><span>'+esc(sub)+'</span></div>';
+}
+function renderBasket(){
+  var items=state.basket.map(byId).filter(Boolean);
+  var head='<div class="pagehead basket-head"><h2>'+esc(t().basket_h)+'</h2><p>'+esc(t().basket_sub)+'</p></div>';
+  var basketIcon='<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M8.5 8 12 3l3.5 5"/><path d="M9.5 12v4M14.5 12v4"/></svg>';
+  if(!items.length){
+    document.getElementById('app').innerHTML=head+'<div class="panel basket-empty"><span class="bs-ic">'+basketIcon+'</span><h3>'+esc(t().basket_empty_h)+'</h3><p>'+esc(t().basket_empty)+'</p><button type="button" class="btn primary" data-page="home">'+esc(t().browse)+' →</button></div>';
+    return;
+  }
+  items=items.slice().sort(function(a,b){
+    var ao=isOpen(a)?0:1,bo=isOpen(b)?0:1;if(ao!==bo)return ao-bo;
+    return String(a.deadline||'9999').localeCompare(String(b.deadline||'9999'));
+  });
+  var known=0,unknown=0,knownCount=0,openCount=0,closingCount=0,urgentCount=0,closedCount=0,nearest=null;
+  items.forEach(function(c){
+    var pay=payable(c);
+    if(pay==null)unknown++;else{known+=pay;knownCount++;}
+    var d=daysUntil(c.deadline);
+    if(isOpen(c)){openCount++;if(d<=7)closingCount++;if(d<=3)urgentCount++;if(!nearest||String(c.deadline)<String(nearest.deadline))nearest=c;}
+    else if(d!==null&&d<0)closedCount++;
+  });
+  var totalMain,totalSub='';
+  if(unknown===0)totalMain='<b>৳'+num(known)+'</b>';
+  else if(known>0){totalMain='<b>৳'+num(known)+'</b>';totalSub='<small>+ '+esc(t().unknown_fees(num(unknown)))+'</small>';}
+  else totalMain='<b class="amber">'+esc(t().all_unknown)+'</b>';
+  var feePct=Math.round(knownCount/items.length*100);
+  var alerts='';
+  if(urgentCount)alerts+='<p class="note warn basket-alert"><span aria-hidden="true">⚠</span><span>'+esc(t().urgent_note(num(urgentCount)))+'</span></p>';
+  if(closedCount)alerts+='<p class="note basket-alert danger"><span aria-hidden="true">⚠</span><span>'+esc(t().closed_note(num(closedCount)))+'</span></p>';
+  var itemsHtml='<div class="basket-listhead"><h3>'+esc(t().selected_posts)+' ('+num(items.length)+')</h3><span>'+esc(t().sorted_deadline)+'</span></div>'+alerts
+    +items.map(function(c){
+      var nk=noticeKind(c),d=daysUntil(c.deadline),closed=d!==null&&d<0;
+      var applyBtn;
+      if(c.apply_url&&isOpen(c))applyBtn='<a class="btn primary" target="_blank" rel="noreferrer" href="'+esc(c.apply_url)+'">'+esc(t().apply_now)+' ↗</a>';
+      else applyBtn='<button type="button" class="btn" disabled>'+esc(nk?(nk==='exam'?t().notice_exam:t().notice_app):t().closed)+'</button>';
+      function cell(label,val){return '<div><span>'+esc(label)+'</span><b>'+esc(val||t().not_stated)+'</b></div>';}
+      return '<article class="basket-item"><div class="bi-top">'+logoHtml(c)
+        +'<div class="bi-main"><div class="org">'+esc(c.organization||c.title)+'</div>'
+        +(c.post_name?'<div class="post">'+esc(t().post)+': '+esc(c.post_name)+'</div>':'<div class="post">'+esc(c.title||'')+'</div>')
+        +'<div class="badges">'+(nk?'<span class="badge info">'+esc(nk==='exam'?t().notice_exam:t().notice_app)+'</span>':'')+deadlineBadge(c)
+        +(c.grade?'<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>':'')+'</div></div>'
+        +basketFeeHtml(c)+'</div>'
+        +'<div class="meta bi-meta">'
+        +cell(t().deadline,c.deadline?fmtDate(c.deadline):null)
+        +cell(t().grade,c.grade)
+        +cell(t().vacancy,c.vacancies?num(c.vacancies):null)
+        +cell(t().education,c.min_education)
+        +'</div>'
+        +(c.apply_method?'<div class="bi-method"><b>'+esc(t().apply_method)+':</b> '+esc(c.apply_method)+'</div>':'')
+        +'<details class="bi-pay"><summary><span>'+esc(t().how_pay)+'</span><span class="chev" aria-hidden="true">⌄</span></summary><ol class="steps">'+paySteps(c).map(function(step){return '<li>'+esc(step)+'</li>';}).join('')+'</ol></details>'
+        +'<div class="bi-actions"><button type="button" class="btn" data-detail="'+esc(c.id)+'">'+esc(t().details)+'</button>'+applyBtn
+        +'<button type="button" class="btn danger-ghost" data-basket="'+esc(c.id)+'">'+esc(t().remove)+'</button></div>'
+        +'</article>';
+    }).join('');
+  var summaryHtml='<aside class="panel basket-summary" aria-label="'+esc(t().cost_summary)+'">'
+    +'<div class="bs-head"><span class="bs-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21V3Z"/><path d="M9 8h6M9 12h6"/></svg></span><div><h3>'+esc(t().cost_summary)+'</h3><p>'+esc(t().selected(num(items.length)))+'</p></div></div>'
+    +'<dl class="bs-rows">'
+    +'<div><dt>'+esc(t().chip_open)+'</dt><dd>'+num(openCount)+' / '+num(items.length)+'</dd></div>'
+    +'<div><dt>'+esc(t().chip_closing)+'</dt><dd'+(closingCount?' class="amber"':'')+'>'+num(closingCount)+'</dd></div>'
+    +'<div><dt>'+esc(t().nearest_deadline)+'</dt><dd>'+(nearest?esc(fmtDate(nearest.deadline)):'—')+'</dd></div>'
+    +'<div><dt>'+esc(t().known_subtotal)+'</dt><dd>'+(knownCount?'৳'+num(known):'—')+'</dd></div>'
+    +(unknown?'<div><dt>'+esc(t().unknown_fees(num(unknown)))+'</dt><dd class="amber">'+esc(t().fee_pdf)+'</dd></div>':'')
+    +'<div><dt>'+esc(t().chip_fee)+'</dt><dd>'+num(knownCount)+' / '+num(items.length)+'</dd></div>'
+    +'</dl>'
+    +'<div class="bs-bar" role="img" aria-label="'+esc(t().chip_fee)+': '+num(knownCount)+' / '+num(items.length)+'"><i style="width:'+feePct+'%"></i></div>'
+    +'<div class="bs-total"><span>'+esc(t().basket_total)+'</span>'+totalMain+totalSub+'</div>'
+    +(unknown?'<p class="note warn">⚠ '+esc(t().partial_note)+'</p>':'')
+    +'<div class="bs-actions"><button type="button" class="btn primary js-track-all">'+esc(t().track_all)+'</button>'
+    +'<button type="button" class="btn" id="copyBasket">'+esc(t().copy_summary)+'</button>'
+    +'<button type="button" class="btn" data-page="home">'+esc(t().browse)+'</button>'
+    +'<button type="button" class="btn danger-ghost" id="clearBasket">'+esc(t().clear_basket)+'</button></div>'
+    +'</aside>';
+  var sticky='<div class="basket-stickybar"><div class="bsb-total"><span>'+esc(t().basket_total)+' · '+esc(t().selected(num(items.length)))+'</span>'
+    +(known>0||unknown===0?'<b>৳'+num(known)+(unknown?' +':'')+'</b>':'<b class="amber">'+esc(t().all_unknown)+'</b>')
+    +'</div><button type="button" class="btn primary js-track-all">'+esc(t().track_all)+'</button></div>';
+  document.getElementById('app').innerHTML=head+'<div class="basket-layout"><div class="basket-items">'+itemsHtml+'</div>'+summaryHtml+'</div>'+sticky;
+  Array.prototype.forEach.call(document.querySelectorAll('.js-track-all'),function(btn){
+    btn.addEventListener('click',function(){
+      items.forEach(function(c){if(!state.tracked[c.id])state.tracked[c.id]='saved';});
+      persist();toast(t().added_track);state.page='tracking';render();window.scrollTo(0,0);
+    });
+  });
+  document.getElementById('copyBasket').addEventListener('click',function(){
+    var lines=[t().basket_h+' — NiyogRadar'];
+    items.forEach(function(c){
+      var pay=payable(c);
+      lines.push('- '+(c.organization||c.title)+(c.post_name?' — '+c.post_name:'')+' | '+t().deadline+': '+(c.deadline?fmtDate(c.deadline):t().not_stated)+' | '+t().fee+': '+(pay==null?t().fee_unknown:'৳'+num(pay)));
+    });
+    lines.push(t().basket_total+': '+(known>0||unknown===0?'৳'+num(known):t().all_unknown)+(unknown&&known>0?' + '+t().unknown_fees(num(unknown)):''));
+    var text=lines.join('\n');
+    function done(){toast(t().summary_copied);}
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);done();
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,fallback);
+    else fallback();
+  });
+  var clearBtn=document.getElementById('clearBasket'),armed=false,armTimer=null;
+  clearBtn.addEventListener('click',function(){
+    if(!armed){
+      armed=true;clearBtn.textContent=t().clear_sure;clearBtn.classList.remove('danger-ghost');clearBtn.classList.add('danger-solid');
+      armTimer=setTimeout(function(){armed=false;clearBtn.textContent=t().clear_basket;clearBtn.classList.add('danger-ghost');clearBtn.classList.remove('danger-solid');},3500);
+      return;
+    }
+    clearTimeout(armTimer);state.basket=[];persist();toast(t().basket_cleared);render();
+  });
+}
+/* ---------- tracking ---------- */
+function stepperHtml(status){
+  var idx=STATUSES.indexOf(status);
+  return '<div class="trk-stepper" role="img" aria-label="'+esc(t().status[status])+'">'+STATUSES.map(function(s,i){
+    var cls=i<idx?'done':(i===idx?'now':'');
+    return '<div class="trk-step '+cls+'">'+esc(t().status[s])+'</div>';
+  }).join('')+'</div>';
+}
+function renderTracking(){
+  var entries=Object.keys(state.tracked).map(function(id){return {id:id,c:byId(id),status:state.tracked[id]};}).filter(function(e){return e.c;});
+  var head='<div class="pagehead trk-head"><h2>'+esc(t().tracking_h)+'</h2><p>'+esc(t().tracking_sub)+'</p></div>';
+  var syncHtml='<div class="panel trk-sync"><span class="bs-ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(state.user?'<path d="M7 18a4.5 4.5 0 1 1 .6-8.96A6 6 0 0 1 19.3 11 3.8 3.8 0 0 1 18 18H7Z"/><path d="m9.5 14.5 2 2 3.5-4"/>':'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>')+'</svg></span>'
+    +'<p>'+esc(state.user?t().sync_on:t().sync_off)+'</p>'
+    +(state.user?'':'<button type="button" class="btn primary" data-page="profile">'+esc(t().login)+'</button>')+'</div>';
+  if(!entries.length){
+    document.getElementById('app').innerHTML=head+syncHtml
+      +'<div class="panel trk-empty"><span class="bs-ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><h3>'+esc(t().tracking_empty_h)+'</h3><p>'+esc(t().tracking_empty)+'</p><button type="button" class="btn primary" data-page="home">'+esc(t().browse)+' →</button></div>';
+    return;
+  }
+  entries.sort(function(a,b){
+    var ao=isOpen(a.c)?0:1,bo=isOpen(b.c)?0:1;if(ao!==bo)return ao-bo;
+    var ad=a.c.deadline||a.c.exam_date||'9999',bd=b.c.deadline||b.c.exam_date||'9999';
+    return String(ad).localeCompare(String(bd));
+  });
+  var active=entries.filter(function(e){return e.status!=='result';});
+  var doneCount=entries.length-active.length;
+  var avgPct=Math.round(entries.reduce(function(sum,e){return sum+STATUSES.indexOf(e.status)/(STATUSES.length-1);},0)/entries.length*100);
+  var nearest=null;
+  entries.forEach(function(e){if(isOpen(e.c)&&(!nearest||String(e.c.deadline)<String(nearest.c.deadline)))nearest=e;});
+  var dist=STATUSES.map(function(s){
+    var n=entries.filter(function(e){return e.status===s;}).length;
+    return '<span class="badge'+(n?' green':'')+'">'+esc(t().status[s])+' <b>'+num(n)+'</b></span>';
+  }).join('');
+  var statsHtml='<div class="trk-stats">'
+    +'<div class="trk-stat"><b>'+num(entries.length)+'</b><span>'+esc(t().trk_total)+'</span></div>'
+    +'<div class="trk-stat"><b>'+num(active.length)+'</b><span>'+esc(t().trk_active)+'</span></div>'
+    +'<div class="trk-stat"><b>'+num(doneCount)+'</b><span>'+esc(t().trk_done)+'</span></div>'
+    +'<div class="trk-stat"><b'+(nearest&&daysUntil(nearest.c.deadline)<=7?' class="amber"':'')+'>'+(nearest?esc(fmtDate(nearest.c.deadline)):'—')+'</b><span>'+esc(t().nearest_deadline)+'</span></div>'
+    +'</div>'
+    +'<div class="panel trk-overview"><div class="row"><h3>'+esc(t().overall_progress)+'</h3><span class="spacer"></span><b>'+num(avgPct)+'%</b></div>'
+    +'<div class="trk-bar-row"><div class="bs-bar" role="img" aria-label="'+esc(t().overall_progress)+': '+num(avgPct)+'%"><i style="width:'+avgPct+'%"></i></div></div>'
+    +'<div class="trk-dist">'+dist+'</div></div>';
+  var filters=[['all',t().chip_all,entries.length],['active',t().filter_active,active.length],['done',t().filter_done,doneCount]];
+  var filterHtml='<div class="chips trk-filters">'+filters.map(function(f){
+    return '<button type="button" class="chip '+(state.trackFilter===f[0]?'on':'')+'" data-track-filter="'+f[0]+'" aria-pressed="'+(state.trackFilter===f[0])+'"><span class="dot" aria-hidden="true"></span>'+esc(f[1])+'<span class="chip-n">'+num(f[2])+'</span></button>';
+  }).join('')+'</div>';
+  var shown=entries.filter(function(e){
+    if(state.trackFilter==='active')return e.status!=='result';
+    if(state.trackFilter==='done')return e.status==='result';
+    return true;
+  });
+  var cardsHtml=shown.length?shown.map(function(e){
+    var c=e.c,status=e.status,idx=STATUSES.indexOf(status);
+    var pct=Math.round(idx/(STATUSES.length-1)*100);
+    var dateLine='';
+    if((status==='saved'||status==='applied')&&c.deadline)dateLine=' <b>'+esc(t().deadline)+': '+esc(fmtDate(c.deadline))+'</b>';
+    else if((status==='paid'||status==='admit'||status==='exam')&&c.exam_date)dateLine=' <b>'+esc(t().exam_date)+': '+esc(fmtDate(c.exam_date))+'</b>';
+    return '<article class="trk-card"><div class="trk-top">'+logoHtml(c)
+      +'<div style="min-width:0"><div class="org">'+esc(c.organization||c.title)+'</div>'
+      +(c.post_name?'<div class="post">'+esc(t().post)+': '+esc(c.post_name)+'</div>':'')
+      +'<div class="badges">'+deadlineBadge(c)
+      +(c.deadline?'<span class="badge">'+esc(t().deadline)+': '+esc(fmtDate(c.deadline))+'</span>':'')
+      +(c.exam_date?'<span class="badge info">'+esc(t().exam_date)+': '+esc(fmtDate(c.exam_date))+'</span>':'')
+      +(c.grade?'<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>':'')
+      +'</div></div>'
+      +'<span class="trk-status-pill">'+esc(t().status[status])+'</span></div>'
+      +'<div class="trk-progress-row"><span>'+esc(t().overall_progress)+'</span><div class="bs-bar" role="img" aria-label="'+esc(t().overall_progress)+': '+num(pct)+'%"><i style="width:'+pct+'%"></i></div><b>'+num(pct)+'%</b></div>'
+      +stepperHtml(status)
+      +'<div class="trk-guide"><span class="bs-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span><div><b>'+esc(t().next_step_h)+'</b><p>'+esc(t().guide[status])+dateLine+'</p></div></div>'
+      +'<div class="trk-actions"><div class="field"><label for="status-'+esc(c.id)+'">'+esc(t().change_status)+'</label><select id="status-'+esc(c.id)+'" data-status="'+esc(c.id)+'">'
+      +STATUSES.map(function(s){return opt(s,t().status[s],status);}).join('')+'</select></div>'
+      +(idx<STATUSES.length-1?'<button type="button" class="btn primary" data-advance="'+esc(c.id)+'">'+esc(t().next_step)+'</button>':'<button type="button" class="btn" disabled>'+esc(t().status.result)+' ✓</button>')
+      +'<button type="button" class="btn" data-detail="'+esc(c.id)+'">'+esc(t().details)+'</button>'
+      +'<button type="button" class="btn danger-ghost" data-untrack="'+esc(c.id)+'">'+esc(t().untrack)+'</button></div>'
+      +'</article>';
+  }).join(''):'<div class="empty">'+esc(t().no_match)+'</div>';
+  document.getElementById('app').innerHTML=head+syncHtml+statsHtml+filterHtml+cardsHtml;
+}
+/* ---------- timeline ---------- */
+function dateBox(ds){
+  if(!ds)return '<div class="tl-date grey"><b>?</b><span>'+esc(t().exam_tba)+'</span></div>';
+  var d=new Date(ds+'T00:00:00');
+  var day=num(d.getDate());
+  var mon;try{mon=new Intl.DateTimeFormat(state.lang==='bn'?'bn-BD':'en-GB',{month:'short'}).format(d);}catch(e){mon='';}
+  var left=daysUntil(ds);
+  var cls=left===null?'grey':(left<0?'grey':(left<=3?'red':(left<=7?'amber':'')));
+  var pill=left===null?'':(left<0?t().closed:t().days_left(num(left)));
+  return '<div class="tl-date '+cls+'"><b>'+esc(day)+'</b><span>'+esc(mon)+' '+esc(num(d.getFullYear()))+'</span>'+(pill?'<small>'+esc(pill)+'</small>':'')+'</div>';
+}
+function monthLabel(ds){
+  if(!ds)return t().exam_tba;
+  var d=new Date(ds+'T00:00:00');if(isNaN(d.getTime()))return ds;
+  try{return new Intl.DateTimeFormat(state.lang==='bn'?'bn-BD':'en-GB',{month:'long',year:'numeric'}).format(d);}catch(e){return ds;}
+}
+function timelineRow(c,extra){
+  var nk=noticeKind(c);
+  var pdfBtn=c.pdf_url?'<a class="btn" target="_blank" rel="noreferrer" href="'+esc(c.pdf_url)+'">'+esc(t().official_pdf)+' ↗</a>':'<button type="button" class="btn" disabled>'+esc(t().official_pdf)+'</button>';
+  var applyBtn=(isOpen(c)&&c.apply_url)?'<a class="btn primary" target="_blank" rel="noreferrer" href="'+esc(c.apply_url)+'">'+esc(t().apply_now)+' ↗</a>':'<button type="button" class="btn" disabled>'+esc(nk?(nk==='exam'?t().notice_exam:t().notice_app):t().closed)+'</button>';
+  return '<div class="tl-row">'+dateBox(extra==='exam'?c.exam_date:c.deadline)
+    +'<div class="tl-main"><div class="org">'+esc(c.organization||c.title)+'</div>'
+    +(c.post_name?'<div class="post">'+esc(t().post)+': '+esc(c.post_name)+'</div>':'')
+    +'<div class="badges">'+deadlineBadge(c)
+    +(c.deadline?'<span class="badge">'+esc(t().deadline)+': '+esc(fmtDate(c.deadline))+'</span>':'')
+    +(c.exam_date?'<span class="badge info">'+esc(t().exam_date)+': '+esc(fmtDate(c.exam_date))+'</span>':'')
+    +(c.grade?'<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>':'')
+    +(c.vacancies?'<span class="badge">'+esc(t().vacancy)+': '+num(c.vacancies)+'</span>':'')
+    +'</div>'
+    +(extra==='exam'&&c.exam_note?'<p class="tl-note">'+esc(c.exam_note)+'</p>':'')
+    +(extra==='await'?'<p class="tl-note">'+esc(t().exam_tba)+'</p>':'')
+    +'<div class="tl-fee">'+feeChip(c)+'</div>'
+    +'<div class="tl-actions"><button type="button" class="btn" data-detail="'+esc(c.id)+'">'+esc(t().details)+'</button>'+pdfBtn+applyBtn+'</div>'
+    +'</div></div>';
+}
+function tlGrouped(list,extra,dateOf){
+  if(!list.length)return '<div class="tl-empty">'+esc(t().no_match)+'</div>';
+  var html='',lastMonth=null;
+  list.forEach(function(c){
+    var m=monthLabel(dateOf(c));
+    if(m!==lastMonth){html+='<div class="tl-month"><span>'+esc(m)+'</span></div>';lastMonth=m;}
+    html+=timelineRow(c,extra);
+  });
+  return html;
+}
+function renderTimeline(){
+  var allDeadlines=CIRCULARS.filter(isOpen).sort(function(a,b){return String(a.deadline).localeCompare(String(b.deadline));});
+  var allExams=CIRCULARS.filter(function(c){return c.exam_date||c.exam_note;})
+    .sort(function(a,b){return String(a.exam_date||'9999').localeCompare(String(b.exam_date||'9999'));});
+  var examIds=allExams.map(function(c){return String(c.id);});
+  var allAwaiting=CIRCULARS.filter(function(c){
+    var d=daysUntil(c.deadline);
+    return d!==null&&d<0&&examIds.indexOf(String(c.id))<0&&!noticeKind(c);
+  }).sort(function(a,b){return String(b.deadline).localeCompare(String(a.deadline));});
+  var orgCounts={};
+  [allDeadlines,allExams,allAwaiting].forEach(function(list){list.forEach(function(c){
+    var org=c.organization||c.title||'—';orgCounts[org]=(orgCounts[org]||0)+1;
+  });});
+  var orgNames=Object.keys(orgCounts).sort();
+  if(state.tlOrg!=='all'&&orgNames.indexOf(state.tlOrg)<0)state.tlOrg='all';
+  function byOrg(list){return state.tlOrg==='all'?list:list.filter(function(c){return (c.organization||c.title||'—')===state.tlOrg;});}
+  var deadlines=byOrg(allDeadlines),exams=byOrg(allExams),awaiting=byOrg(allAwaiting);
+  var closing=deadlines.filter(function(c){var d=daysUntil(c.deadline);return d!==null&&d<=7;}).length;
+  var totalRows=deadlines.length+exams.length+awaiting.length;
+  var head='<div class="pagehead tl-head"><h2>'+esc(t().timeline_h)+'</h2><p>'+esc(t().timeline_sub)+'</p></div>';
+  var statsHtml='<div class="tl-stats">'
+    +'<div class="trk-stat"><b>'+num(deadlines.length)+'</b><span>'+esc(t().tl_open)+'</span></div>'
+    +'<div class="trk-stat"><b'+(closing?' class="amber"':'')+'>'+num(closing)+'</b><span>'+esc(t().tl_closing)+'</span></div>'
+    +'<div class="trk-stat"><b>'+num(exams.length)+'</b><span>'+esc(t().tl_exam_n)+'</span></div>'
+    +'<div class="trk-stat"><b>'+num(awaiting.length)+'</b><span>'+esc(t().tl_await_n)+'</span></div>'
+    +'</div>';
+  var filters=[['all',t().chip_all,totalRows,'#18a058'],['deadlines',t().tl_filter_deadlines,deadlines.length,'#e07b00'],['exams',t().tl_filter_exams,exams.length,'#1e6aa8'],['awaiting',t().tl_filter_awaiting,awaiting.length,'#8a9a8f']];
+  var toolbarHtml='<div class="tl-toolbar"><div class="chips tl-filters">'+filters.map(function(f){
+    return '<button type="button" class="chip '+(state.tlFilter===f[0]?'on':'')+'" data-tl-filter="'+f[0]+'" aria-pressed="'+(state.tlFilter===f[0])+'"><span class="dot" style="background:'+f[3]+'" aria-hidden="true"></span>'+esc(f[1])+'<span class="chip-n">'+num(f[2])+'</span></button>';
+  }).join('')+'</div>'
+    +'<div class="tl-orgrow"><label for="tlOrgSel">'+esc(t().f_org)+'</label><select id="tlOrgSel">'
+    +opt('all',t().tl_org_all+' ('+num(orgNames.reduce(function(sum,o){return sum+orgCounts[o];},0))+')',state.tlOrg)
+    +orgNames.map(function(o){return opt(o,o+' ('+num(orgCounts[o])+')',state.tlOrg);}).join('')
+    +'</select></div></div>';
+  var guideHtml='';
+  if(state.tlFilter==='all'){
+    guideHtml='<div class="panel"><h3 style="text-align:center;margin:0">'+esc(t().guide_h)+'</h3><div class="tl-guide">'
+      +'<div class="g"><span class="bs-ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><b>'+esc(t().guide1_h)+'</b><p>'+esc(t().guide1)+'</p></div>'
+      +'<div class="g"><span class="bs-ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><b>'+esc(t().guide2_h)+'</b><p>'+esc(t().guide2)+'</p></div>'
+      +'<div class="g"><span class="bs-ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/></svg></span><b>'+esc(t().guide3_h)+'</b><p>'+esc(t().guide3)+'</p></div>'
+      +'</div></div>';
+  }
+  function section(icon,title,count,body){
+    return '<section class="panel tl-section"><div class="tl-sec-head"><span class="bs-ic">'+icon+'</span><h3>'+esc(title)+'</h3><span class="tl-count">'+num(count)+'</span></div>'+body+'</section>';
+  }
+  var clockIcon='<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>';
+  var docIcon='<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>';
+  var waitIcon='<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/></svg>';
+  var sectionsHtml='';
+  if(state.tlFilter==='all'||state.tlFilter==='deadlines')
+    sectionsHtml+=section(clockIcon,t().tl_deadlines,deadlines.length,tlGrouped(deadlines,'deadline',function(c){return c.deadline;}));
+  if(state.tlFilter==='all'||state.tlFilter==='exams')
+    sectionsHtml+=section(docIcon,t().tl_exams,exams.length,tlGrouped(exams,'exam',function(c){return c.exam_date;}));
+  if(state.tlFilter==='all'||state.tlFilter==='awaiting')
+    sectionsHtml+=section(waitIcon,t().tl_awaiting,awaiting.length,tlGrouped(awaiting,'await',function(c){return c.deadline;}));
+  document.getElementById('app').innerHTML=head+statsHtml+toolbarHtml+guideHtml+sectionsHtml;
+  document.getElementById('tlOrgSel').addEventListener('change',function(e){state.tlOrg=e.target.value;renderTimeline();});
+}
+/* ---------- organisations ---------- */
+function renderOrgs(){
+  var html='<div class="pagehead"><h2>'+esc(t().orgs_h)+'</h2><p>'+esc(t().orgs_sub)+'</p></div><div class="orggrid">'
+    +ORGS.map(function(o){
+      var mine=CIRCULARS.filter(function(c){return (c.organization||'').trim().toLowerCase()===o.name.trim().toLowerCase();});
+      var open=mine.filter(isOpen).length;
+      var fake={logo:o.logo,organization:o.name,title:o.name};
+      return '<div class="orgcard">'+logoHtml(fake)+'<div style="min-width:0"><div class="org">'+esc(o.name)+'</div>'
+        +'<div class="post">'+esc(t().circ_count(num(mine.length),num(open)))+'</div>'
+        +(o.site?'<a href="'+esc(o.site)+'" target="_blank" rel="noreferrer" style="font-weight:600;display:inline-block;padding:6px 0">'+esc(t().official_site)+'</a>':'')
+        +'</div></div>';
+    }).join('')+'</div>';
+  document.getElementById('app').innerHTML=html;
+}
+/* ---------- profile / login / eligibility ---------- */
+function renderProfile(){
+  var p=state.profile;
+  var authHtml;
+  if(state.user){
+    authHtml='<div class="row"><span class="avatar">'+esc((state.user.displayName||state.user.email||'U').trim().charAt(0).toUpperCase())+'</span>'
+      +'<div><b>'+esc(state.user.displayName||'')+'</b><div style="color:var(--dim)">'+esc(t().logged_as)+' '+esc(state.user.email||'')+'</div></div>'
+      +'<span class="spacer"></span><button type="button" class="btn" id="logoutBtn">'+esc(t().logout)+'</button></div>'
+      +'<p class="note" style="margin-top:14px">☁ '+esc(t().sync_on)+'</p>';
+  }else{
+    authHtml='<p>'+esc(t().login_p)+'</p>'
+      +(state.fbError?'<p class="note warn">'+esc(t().fb_off)+'</p>':'')
+      +'<form id="authForm"><div class="field" style="margin-bottom:12px"><label>'+esc(t().email)+'</label><input type="email" id="authEmail" required autocomplete="email" placeholder="you@example.com"></div>'
+      +'<div class="field" style="margin-bottom:14px"><label>'+esc(t().password)+'</label><input type="password" id="authPass" required minlength="6" autocomplete="current-password" placeholder="••••••••"></div>'
+      +'<div class="row"><button type="submit" class="btn primary grow" id="signinBtn">'+esc(t().signin)+'</button>'
+      +'<button type="button" class="btn grow" id="signupBtn">'+esc(t().signup)+'</button></div></form>'
+      +'<button type="button" class="btn" id="googleBtn" style="width:100%;margin-top:12px"><b style="color:#4285f4">G</b> '+esc(t().google)+'</button>'
+      +'<p class="note" style="margin-top:14px">📱 '+esc(t().sync_off)+'</p>';
+  }
+  var html='<div class="pagehead"><h2>'+esc(t().profile_h)+'</h2><p>'+esc(t().profile_sub)+'</p></div>'
+    +'<div class="authgrid"><div class="panel"><h3>'+esc(t().login_h)+'</h3>'+authHtml+'</div>'
+    +'<div class="panel"><h3>'+esc(t().elig_h)+'</h3><form id="eligForm">'
+    +'<div class="field" style="margin-bottom:12px"><label>'+esc(t().edu)+'</label><select id="eligEdu">'+opt('',t().all,p.education)+['SSC','HSC','Honours','Masters'].map(function(e){return opt(e,e,p.education);}).join('')+'</select></div>'
+    +'<div class="field" style="margin-bottom:12px"><label>'+esc(t().age)+'</label><input type="number" id="eligAge" min="15" max="60" value="'+esc(p.age||'')+'" placeholder="25"></div>'
+    +'<div class="field" style="margin-bottom:14px"><label>'+esc(t().district)+'</label><select id="eligDistrict">'+opt('',t().all,p.district)+DISTRICTS.map(function(d){return opt(d,d+(DISTRICT_BN[d]?' · '+DISTRICT_BN[d]:''),p.district);}).join('')+'</select></div>'
+    +'<button type="submit" class="btn primary" style="width:100%">'+esc(t().save_elig)+'</button></form></div></div>'
+    +'<div class="panel"><h3>'+esc(t().rules_h)+'</h3><p>'+esc(t().rules_p)+'</p>'
+    +'<pre class="rules">'+esc(FIRESTORE_RULES)+'</pre>'
+    +'<button type="button" class="btn small" id="copyRules">'+esc(t().copy_rules)+'</button></div>';
+  document.getElementById('app').innerHTML=html;
+  var form=document.getElementById('authForm');
+  if(form)form.addEventListener('submit',function(e){e.preventDefault();authAction(false);});
+  var su=document.getElementById('signupBtn');if(su)su.addEventListener('click',function(){authAction(true);});
+  var gb=document.getElementById('googleBtn');if(gb)gb.addEventListener('click',googleLogin);
+  var lo=document.getElementById('logoutBtn');if(lo)lo.addEventListener('click',function(){
+    if(state.fbReady)firebase.auth().signOut().then(function(){toast(t().bye);});
+  });
+  document.getElementById('eligForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    state.profile={education:document.getElementById('eligEdu').value,age:document.getElementById('eligAge').value,district:document.getElementById('eligDistrict').value};
+    persist();toast(t().elig_saved);
+  });
+  document.getElementById('copyRules').addEventListener('click',function(){
+    function done(){toast(t().copied);}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(FIRESTORE_RULES).then(done,done);
+    else done();
+  });
+}
+function authAction(signup){
+  if(!state.fbReady){toast(t().fb_off);return;}
+  var email=document.getElementById('authEmail').value.trim(), pass=document.getElementById('authPass').value;
+  var fn=signup?firebase.auth().createUserWithEmailAndPassword(email,pass):firebase.auth().signInWithEmailAndPassword(email,pass);
+  fn.catch(function(e){console.warn(e);toast(t().auth_err);});
+}
+function googleLogin(){
+  if(!state.fbReady){toast(t().fb_off);return;}
+  var provider=new firebase.auth.GoogleAuthProvider();
+  firebase.auth().signInWithPopup(provider).catch(function(e){console.warn(e);toast(t().auth_err);});
+}
+/* ---------- render + events ---------- */
+function render(){
+  renderChrome();renderHero();
+  if(state.page==='home')renderHome();
+  else if(state.page==='basket')renderBasket();
+  else if(state.page==='tracking')renderTracking();
+  else if(state.page==='timeline')renderTimeline();
+  else if(state.page==='orgs')renderOrgs();
+  else if(state.page==='profile')renderProfile();
+}
+function goto(page){state.page=page;closeDetail();render();window.scrollTo(0,0);}
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-page],[data-chip],[data-detail],[data-basket],[data-track],[data-advance],[data-untrack],[data-track-filter],[data-tl-filter]');
+  if(!el)return;
+  if(el.hasAttribute('data-page')){e.preventDefault();goto(el.getAttribute('data-page'));return;}
+  if(el.hasAttribute('data-chip')){state.chip=el.getAttribute('data-chip');renderHome();return;}
+  if(el.hasAttribute('data-track-filter')){state.trackFilter=el.getAttribute('data-track-filter');renderTracking();return;}
+  if(el.hasAttribute('data-tl-filter')){state.tlFilter=el.getAttribute('data-tl-filter');renderTimeline();return;}
+  if(el.hasAttribute('data-detail')){openDetail(el.getAttribute('data-detail'));return;}
+  if(el.hasAttribute('data-basket')){
+    var id=String(el.getAttribute('data-basket')), i=state.basket.indexOf(id);
+    if(i>=0){state.basket.splice(i,1);toast(t().removed_basket);}else{state.basket.push(id);toast(t().added_basket);}
+    persist();var wasModal=!!document.getElementById('modalBack');render();if(wasModal)openDetail(id);return;
+  }
+  if(el.hasAttribute('data-track')){
+    var tid=el.getAttribute('data-track');
+    if(state.tracked[tid]){delete state.tracked[tid];toast(t().removed_track);}
+    else{state.tracked[tid]='saved';toast(t().added_track);}
+    persist();var wm=!!document.getElementById('modalBack');render();if(wm)openDetail(tid);return;
+  }
+  if(el.hasAttribute('data-advance')){
+    var aid=el.getAttribute('data-advance'), idx=STATUSES.indexOf(state.tracked[aid]);
+    if(idx>=0&&idx<STATUSES.length-1){state.tracked[aid]=STATUSES[idx+1];persist();toast(t().status_moved);render();}
+    return;
+  }
+  if(el.hasAttribute('data-untrack')){
+    delete state.tracked[el.getAttribute('data-untrack')];persist();toast(t().removed_track);render();return;
+  }
+});
+document.addEventListener('change',function(e){
+  var el=e.target.closest('[data-status]');
+  if(el){state.tracked[el.getAttribute('data-status')]=el.value;persist();toast(t().status_moved);render();}
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){closeDetail();return;}
+  if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey){
+    var tag=(e.target&&e.target.tagName)||'';
+    if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||(e.target&&e.target.isContentEditable))return;
+    var inp=document.getElementById('searchInput');
+    if(inp){e.preventDefault();inp.focus();inp.select();}
+  }
+});
+document.getElementById('brandLink').addEventListener('click',function(e){e.preventDefault();goto('home');});
+document.getElementById('langBtn').addEventListener('click',function(){
+  state.lang=state.lang==='bn'?'en':'bn';
+  try{localStorage.setItem('nr-lang',state.lang);}catch(err){}
+  document.documentElement.lang=state.lang;render();
+});
+document.getElementById('themeBtn').addEventListener('click',function(){
+  var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',next);
+  try{localStorage.setItem('nr-theme',next);}catch(err){}
+  renderChrome();
+});
+render();
+initFirebase();
+</script>
+</body>
+</html>
