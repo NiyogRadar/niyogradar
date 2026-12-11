@@ -657,6 +657,73 @@ nav.tabs a,.bottomnav a{text-decoration:none}
 .faq details[open] summary::after{content:"–"}
 .faq details p{margin:0 4px 14px;line-height:1.65}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---------- user-friendly UI pass ---------- */
+html{scroll-behavior:smooth}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid rgba(242,201,76,.85);outline-offset:2px}
+button.stat{font:inherit;color:inherit;cursor:pointer;transition:transform .22s ease,background .22s ease,border-color .22s ease}
+button.stat:hover{transform:translateY(-3px);background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.55)}
+button.stat:active{transform:translateY(-1px) scale(.98)}
+.quick-search{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:16px auto 0;max-width:820px}
+.quick-search>span{font-size:.9rem;font-weight:600;opacity:.92}
+.qchip{border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:8px 15px;font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;min-height:40px;transition:transform .2s ease,background .2s ease,color .2s ease}
+.qchip:hover{background:#fff;color:#0b5d34;transform:translateY(-2px)}
+.qchip:active{transform:scale(.96)}
+.qchip.on{background:#f2c94c;color:#3a2a00;border-color:transparent}
+.card-top[data-detail]{cursor:pointer}
+.org-btn{background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;color:inherit}
+.org-btn:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.badge.new{background:#f2c94c;color:#3a2a00}
+.fcount{background:#e09a00;color:#3a2a00;border-radius:999px;padding:0 8px;font-weight:800;font-size:.8rem;line-height:1.6}
+.load-more-wrap{text-align:center;margin:22px 0 4px}
+.showing-count{display:block;color:var(--dim);font-weight:600;margin-bottom:10px;font-size:.95rem}
+.load-more-btn{min-width:min(340px,100%)}
+.empty .empty-ic{font-size:2rem;display:block;margin-bottom:8px}
+.empty h3{margin:0 0 6px;color:var(--text)}
+.empty p{margin:0 auto 16px;max-width:460px}
+#miniBar{display:none;position:fixed;top:62px;left:0;right:0;z-index:55}
+body.mini-on #miniBar{display:block;animation:miniIn .32s cubic-bezier(.22,1,.36,1)}
+@keyframes miniIn{from{transform:translateY(-110%);opacity:0}to{transform:none;opacity:1}}
+.mini-inner{max-width:1180px;margin:8px auto 0;padding:0 16px}
+.mini-box{display:flex;gap:8px;align-items:center;background:color-mix(in srgb,var(--surface) 95%,transparent);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:16px;padding:8px;box-shadow:var(--shadow-lg)}
+.mini-box input{flex:1;min-width:0;border:1px solid transparent;background:var(--surface2);color:var(--text);border-radius:11px;padding:10px 13px;min-height:44px;font:inherit;font-size:1rem;outline:0}
+.mini-box input:focus{border-color:var(--accent2);box-shadow:0 0 0 3.5px rgba(242,201,76,.45)}
+.mini-open{flex:none;border:1.5px solid var(--border);background:var(--surface);color:var(--dim);border-radius:999px;padding:9px 15px;font:inherit;font-weight:700;font-size:.92rem;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.mini-open .dot{width:8px;height:8px;border-radius:50%;background:#18a058;flex:none}
+.mini-open.on{background:linear-gradient(135deg,var(--accent2),var(--accent));border-color:transparent;color:var(--on-accent)}
+.mini-open.on .dot{background:#f2c94c}
+.mini-count{flex:none;font-weight:700;color:var(--dim);white-space:nowrap;padding-right:6px;font-size:.92rem}
+#basketBar{display:none;position:fixed;left:50%;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:85;transform:translateX(-50%)}
+body.has-basketbar #basketBar{display:block;animation:bbIn .38s cubic-bezier(.22,1,.36,1)}
+@keyframes bbIn{from{transform:translate(-50%,150%);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+.bb-inner{display:flex;align-items:center;gap:16px;background:#10241a;color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:10px 10px 10px 18px;box-shadow:var(--shadow-lg);max-width:calc(100vw - 24px)}
+:root[data-theme="dark"] .bb-inner{background:#1c3a28}
+.bb-text{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+.bb-text span{font-size:.85rem;opacity:.85;white-space:nowrap}
+.bb-text b{font-size:1.08rem;white-space:nowrap}
+.bb-inner .btn{flex:none}
+#backTop{display:none;position:fixed;right:18px;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:84;width:50px;height:50px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--accent);font-size:1.3rem;line-height:1;cursor:pointer;box-shadow:var(--shadow-lg)}
+body.scrolled #backTop{display:block;animation:btIn .25s ease}
+@keyframes btIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+body.has-basketbar #backTop{bottom:calc(94px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.toast{display:flex;gap:12px;align-items:center;justify-content:center;width:max-content;max-width:calc(100vw - 24px);border-radius:18px;padding:10px 12px 10px 18px}
+.toast span{white-space:nowrap}
+.toast button{background:#f2c94c;color:#3a2a00;border:0;border-radius:999px;padding:7px 15px;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap;min-height:36px}
+@media(max-width:1024px){
+ #basketBar{left:12px;right:12px;bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:none}
+ @keyframes bbIn{from{transform:translateY(170%);opacity:0}to{transform:none;opacity:1}}
+ .bb-inner{justify-content:space-between}
+ #backTop{bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ body.has-basketbar #backTop{bottom:calc(172px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ body.has-basketbar .toast{bottom:calc(176px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media(max-width:640px){
+ .mini-inner{padding:0 12px}
+ .mini-count{display:none}
+ .mini-open{padding-inline:12px}
+ .bb-text b{font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -675,6 +742,9 @@ nav.tabs a,.bottomnav a{text-decoration:none}
 <footer><div class="wrap" id="foot"></div></footer>
 <nav class="bottomnav" id="bottomNav" aria-label="Mobile"></nav>
 <div id="modalSlot"></div>
+<div id="miniBar"><div class="mini-inner"><div class="mini-box"><input id="miniSearch" type="search" autocomplete="off"><button type="button" class="mini-open" id="miniOpen" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span id="miniOpenLbl">Open Now</span></button><span class="mini-count" id="miniCount"></span></div></div></div>
+<div id="basketBar" aria-live="polite"></div>
+<button type="button" id="backTop" aria-label="Back to top">↑</button>
 <div id="toastSlot"></div>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" integrity="sha384-ZaR6mWzmJtrRibZ1Vm7SoHFr8OXjyAuGAXalGDKqbxFT18oi/z+oZLIRFkpeNor1" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" integrity="sha384-I1LYojsZ5RM1cOda44Z2h42Qa6YfsQ1XkXxREnhp4ueYBR/4d1pG1K+NZM537Vsj" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -694,11 +764,11 @@ st_circ:"টা Circular track হচ্ছে",st_open:"টা Open আছে",
 search_ph:"Organisation, Post বা Keyword খুঁজো…",latest:"Latest Circulars",latest_sub:"যেগুলোর Deadline কাছে, সেগুলো আগে। Search আর Filter দিয়ে তোমার Post খুঁজে নাও।",
 chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee জানা আছে",
 sort_deadline:"Sort: Deadline অনুযায়ী",sort_newest:"Sort: Newest First",sort_fee_low:"Sort: Fee Low to High",sort_fee_high:"Sort: Fee High to Low",
-filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear All Filters",
+filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear All Filters",popular:"জনপ্রিয় Search:",show_more:function(n){return "আরও "+n+"টা Circular দেখাও";},showing:function(a,b){return a+" / "+b+"টা Circular দেখাচ্ছে";},basket_view:"Basket দেখো",tracking_view:"Tracking দেখো",back_top:"উপরে যাও",new_badge:"নতুন",no_match_h:"কিছু পাওয়া যায়নি",clear_search:"Search মুছো",search_mini:"Circular খুঁজো…",
 fee_100:"৳100 পর্যন্ত",fee_200:"৳101 – ৳200",fee_500:"৳201 – ৳500",fee_500plus:"৳500+",
 results:function(n){return n+"টা Circular পাওয়া গেছে";},no_match:"কোনো Circular মিলছে না — Filter কমিয়ে আবার চেষ্টা করো।",
 details:"Details",apply_now:"Apply Now",closed:"Closed",notice_exam:"Exam Notice",notice_app:"Appointment Notification",
-days_left:function(n){return n===0?"আজই Last Date":n+" দিন বাকি";},deadline:"Deadline",grade:"Grade",vacancy:"Vacancy",post:"Post",
+days_left:function(n){return n===0?"আজই Last Date":n===1?"কালই Last Date":n+" দিন বাকি";},deadline:"Deadline",grade:"Grade",vacancy:"Vacancy",post:"Post",
 fee:"Fee",fee_pdf:"ফি: PDF দেখো",fee_unknown:"ফি: জানা নেই",charge:"চার্জ",plus_charge:"+ চার্জ",other_posts:"অন্য Post",no_fee:"No Fee",
 add_basket:"Basket-এ রাখো",in_basket:"✓ Basket-এ আছে",track:"Track করো",tracking_on:"✓ Tracking চলছে",
 eligible_yes:"✓ তুমি Eligible",eligible_no:"Eligible না",eligible_only:"শুধু আমার Eligible Post গুলো",
@@ -773,11 +843,11 @@ st_circ:"circulars tracked",st_open:"open now",st_closing:"closing in 7 days",st
 search_ph:"Search organisation, post or keyword…",latest:"Latest Circulars",latest_sub:"Soonest deadlines first. Use search and filters to find your post.",
 chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee known",
 sort_deadline:"Sort: by deadline",sort_newest:"Sort: newest first",sort_fee_low:"Sort: fee low to high",sort_fee_high:"Sort: fee high to low",
-filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear all filters",
+filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear all filters",popular:"Popular:",show_more:function(n){return "Show "+n+" more circulars";},showing:function(a,b){return "Showing "+a+" of "+b+" circulars";},basket_view:"View Basket",tracking_view:"View Tracking",back_top:"Back to top",new_badge:"New",no_match_h:"Nothing found",clear_search:"Clear search",search_mini:"Search circulars…",
 fee_100:"Up to ৳100",fee_200:"৳101 – ৳200",fee_500:"৳201 – ৳500",fee_500plus:"৳500+",
 results:function(n){return n+" circulars found";},no_match:"No circulars match — try fewer filters.",
 details:"Details",apply_now:"Apply Now",closed:"Closed",notice_exam:"Exam Notice",notice_app:"Appointment Notification",
-days_left:function(n){return n===0?"Last date today":n+" days left";},deadline:"Deadline",grade:"Grade",vacancy:"Vacancy",post:"Post",
+days_left:function(n){return n===0?"Last date today":n===1?"Last date tomorrow":n+" days left";},deadline:"Deadline",grade:"Grade",vacancy:"Vacancy",post:"Post",
 fee:"Fee",fee_pdf:"Fee: check PDF",fee_unknown:"Fee: not stated",charge:"charge",plus_charge:"+ charge",other_posts:"other posts",no_fee:"No Fee",
 add_basket:"Add to Basket",in_basket:"✓ In Basket",track:"Track",tracking_on:"✓ Tracking",
 eligible_yes:"✓ You are eligible",eligible_no:"Not eligible",eligible_only:"Only posts I am eligible for",
@@ -853,7 +923,7 @@ var state = {
   lang: (function(){try{return localStorage.getItem('nr-lang')||'bn';}catch(e){return 'bn';}})(),
   page: 'home', search:'', chip:'all', sort:'deadline',
   fOrg:'all', fGrade:'all', fEdu:'all', fFee:'all', eligibleOnly:false, showFilters:false,
-  trackFilter:'all', tlFilter:'all', tlOrg:'all',
+  trackFilter:'all', tlFilter:'all', tlOrg:'all', homeLimit:12,
   basket: lsGet('nr-basket',[]), tracked: lsGet('nr-tracked',{}),
   profile: lsGet('nr-profile',{education:'',age:'',district:''}),
   user:null, fbReady:false, fbError:false
@@ -945,10 +1015,56 @@ function deadlineBadge(c){
   var cls=d<=3?'red':(d<=7?'amber':'green');
   return '<span class="badge '+cls+'">⏳ '+esc(t().days_left(num(d)))+'</span>';
 }
-function toast(msg){
+var toastTimer=null;
+function toast(msg,actLabel,actPage){
   var slot=document.getElementById('toastSlot');
-  slot.innerHTML='<div class="toast" role="status">'+esc(msg)+'</div>';
-  setTimeout(function(){slot.innerHTML='';},2600);
+  slot.innerHTML='<div class="toast" role="status"><span>'+esc(msg)+'</span>'
+    +(actLabel&&actPage?'<button type="button" id="toastAct">'+esc(actLabel)+' →</button>':'')+'</div>';
+  var btn=document.getElementById('toastAct');
+  if(btn)btn.addEventListener('click',function(){slot.innerHTML='';goto(actPage);});
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){slot.innerHTML='';},actLabel?4600:2600);
+}
+function clearAllFilters(){
+  state.fOrg=state.fGrade=state.fEdu=state.fFee='all';state.chip='all';state.search='';
+  state.eligibleOnly=false;state.homeLimit=12;render();
+}
+function scrollToList(){
+  var app=document.getElementById('app');if(!app)return;
+  var y=app.getBoundingClientRect().top+window.pageYOffset-72;
+  window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
+}
+function renderBasketBar(){
+  var bar=document.getElementById('basketBar');if(!bar)return;
+  var items=state.basket.map(byId).filter(Boolean);
+  var show=items.length>0&&state.page!=='basket';
+  document.body.classList.toggle('has-basketbar',show);
+  if(!show){bar.innerHTML='';return;}
+  var known=0,unknown=0;
+  items.forEach(function(c){var p=payable(c);if(p==null)unknown++;else known+=p;});
+  var total=(known>0||unknown===0)?'৳'+num(known)+(unknown?' +':''):t().all_unknown;
+  bar.innerHTML='<div class="bb-inner"><div class="bb-text"><span>'+esc(t().basket)+' · '+esc(t().selected(num(items.length)))+'</span>'
+    +'<b>'+esc(total)+'</b></div>'
+    +'<button type="button" class="btn primary" data-page="basket">'+esc(t().basket_view)+' →</button></div>';
+}
+function syncMini(count){
+  var inp=document.getElementById('miniSearch');
+  if(inp){inp.placeholder=t().search_mini;inp.setAttribute('aria-label',t().search_ph);
+    if(document.activeElement!==inp)inp.value=state.search;}
+  var open=document.getElementById('miniOpen');
+  if(open){open.classList.toggle('on',state.chip==='open');
+    open.setAttribute('aria-pressed',state.chip==='open'?'true':'false');}
+  var lbl=document.getElementById('miniOpenLbl');if(lbl)lbl.textContent=t().chip_open;
+  var cnt=document.getElementById('miniCount');
+  if(cnt&&count!=null)cnt.textContent=t().results(num(count));
+  var bt=document.getElementById('backTop');if(bt)bt.setAttribute('aria-label',t().back_top);
+}
+function updateScrollUi(){
+  var y=window.pageYOffset||0;
+  document.body.classList.toggle('scrolled',y>700);
+  var hero=document.getElementById('heroSlot');
+  var showMini=state.page==='home'&&hero&&y>hero.offsetHeight+140;
+  document.body.classList.toggle('mini-on',!!showMini);
 }
 /* ---------- persistence: localStorage always; Firestore when logged in ---------- */
 var saveTimer=null;
@@ -1036,7 +1152,7 @@ function renderChrome(){
     +'<button type="button" class="foot-about-btn'+(state.page==='about'?' on':'')+'" data-page="about"'+(state.page==='about'?' aria-current="page"':'')+'>'+esc(t().about)+'</button>'
     +(latest?'<span class="foot-updated"><span class="dot" aria-hidden="true"></span>'+esc(t().data_asof)+' '+esc(fmtDate(latest))+'</span>':'')
     +'</div>';
-  renderAuth();
+  renderAuth();renderBasketBar();syncMini();
 }
 function renderAuth(){
   var el=document.getElementById('authArea');if(!el)return;
@@ -1052,33 +1168,45 @@ function renderHero(){
   if(state.page!=='home'){slot.innerHTML='';return;}
   var open=CIRCULARS.filter(isOpen).length;
   var closing=CIRCULARS.filter(function(c){var d=daysUntil(c.deadline);return isOpen(c)&&d!==null&&d<=7;}).length;
+  var quick=['BPSC','সহকারী পরিচালক','কম্পিউটার','অফিস সহকারী','SSC','HSC'];
   slot.innerHTML='<section class="hero"><div class="wrap"><h1>'+esc(t().hero_h)+'</h1><p>'+esc(t().hero_p)+'</p>'
     +'<div class="stats">'
-    +'<div class="stat"><b>'+num(CIRCULARS.length)+'</b><span>'+esc(t().st_circ)+'</span></div>'
-    +'<div class="stat"><b>'+num(open)+'</b><span>'+esc(t().st_open)+'</span></div>'
-    +'<div class="stat"><b>'+num(closing)+'</b><span>'+esc(t().st_closing)+'</span></div>'
-    +'<div class="stat"><b>'+num(ORGS.length)+'</b><span>'+esc(t().st_orgs)+'</span></div>'
+    +'<button type="button" class="stat" data-stat="all"><b>'+num(CIRCULARS.length)+'</b><span>'+esc(t().st_circ)+'</span></button>'
+    +'<button type="button" class="stat" data-stat="open"><b>'+num(open)+'</b><span>'+esc(t().st_open)+'</span></button>'
+    +'<button type="button" class="stat" data-stat="closing"><b>'+num(closing)+'</b><span>'+esc(t().st_closing)+'</span></button>'
+    +'<button type="button" class="stat" data-stat="orgs"><b>'+num(ORGS.length)+'</b><span>'+esc(t().st_orgs)+'</span></button>'
     +'</div>'
     +'<div class="searchbar"><label class="box'+(state.search?' has-text':'')+'" id="searchBox"><span class="search-ic" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg></span><input id="searchInput" type="search" placeholder="'+esc(t().search_ph)+'" value="'+esc(state.search)+'" aria-label="'+esc(t().search_ph)+'" autocomplete="off"><button type="button" class="search-clear'+(state.search?' show':'')+'" id="searchClear" aria-label="Clear search">✕</button><span class="search-kbd" aria-hidden="true">/</span></label></div>'
+    +'<div class="quick-search"><span>'+esc(t().popular)+'</span>'
+    +quick.map(function(q){return '<button type="button" class="qchip'+(state.search===q?' on':'')+'" data-quick="'+esc(q)+'" aria-pressed="'+(state.search===q)+'">'+esc(q)+'</button>';}).join('')
+    +'</div>'
     +'</div></section>';
   var inp=document.getElementById('searchInput'), box=document.getElementById('searchBox'), clr=document.getElementById('searchClear');
   inp.addEventListener('input',function(){
-    state.search=inp.value;
+    state.search=inp.value;state.homeLimit=12;
     box.classList.toggle('has-text',!!inp.value);
     clr.classList.toggle('show',!!inp.value);
+    var mi=document.getElementById('miniSearch');if(mi)mi.value=inp.value;
     renderHomeList();
   });
   clr.addEventListener('click',function(){
-    inp.value='';state.search='';
+    inp.value='';state.search='';state.homeLimit=12;
     box.classList.remove('has-text');clr.classList.remove('show');
+    var mi=document.getElementById('miniSearch');if(mi)mi.value='';
     renderHomeList();inp.focus();
   });
 }
 /* ---------- home ---------- */
+function normSearch(s){
+  return String(s||'').toLowerCase().replace(/[০-৯]/g,function(d){return String('০১২৩৪৫৬৭৮৯'.indexOf(d));});
+}
 function filtered(){
-  var q=state.search.trim().toLowerCase();
+  var words=normSearch(state.search).split(/\s+/).filter(Boolean);
   var list=CIRCULARS.filter(function(c){
-    if(q){var hay=((c.organization||'')+' '+(c.post_name||'')+' '+(c.title||'')+' '+(c.grade||'')).toLowerCase();if(hay.indexOf(q)<0)return false;}
+    if(words.length){
+      var hay=normSearch((c.organization||'')+' '+(c.post_name||'')+' '+(c.title||'')+' '+(c.grade||'')+' '+(c.min_education||'')+' '+(c.districts||'')+' '+(c.apply_method||''));
+      for(var wi=0;wi<words.length;wi++)if(hay.indexOf(words[wi])<0)return false;
+    }
     if(state.chip==='open'&&!isOpen(c))return false;
     if(state.chip==='closing'){var d=daysUntil(c.deadline);if(!(isOpen(c)&&d!==null&&d<=7))return false;}
     if(state.chip==='fee'&&c.fee_bdt==null)return false;
@@ -1107,6 +1235,8 @@ function cardHtml(c){
   var inBasket=state.basket.indexOf(String(c.id))>=0, tracked=!!state.tracked[c.id];
   var elig=eligibility(c);
   var badges='';
+  var pub=daysUntil(c.published_date);
+  if(!nk&&pub!==null&&pub<=0&&pub>=-3)badges+='<span class="badge new">✦ '+esc(t().new_badge)+'</span>';
   if(nk)badges+='<span class="badge info">'+esc(nk==='exam'?t().notice_exam:t().notice_app)+'</span>';
   badges+=deadlineBadge(c);
   if(c.grade)badges+='<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>';
@@ -1121,14 +1251,14 @@ function cardHtml(c){
   if(nk||closed||!c.apply_url)applyBtn='<button type="button" class="btn grow" disabled>'+esc(nk?(nk==='exam'?t().notice_exam:t().notice_app):t().closed)+'</button>';
   else applyBtn='<a class="btn primary grow" target="_blank" rel="noopener noreferrer" href="'+esc(safeUrl(c.apply_url))+'">'+esc(t().apply_now)+' ↗</a>';
   return '<article class="card">'
-    +'<div class="card-top">'+logoHtml(c)+'<div style="min-width:0"><div class="org" title="'+esc(c.organization||c.title)+'">'+esc(c.organization||c.title)+'</div>'
+    +'<div class="card-top" data-detail="'+esc(c.id)+'">'+logoHtml(c)+'<div style="min-width:0"><button type="button" class="org org-btn" data-detail="'+esc(c.id)+'" title="'+esc(c.organization||c.title)+'">'+esc(c.organization||c.title)+'</button>'
     +(c.post_name?'<div class="post" title="'+esc(c.post_name)+'">'+esc(t().post)+': '+esc(c.post_name)+'</div>':'<div class="post" title="'+esc(c.title||'')+'">'+esc(c.title||'')+'</div>')
     +'</div></div>'
     +'<div class="badges">'+badges+'</div>'
     +'<div class="meta">'+meta+'</div>'
     +feeChip(c)
-    +'<div class="card-sub"><button type="button" class="btn small" data-basket="'+esc(c.id)+'">'+esc(inBasket?t().in_basket:t().add_basket)+'</button>'
-    +'<button type="button" class="btn small" data-track="'+esc(c.id)+'">'+esc(tracked?t().tracking_on:t().track)+'</button></div>'
+    +'<div class="card-sub"><button type="button" class="btn small" data-basket="'+esc(c.id)+'" aria-pressed="'+inBasket+'">'+esc(inBasket?t().in_basket:t().add_basket)+'</button>'
+    +'<button type="button" class="btn small" data-track="'+esc(c.id)+'" aria-pressed="'+tracked+'">'+esc(tracked?t().tracking_on:t().track)+'</button></div>'
     +'<div class="card-actions"><button type="button" class="btn grow" data-detail="'+esc(c.id)+'">'+esc(t().details)+'</button>'+applyBtn+'</div>'
     +'</article>';
 }
@@ -1138,7 +1268,19 @@ function renderHomeList(){
   var slot=document.getElementById('homeList');if(!slot)return;
   var list=filtered();
   document.getElementById('resultCount').textContent=t().results(num(list.length));
-  slot.innerHTML=list.length?'<div class="grid">'+list.map(cardHtml).join('')+'</div>':'<div class="empty">'+esc(t().no_match)+'</div>';
+  syncMini(list.length);
+  if(!list.length){
+    slot.innerHTML='<div class="empty"><span class="empty-ic" aria-hidden="true">◉</span><h3>'+esc(t().no_match_h)+'</h3><p>'+esc(t().no_match)+'</p>'
+      +'<button type="button" class="btn primary" data-clear-all>'+esc(t().clear)+'</button></div>';
+    return;
+  }
+  var shown=list.slice(0,state.homeLimit);
+  var html='<div class="grid">'+shown.map(cardHtml).join('')+'</div>';
+  if(list.length>shown.length){
+    html+='<div class="load-more-wrap"><span class="showing-count">'+esc(t().showing(num(shown.length),num(list.length)))+'</span>'
+      +'<button type="button" class="btn primary load-more-btn" data-more>'+esc(t().show_more(num(list.length-shown.length)))+' ↓</button></div>';
+  }
+  slot.innerHTML=html;
 }
 function opt(v,label,cur){return '<option value="'+esc(v)+'"'+(String(cur)===String(v)?' selected':'')+'>'+esc(label)+'</option>';}
 function renderHome(){
@@ -1155,7 +1297,12 @@ function renderHome(){
     +'<div class="chips home-chips">'+chips.map(function(ch){return '<button type="button" class="chip '+(state.chip===ch[0]?'on':'')+'" data-chip="'+ch[0]+'" aria-pressed="'+(state.chip===ch[0])+'"><span class="dot" aria-hidden="true"></span>'+esc(ch[1])+'<span class="chip-n">'+num(chipCounts[ch[0]])+'</span></button>';}).join('')+'</div>'
     +'<div class="toolbar home-toolbar"><select id="sortSel" aria-label="Sort">'
     +opt('deadline',t().sort_deadline,state.sort)+opt('newest',t().sort_newest,state.sort)+opt('fee_low',t().sort_fee_low,state.sort)+opt('fee_high',t().sort_fee_high,state.sort)
-    +'</select><button type="button" class="btn small" id="filterToggle">⚙ '+esc(t().filters)+'</button>'
+    +'</select><button type="button" class="btn small" id="filterToggle" aria-expanded="'+state.showFilters+'">⚙ '+esc(t().filters)
+    +((state.fOrg!=='all')+(state.fGrade!=='all')+(state.fEdu!=='all')+(state.fFee!=='all')>0
+      ?' <span class="fcount">'+num((state.fOrg!=='all')+(state.fGrade!=='all')+(state.fEdu!=='all')+(state.fFee!=='all'))+'</span>':'')
+    +'</button>'
+    +((state.search||state.chip!=='all'||state.eligibleOnly||state.fOrg!=='all'||state.fGrade!=='all'||state.fEdu!=='all'||state.fFee!=='all')
+      ?'<button type="button" class="btn small" data-clear-all>✕ '+esc(t().clear)+'</button>':'')
     +'<label class="row" style="gap:7px;font-weight:600"><input type="checkbox" id="eligOnly" '+(state.eligibleOnly?'checked':'')+' style="width:20px;height:20px"> '+esc(t().eligible_only)+'</label>'
     +'<span class="spacer"></span><span id="resultCount" style="color:var(--dim);font-weight:600"></span></div>';
   if(state.showFilters){
@@ -1169,14 +1316,14 @@ function renderHome(){
   html+='<div id="homeList"></div>'+faqHtml();
   document.getElementById('app').innerHTML=html;
   renderHomeList();
-  document.getElementById('sortSel').addEventListener('change',function(e){state.sort=e.target.value;renderHomeList();});
+  document.getElementById('sortSel').addEventListener('change',function(e){state.sort=e.target.value;state.homeLimit=12;renderHomeList();});
   document.getElementById('filterToggle').addEventListener('click',function(){state.showFilters=!state.showFilters;renderHome();});
-  document.getElementById('eligOnly').addEventListener('change',function(e){state.eligibleOnly=e.target.checked;renderHomeList();});
+  document.getElementById('eligOnly').addEventListener('change',function(e){state.eligibleOnly=e.target.checked;state.homeLimit=12;renderHomeList();});
   [['fOrg','fOrg'],['fGrade','fGrade'],['fEdu','fEdu'],['fFee','fFee']].forEach(function(pair){
-    var el=document.getElementById(pair[0]);if(el)el.addEventListener('change',function(e){state[pair[1]]=e.target.value;renderHomeList();});
+    var el=document.getElementById(pair[0]);if(el)el.addEventListener('change',function(e){state[pair[1]]=e.target.value;state.homeLimit=12;renderHome();});
   });
   var cf=document.getElementById('clearFilters');
-  if(cf)cf.addEventListener('click',function(){state.fOrg=state.fGrade=state.fEdu=state.fFee='all';state.chip='all';state.search='';state.eligibleOnly=false;render();});
+  if(cf)cf.addEventListener('click',clearAllFilters);
 }
 /* ---------- detail modal ---------- */
 function paySteps(c){
@@ -1642,6 +1789,7 @@ function render(){
   else if(state.page==='orgs')renderOrgs();
   else if(state.page==='profile')renderProfile();
   else if(state.page==='about')renderAbout();
+  updateScrollUi();
 }
 function goto(page){state.page=page;closeDetail();try{history.pushState(null,'','#'+page);}catch(e){}render();window.scrollTo(0,0);}
 function pageFromHash(){var h=(location.hash||'').replace('#','');return ['home','basket','tracking','timeline','orgs','profile','about'].indexOf(h)>=0?h:null;}
@@ -1651,22 +1799,38 @@ document.addEventListener('error',function(e){
   if(el&&el.tagName==='IMG'&&el.classList.contains('logo'))el.outerHTML='<span class="logo-fallback" aria-hidden="true">◉</span>';
 },true);
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-page],[data-chip],[data-detail],[data-basket],[data-track],[data-advance],[data-untrack],[data-track-filter],[data-tl-filter]');
+  var el=e.target.closest('[data-page],[data-chip],[data-detail],[data-basket],[data-track],[data-advance],[data-untrack],[data-track-filter],[data-tl-filter],[data-quick],[data-stat],[data-more],[data-clear-all]');
   if(!el)return;
   if(el.hasAttribute('data-page')){e.preventDefault();goto(el.getAttribute('data-page'));return;}
-  if(el.hasAttribute('data-chip')){state.chip=el.getAttribute('data-chip');renderHome();return;}
+  if(el.hasAttribute('data-clear-all')){clearAllFilters();return;}
+  if(el.hasAttribute('data-more')){
+    state.homeLimit+=12;renderHomeList();
+    var mb=document.querySelector('.load-more-btn');if(mb)mb.focus({preventScroll:true});
+    return;
+  }
+  if(el.hasAttribute('data-quick')){
+    var q=el.getAttribute('data-quick');
+    state.search=(state.search===q?'':q);state.chip='all';state.homeLimit=12;
+    render();scrollToList();return;
+  }
+  if(el.hasAttribute('data-stat')){
+    var sv=el.getAttribute('data-stat');
+    if(sv==='orgs'){goto('orgs');return;}
+    state.chip=sv;state.homeLimit=12;render();scrollToList();return;
+  }
+  if(el.hasAttribute('data-chip')){state.chip=el.getAttribute('data-chip');state.homeLimit=12;renderHome();syncMini();return;}
   if(el.hasAttribute('data-track-filter')){state.trackFilter=el.getAttribute('data-track-filter');renderTracking();return;}
   if(el.hasAttribute('data-tl-filter')){state.tlFilter=el.getAttribute('data-tl-filter');renderTimeline();return;}
   if(el.hasAttribute('data-detail')){openDetail(el.getAttribute('data-detail'));return;}
   if(el.hasAttribute('data-basket')){
     var id=String(el.getAttribute('data-basket')), i=state.basket.indexOf(id);
-    if(i>=0){state.basket.splice(i,1);toast(t().removed_basket);}else{state.basket.push(id);toast(t().added_basket);}
+    if(i>=0){state.basket.splice(i,1);toast(t().removed_basket);}else{state.basket.push(id);toast(t().added_basket,t().basket_view,'basket');}
     persist();var wasModal=!!document.getElementById('modalBack');render();if(wasModal)openDetail(id);return;
   }
   if(el.hasAttribute('data-track')){
     var tid=el.getAttribute('data-track');
     if(state.tracked[tid]){delete state.tracked[tid];toast(t().removed_track);}
-    else{state.tracked[tid]='saved';toast(t().added_track);}
+    else{state.tracked[tid]='saved';toast(t().added_track,t().tracking_view,'tracking');}
     persist();var wm=!!document.getElementById('modalBack');render();if(wm)openDetail(tid);return;
   }
   if(el.hasAttribute('data-advance')){
@@ -1704,6 +1868,33 @@ document.getElementById('themeBtn').addEventListener('click',function(){
   renderChrome();
 });
 (function(){var p=pageFromHash();if(p)state.page=p;try{var q=new URLSearchParams(location.search).get('q');if(q)state.search=q;}catch(e){}})();
+(function(){
+  var mi=document.getElementById('miniSearch');
+  if(mi)mi.addEventListener('input',function(){
+    state.search=mi.value;state.homeLimit=12;
+    var hi=document.getElementById('searchInput');
+    if(hi){hi.value=mi.value;
+      var box=document.getElementById('searchBox'),clr=document.getElementById('searchClear');
+      if(box)box.classList.toggle('has-text',!!mi.value);
+      if(clr)clr.classList.toggle('show',!!mi.value);}
+    renderHomeList();
+  });
+  var mo=document.getElementById('miniOpen');
+  if(mo)mo.addEventListener('click',function(){
+    state.chip=(state.chip==='open'?'all':'open');state.homeLimit=12;
+    renderHome();syncMini();
+  });
+  var bt=document.getElementById('backTop');
+  if(bt)bt.addEventListener('click',function(){
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+  });
+  var ticking=false;
+  window.addEventListener('scroll',function(){
+    if(ticking)return;ticking=true;
+    requestAnimationFrame(function(){updateScrollUi();ticking=false;});
+  },{passive:true});
+})();
 render();
 initFirebase();
 </script>
