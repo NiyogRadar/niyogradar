@@ -1995,15 +1995,43 @@ nav.tabs :is(button,a).on::after{content:"";position:absolute;left:50%;bottom:3p
 :root[data-theme] .pagehead h2,:root[data-theme] .home-head h2{background:none;color:var(--text);-webkit-text-fill-color:var(--text)}
 :root[data-theme] .pagehead h2::after,:root[data-theme] .home-head h2::after{background:var(--accent);width:48px;height:3px;box-shadow:none}
 :root[data-theme] .pagehead p{color:var(--dim)}
-/* filter chips: neutral, one active state */
-:root[data-theme] .chip[data-chip]{background:var(--surface);border:1px solid var(--border);color:var(--dim);box-shadow:none}
-:root[data-theme] .chip[data-chip]:hover{border-color:#b9c4ba;color:var(--text)}
-:root[data-theme="dark"] .chip[data-chip]:hover{border-color:#3d4a3e}
-:root[data-theme] .chip[data-chip] .dot{background:#9aa79d;box-shadow:none;animation:none}
-:root[data-theme] .chip[data-chip] .chip-n{background:var(--surface2);color:var(--dim)}
-:root[data-theme] .chip[data-chip].on{background:var(--btn);border-color:transparent;color:#fff;box-shadow:0 8px 18px -12px rgba(11,90,54,.55)}
-:root[data-theme] .chip[data-chip].on .dot{background:#fff;box-shadow:none}
-:root[data-theme] .chip[data-chip].on .chip-n{background:rgba(255,255,255,.18);color:#fff}
+/* filter chips under Latest Circulars: each filter keeps its own colour so
+   visitors can tell them apart at a glance (soft tint when idle, solid when active) */
+:root[data-theme] .chip[data-chip]{font-weight:700;border:1.5px solid;box-shadow:none}
+:root[data-theme] .chip[data-chip]::before{display:none}
+:root[data-theme] .chip[data-chip] .chip-n{background:rgba(255,255,255,.72);color:inherit}
+:root[data-theme="light"] .chip[data-chip="all"]{background:#e6f4ea;color:#075c31;border-color:#7fb894}
+:root[data-theme="light"] .chip[data-chip="all"] .dot{background:#0a7a44;box-shadow:none;animation:none}
+:root[data-theme="light"] .chip[data-chip="open"]{background:#e0f2ef;color:#0b6b5e;border-color:#7fc4b8}
+:root[data-theme="light"] .chip[data-chip="open"] .dot{background:#0e9488}
+:root[data-theme="light"] .chip[data-chip="tech"]{background:#e8f0fb;color:#155e96;border-color:#93b8e0}
+:root[data-theme="light"] .chip[data-chip="tech"] .dot{background:#1e6aa8;box-shadow:none;animation:none}
+:root[data-theme="light"] .chip[data-chip="closing"]{background:#fdeee6;color:#b03a12;border-color:#f2b28c}
+:root[data-theme="light"] .chip[data-chip="closing"] .dot{background:#ea580c}
+:root[data-theme="light"] .chip[data-chip="fee"]{background:#fdf3d7;color:#8a5a00;border-color:#e3c46a}
+:root[data-theme="light"] .chip[data-chip="fee"] .dot{background:#d9a400;box-shadow:none;animation:none}
+:root[data-theme="dark"] .chip[data-chip] .chip-n{background:rgba(255,255,255,.1);color:inherit}
+:root[data-theme="dark"] .chip[data-chip="all"]{background:#16281c;color:#7ee2a8;border-color:#2f5c40}
+:root[data-theme="dark"] .chip[data-chip="all"] .dot{background:#3cb878;box-shadow:none;animation:none}
+:root[data-theme="dark"] .chip[data-chip="open"]{background:#122a28;color:#5eead4;border-color:#245c54}
+:root[data-theme="dark"] .chip[data-chip="open"] .dot{background:#2dd4bf}
+:root[data-theme="dark"] .chip[data-chip="tech"]{background:#16283a;color:#9cc8f2;border-color:#2c4a6b}
+:root[data-theme="dark"] .chip[data-chip="tech"] .dot{background:#5ea8e6;box-shadow:none;animation:none}
+:root[data-theme="dark"] .chip[data-chip="closing"]{background:#331a12;color:#ffb26b;border-color:#7a3a1e}
+:root[data-theme="dark"] .chip[data-chip="closing"] .dot{background:#fb8c1a}
+:root[data-theme="dark"] .chip[data-chip="fee"]{background:#2c2110;color:#ffd95e;border-color:#8a6420}
+:root[data-theme="dark"] .chip[data-chip="fee"] .dot{background:#f2c94c;box-shadow:none;animation:none}
+@media(hover:hover){:root[data-theme] .chip[data-chip]:hover{filter:brightness(.97);color:inherit}
+:root[data-theme="dark"] .chip[data-chip]:hover{filter:brightness(1.18)}}
+:root[data-theme] .chip[data-chip].on{border-color:transparent;color:#fff}
+:root[data-theme] .chip[data-chip="all"].on{background:#0a5c33;box-shadow:0 8px 18px -12px rgba(10,92,51,.65)}
+:root[data-theme] .chip[data-chip="open"].on{background:#0b7a6b;box-shadow:0 8px 18px -12px rgba(11,122,107,.65)}
+:root[data-theme] .chip[data-chip="tech"].on{background:#155e96;box-shadow:0 8px 18px -12px rgba(21,94,150,.65)}
+:root[data-theme] .chip[data-chip="closing"].on{background:#c2410c;box-shadow:0 8px 18px -12px rgba(194,65,12,.7)}
+:root[data-theme] .chip[data-chip="fee"].on{background:#b45309;box-shadow:0 8px 18px -12px rgba(180,83,9,.7)}
+:root[data-theme] .chip[data-chip].on .dot{background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.3);animation:none}
+:root[data-theme] .chip[data-chip].on .chip-n{background:rgba(255,255,255,.22);color:#fff}
+@media(hover:hover){:root[data-theme] .chip[data-chip].on:hover{color:#fff;filter:brightness(1.06)}}
 :root[data-theme] .fcount{background:var(--accent-soft);color:var(--accent)}
 /* inputs + toolbar */
 :root[data-theme] .toolbar select,:root[data-theme] .field select,:root[data-theme] .field input,:root[data-theme] .tl-orgrow select,:root[data-theme] .home-toolbar #resultCount,:root[data-theme] .mini-box input,:root[data-theme] .pass-wrap input{background:var(--surface);border:1px solid var(--border);color:var(--text);box-shadow:none}
