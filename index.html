@@ -1152,7 +1152,36 @@ footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:3px;b
 .trust-item b{display:block;margin-bottom:3px}
 .trust-item p{margin:0;color:var(--dim);font-size:.92rem;line-height:1.5}
 @media(max-width:900px){.prof-stats{grid-template-columns:1fr 1fr}.trust-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.prof-hero{padding:22px 18px 19px}.prof-ava{width:68px;height:68px;font-size:1.7rem}.prof-ring{margin-left:auto;padding:12px 13px 10px;min-width:118px}.edu-pills{grid-template-columns:repeat(2,1fr)}.match-row{flex-wrap:wrap}.match-row .btn{flex:1}}
+@media(max-width:560px){
+/* profile hero: avatar + name on one row, text full width, match ring as a full-width strip */
+.prof-hero{padding:20px 18px 18px;border-radius:20px}
+.prof-hero-in{display:grid;grid-template-columns:54px minmax(0,1fr);grid-template-areas:"ava title" "sub sub" "chips chips" "ring ring";align-items:center;column-gap:13px;row-gap:0}
+.prof-ava{grid-area:ava;width:54px;height:54px;font-size:1.4rem}
+.prof-ava .sync-dot{width:14px;height:14px;border-width:2.5px;right:0;bottom:2px}
+.prof-id{display:contents}
+.prof-id h2{grid-area:title;font-size:1.3rem;line-height:1.3}
+.prof-id .prof-sub{grid-area:sub;margin-top:12px;font-size:.95rem;line-height:1.55}
+.prof-chips{grid-area:chips;margin-top:12px}
+.prof-chip{font-size:.82rem;padding:5px 11px}
+.prof-ring{grid-area:ring;margin-top:16px;min-width:0;width:100%;display:flex;align-items:center;gap:14px;text-align:left;padding:12px 16px;border-radius:16px}
+.prof-ring svg{width:54px;height:54px;flex:none;margin:0}
+.prof-ring span{margin:0;max-width:none;font-size:.92rem;line-height:1.45}
+/* panel headings: icon aligned with the heading, not floating mid-block */
+.panel-head{align-items:flex-start;gap:11px}
+.panel-head .ph-ic{width:38px;height:38px;border-radius:11px;margin-top:1px}
+.panel-head>div{min-width:0;flex:1}
+.panel-head h3{line-height:1.35}
+.panel-head p{line-height:1.5;margin-top:2px}
+.edu-pills{grid-template-columns:repeat(2,1fr)}
+/* eligible match rows: logo + text, then badge left / Details right on one aligned row */
+.match-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"logo main main" ". badge btn";align-items:center;column-gap:12px;row-gap:10px;padding:14px 0}
+.match-row .logo,.match-row .logo-fallback{grid-area:logo;width:44px;height:44px;align-self:start}
+.match-main{grid-area:main}
+.match-main b{font-size:.98rem}
+.match-main span{display:block;margin-top:2px;font-size:.87rem;line-height:1.45}
+.match-row .badge{grid-area:badge;justify-self:start}
+.match-row .btn{grid-area:btn;justify-self:end;flex:none;min-width:108px}
+}
 @media(prefers-reduced-motion:reduce){.prof-stat,.edu-pill{transition:none}}
 
 .note{background:var(--info-soft);border-radius:12px;padding:12px 14px;color:var(--text);font-size:.94rem}
@@ -2145,7 +2174,102 @@ footer::before{background:var(--border);height:1px}
 :root[data-theme] .prof-hero{background:linear-gradient(135deg,#052d1b,#083f27 58%,#0b5233);color:#fff;box-shadow:none}
 :root[data-theme] .step.now::after,:root[data-theme] .trk-step.now::after{background:var(--btn);border-color:var(--btn);box-shadow:0 0 0 5px var(--accent-soft);animation:none}
 :root[data-theme] .modal-back{background:rgba(16,24,18,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+/* ---------- profile login + eligibility + about: polish, motion, hover ---------- */
+@keyframes nrRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes nrSlide{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+@keyframes nrPop{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes nrSweep{from{transform:translateX(-140%) skewX(-18deg)}to{transform:translateX(260%) skewX(-18deg)}}
+/* scroll reveal rises only — never opacity, so unscrolled content stays visible */
+.rv{transform:translateY(22px) scale(.992)}
+.rv.rv-in{transform:none;transition:transform .55s cubic-bezier(.22,1,.36,1)}
+/* panels */
+.authgrid>.panel,.about-panel,.about-sec{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease,border-color .3s ease,opacity .5s ease}
+.about-panel{animation:nrRise .55s cubic-bezier(.22,1,.36,1) backwards}
+.authgrid .panel-head .ph-ic,.about-head .mark{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.about-head .mark svg{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+/* benefit / feature rows */
+.authgrid .benefits li,.about-panel .foot-feats li{padding:8px 10px;margin-inline:-10px;border-radius:12px;transition:background .25s ease,transform .25s cubic-bezier(.22,1,.36,1)}
+.authgrid .benefits li{animation:nrSlide .5s cubic-bezier(.22,1,.36,1) backwards}
+.authgrid .benefits li:nth-child(2){animation-delay:.08s}
+.authgrid .benefits li:nth-child(3){animation-delay:.16s}
+.about-panel .foot-feats li{animation:nrSlide .5s cubic-bezier(.22,1,.36,1) backwards}
+.about-panel .foot-feats li:nth-child(2){animation-delay:.07s}
+.about-panel .foot-feats li:nth-child(3){animation-delay:.14s}
+.about-panel .foot-feats li:nth-child(4){animation-delay:.21s}
+.authgrid .benefits .tick,.about-panel .foot-feats .ck{transition:background .25s ease,color .25s ease,transform .25s cubic-bezier(.34,1.45,.64,1)}
+/* form fields */
+.authgrid .field label{transition:color .25s ease}
+.authgrid .field:focus-within label{color:var(--accent)}
+:root[data-theme] .authgrid .field input,:root[data-theme] .authgrid .field select{transition:border-color .25s ease,box-shadow .25s ease,transform .25s cubic-bezier(.22,1,.36,1)}
+:root[data-theme] .authgrid .field input:focus,:root[data-theme] .authgrid .field select:focus{border-color:var(--accent2);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent2) 18%,transparent),0 12px 24px -16px rgba(11,90,54,.5);transform:translateY(-1px)}
+.authgrid .pass-eye{transition:background .2s ease,color .2s ease,transform .2s ease}
+.authgrid .pass-eye:active{transform:translateY(-50%) scale(.9)}
+.authgrid .acct-row{padding-inline:10px;margin-inline:-10px;border-radius:10px;transition:background .25s ease}
+/* buttons in these panels: lift + a soft shine sweep on the primary */
+:root[data-theme] .authgrid .btn,:root[data-theme] .about-cta .btn{transition:transform .22s cubic-bezier(.22,1,.36,1),box-shadow .25s ease,background .22s ease,border-color .22s ease,color .22s ease;-webkit-tap-highlight-color:transparent}
+.authgrid .btn.primary,.about-cta .btn.primary{position:relative;overflow:hidden}
+.authgrid .btn.primary::after,.about-cta .btn.primary::after{content:"";position:absolute;top:0;bottom:0;left:0;width:42%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.32),transparent);transform:translateX(-140%) skewX(-18deg);pointer-events:none}
+.authgrid .google-btn{position:relative;overflow:hidden}
+.authgrid .google-btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:42%;background:linear-gradient(105deg,transparent,rgba(11,90,54,.09),transparent);transform:translateX(-140%) skewX(-18deg);pointer-events:none}
+.authgrid .btn:active,.about-cta .btn:active{transform:translateY(0) scale(.985)}
+/* education options */
+:root[data-theme] .authgrid .edu-pill{position:relative;transition:transform .24s cubic-bezier(.22,1,.36,1),box-shadow .25s ease,background .22s ease,border-color .22s ease,color .22s ease;animation:nrPop .45s cubic-bezier(.22,1,.36,1) backwards;-webkit-tap-highlight-color:transparent}
+.authgrid .edu-pill:nth-child(2){animation-delay:.06s}
+.authgrid .edu-pill:nth-child(3){animation-delay:.12s}
+.authgrid .edu-pill:nth-child(4){animation-delay:.18s}
+.authgrid .edu-pill::after{content:"✓";position:absolute;top:4px;right:8px;font-size:.68rem;font-weight:800;line-height:1;opacity:0;transform:scale(.4);transition:opacity .22s ease,transform .28s cubic-bezier(.34,1.56,.64,1)}
+:root[data-theme] .authgrid .edu-pill.on{box-shadow:0 12px 24px -12px rgba(11,90,54,.65)}
+.authgrid .edu-pill.on::after{opacity:.95;transform:scale(1)}
+.authgrid .edu-pill:active{transform:scale(.96)}
+/* eligibility preview: count badge pops whenever the match count updates */
+:root[data-theme] .authgrid .elig-preview{border:1px solid color-mix(in srgb,var(--accent2) 35%,var(--border));transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s ease,border-color .25s ease}
+:root[data-theme] .authgrid .elig-preview b{background:var(--btn);color:#fff;border-radius:999px;min-width:46px;height:46px;display:grid;place-items:center;padding:0 12px;font-size:1.25rem;box-shadow:0 10px 20px -10px rgba(11,90,54,.65);animation:nrPop .35s cubic-bezier(.34,1.45,.64,1) backwards}
+/* about: stats, guide steps, developer + contact cards */
+.about-stat{transition:transform .26s cubic-bezier(.22,1,.36,1),box-shadow .26s ease,border-color .26s ease,background .26s ease;animation:nrPop .5s cubic-bezier(.22,1,.36,1) backwards}
+.about-stat:nth-child(2){animation-delay:.06s}
+.about-stat:nth-child(3){animation-delay:.12s}
+.about-stat:nth-child(4){animation-delay:.18s}
+.about-stat b{transition:transform .26s cubic-bezier(.22,1,.36,1),color .26s ease}
+.guide .g{position:relative;overflow:hidden;transition:transform .26s cubic-bezier(.22,1,.36,1),box-shadow .26s ease,border-color .26s ease,opacity .5s ease;animation:nrPop .5s cubic-bezier(.22,1,.36,1) backwards}
+.guide .g:nth-child(2){animation-delay:.08s}
+.guide .g:nth-child(3){animation-delay:.16s}
+.guide .g::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--btn);transform:scaleX(0);transform-origin:left;transition:transform .38s cubic-bezier(.22,1,.36,1)}
+.guide .g b{transition:color .25s ease}
+.dev-avatar{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease}
+.contact-card{-webkit-tap-highlight-color:transparent}
+.contact-card .contact-ic{transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.contact-card .arr{transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.contact-card:active{transform:scale(.99)}
+@media(hover:hover) and (pointer:fine){
+ .authgrid>.panel:hover,.about-sec:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent2) 45%,var(--border));box-shadow:var(--shadow-lg)}
+ .authgrid>.panel:hover .panel-head .ph-ic{transform:scale(1.07)}
+ .about-panel:hover .about-head .mark{transform:scale(1.05)}
+ .about-panel:hover .about-head .mark svg{transform:rotate(45deg)}
+ .authgrid .benefits li:hover,.about-panel .foot-feats li:hover{background:var(--accent-soft);transform:translateX(4px)}
+ .authgrid .benefits li:hover .tick,.about-panel .foot-feats li:hover .ck{background:var(--btn);color:#fff;transform:scale(1.14)}
+ :root[data-theme] .authgrid .field input:hover,:root[data-theme] .authgrid .field select:hover{border-color:var(--accent2)}
+ .authgrid .acct-row:hover{background:var(--surface2)}
+ :root[data-theme] .authgrid .btn:hover,:root[data-theme] .about-cta .btn:hover{transform:translateY(-2px)}
+ :root[data-theme] .authgrid .btn.primary:hover,:root[data-theme] .about-cta .btn.primary:hover{box-shadow:0 16px 30px -14px rgba(11,90,54,.7)}
+ .authgrid .btn.primary:hover::after,.about-cta .btn.primary:hover::after,.authgrid .google-btn:hover::after{animation:nrSweep .7s ease}
+ :root[data-theme] .authgrid .google-btn:hover{background:#fff;border-color:var(--accent2);box-shadow:0 14px 28px -16px rgba(11,90,54,.45)}
+ :root[data-theme] .authgrid .btn.danger-ghost:hover{background:var(--danger-soft);border-color:color-mix(in srgb,var(--danger) 45%,var(--border));color:var(--danger)}
+ :root[data-theme] .authgrid .edu-pill:hover{transform:translateY(-3px);border-color:var(--accent2);color:var(--accent);background:var(--accent-soft);box-shadow:0 12px 22px -12px rgba(11,90,54,.45)}
+ :root[data-theme] .authgrid .edu-pill.on:hover{color:#fff;background:var(--btn-hover)}
+ :root[data-theme] .authgrid .elig-preview:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+ .about-stat:hover{transform:translateY(-4px);border-color:var(--accent2);background:var(--accent-soft);box-shadow:var(--shadow)}
+ .about-stat:hover b{transform:scale(1.09);color:var(--accent)}
+ .guide .g:hover{transform:translateY(-4px);border-color:var(--accent2);box-shadow:var(--shadow-lg)}
+ .guide .g:hover::before{transform:scaleX(1)}
+ .guide .g:hover b{color:var(--accent)}
+ .dev-row:hover .dev-avatar{transform:scale(1.05) rotate(-2deg)}
+ .contact-card:hover{transform:translateY(-4px)}
+ .contact-card:hover .contact-ic{transform:scale(1.07) rotate(-4deg)}
+ .contact-card:hover .arr{transform:translateX(4px)}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.authgrid>.panel,.about-panel,.about-sec,.authgrid .benefits li,.about-panel .foot-feats li,.authgrid .edu-pill,.about-stat,.guide .g{animation:none!important}}
 @media print{
+ .rv{opacity:1!important;transform:none!important}
  #scrollProg,.radar-sweep{display:none!important}
  :root[data-theme] header.top,:root[data-theme] .bottomnav,:root[data-theme] #miniBar,:root[data-theme] #backTop,:root[data-theme] #basketBar,:root[data-theme] .toast{display:none!important}
  :root[data-theme] .hero{background:#fff;color:#000;padding:12px 0}
