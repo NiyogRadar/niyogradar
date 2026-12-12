@@ -1,0 +1,16 @@
+# NiyogRadar
+
+> NiyogRadar tracks Bangladesh government job circulars (sarkari chakrir niyog biggopti / govt job circulars) in one place: deadline, application fee, grade, vacancy, exam date and official apply links. Browsing is free without login; login syncs the apply basket and application tracking across devices.
+
+## Pages
+- [Home / Latest Circulars](https://niyogradar.github.io/niyogradar/): all tracked government job circulars sorted by application deadline, with search and filters by organisation, grade, education and fee.
+- [Apply Basket](https://niyogradar.github.io/niyogradar/#basket): select circulars and see the total application cost including Teletalk charges, plus how to apply.
+- [Tracking](https://niyogradar.github.io/niyogradar/#tracking): track applications from Saved to Applied, Paid, Admit Card, Exam, Viva and Result.
+- [Exam Timeline](https://niyogradar.github.io/niyogradar/#timeline): upcoming deadlines and exam dates in order.
+- [Organisations](https://niyogradar.github.io/niyogradar/#orgs): recruiting ministries, departments, banks and autonomous bodies covered.
+- [About](https://niyogradar.github.io/niyogradar/#about): about NiyogRadar and developer contact.
+
+## Notes
+- Circular data is collected from official sources (BPSC, ministries, departments, Teletalk portals and organisation websites) and refreshed daily.
+- Where a fee is not stated in the accessible circular text, NiyogRadar links the official PDF instead of guessing.
+- Developer: Fareed Akhyear Chowdhury. Queries or suggestions: fareedakhyear.iut@gmail.com, LinkedIn https://www.linkedin.com/in/fareedakhyear
