@@ -1078,7 +1078,80 @@ footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:3px;b
 .about-body .foot-feats{color:var(--text)}
 @media(max-width:760px){.about-body{grid-template-columns:1fr;gap:20px;padding:20px}.about-head{padding:22px 20px 0}.about-stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:420px){.about-stat b{font-size:1.25rem}.about-stat span{font-size:.76rem}}
-.authgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.authgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+/* ---------- profile ---------- */
+.prof-hero{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(125deg,#062f1c,#0b5d34 58%,#128a4c);color:#fff;padding:26px 26px 22px;margin-bottom:16px;box-shadow:var(--shadow-lg)}
+.prof-hero::before{content:"";position:absolute;right:-130px;top:50%;width:430px;height:430px;transform:translateY(-50%);border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 52px,rgba(255,255,255,.13) 52px 53.5px);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 72%);mask-image:radial-gradient(circle,#000 30%,transparent 72%);pointer-events:none}
+.prof-hero::after{content:"";position:absolute;right:64px;top:50%;width:11px;height:11px;margin-top:-5px;border-radius:50%;background:#f2c94c;box-shadow:0 0 0 6px rgba(242,201,76,.28),0 0 22px rgba(242,201,76,.85);pointer-events:none}
+.prof-hero-in{position:relative;z-index:1;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.prof-ava{position:relative;width:82px;height:82px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:2.1rem;font-weight:700;color:#073d22;background:linear-gradient(145deg,#fdf6d8,#f2c94c);box-shadow:0 0 0 4px rgba(255,255,255,.28),0 14px 30px rgba(2,32,18,.4)}
+.prof-ava .sync-dot{position:absolute;right:2px;bottom:4px;width:17px;height:17px;border-radius:50%;border:3px solid #0b5d34;background:#9db3a4}
+.prof-ava .sync-dot.on{background:#35d07f}
+.prof-id{min-width:0;flex:1 1 240px}
+.prof-id h2{margin:0;font-size:clamp(1.35rem,3.4vw,1.8rem);line-height:1.25;overflow-wrap:anywhere}
+.prof-id .prof-sub{margin:3px 0 0;opacity:.9;overflow-wrap:anywhere}
+.prof-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.prof-chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:600;line-height:1.4}
+.prof-chip.gold{background:rgba(242,201,76,.2);border-color:rgba(242,201,76,.55)}
+.prof-ring{flex:none;text-align:center}
+.prof-ring svg{display:block;margin:0 auto}
+.prof-ring span{display:block;font-size:.78rem;font-weight:600;opacity:.92;margin-top:2px;max-width:104px;line-height:1.35}
+.prof-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
+.prof-stat{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:17px 18px;box-shadow:var(--shadow);text-align:left;color:var(--text);display:flex;flex-direction:column;gap:2px;min-width:0;transition:transform .24s cubic-bezier(.22,1,.36,1),border-color .24s ease,box-shadow .24s ease}
+@media(hover:hover){.prof-stat:hover{transform:translateY(-3px);border-color:var(--accent2);box-shadow:var(--shadow-lg)}}
+.prof-stat .ps-ic{width:38px;height:38px;border-radius:11px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:7px}
+:root[data-theme="dark"] .prof-stat .ps-ic{color:var(--accent2)}
+.prof-stat b{font-size:1.55rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.prof-stat span{color:var(--dim);font-weight:600;font-size:.87rem;line-height:1.4}
+.prof-stat .ps-go{margin-top:6px;color:var(--accent);font-weight:700;font-size:.85rem}
+:root[data-theme="dark"] .prof-stat .ps-go{color:var(--accent2)}
+.panel-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.panel-head .ph-ic{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;display:grid;place-items:center;flex:none}
+.panel-head h3{margin:0;font-size:1.14rem}
+.panel-head p{margin:1px 0 0;color:var(--dim);font-size:.9rem}
+.benefits{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.benefits li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
+.benefits .tick{flex:none;width:21px;height:21px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-top:1px}
+:root[data-theme="dark"] .benefits .tick{color:var(--accent2)}
+.or-div{display:flex;align-items:center;gap:12px;margin:16px 0;color:var(--dim);font-size:.85rem;font-weight:600}
+.or-div::before,.or-div::after{content:"";flex:1;border-top:1px solid var(--border)}
+.google-btn{width:100%;background:#fff;color:#1f1f1f;border-color:#d8e3da}
+.google-btn:hover{background:#f6faf7}
+:root[data-theme="dark"] .google-btn{background:#fff;color:#1f1f1f}
+.pass-wrap{position:relative}
+.pass-wrap input{padding-right:52px}
+.pass-eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:10px;background:none;color:var(--dim);display:grid;place-items:center}
+.pass-eye:hover{background:var(--surface2);color:var(--text)}
+.acct-rows{display:grid;gap:0;margin-top:8px}
+.acct-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.acct-row:last-child{border-bottom:0}
+.acct-row span{color:var(--dim);font-weight:600;font-size:.9rem}
+.acct-row b{text-align:right;overflow-wrap:anywhere;min-width:0}
+.edu-pills{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.edu-pill{border:1.5px solid var(--border);background:var(--surface);color:var(--dim);border-radius:12px;padding:11px 4px;font-weight:700;font-size:.92rem;min-height:46px;transition:border-color .2s ease,color .2s ease,background .2s ease}
+.edu-pill:hover{border-color:var(--accent2);color:var(--text)}
+.edu-pill.on{background:linear-gradient(135deg,var(--accent2),var(--accent));border-color:transparent;color:var(--on-accent);box-shadow:0 8px 20px rgba(11,93,52,.3)}
+.elig-preview{display:flex;align-items:center;gap:11px;background:var(--accent-soft);border-radius:14px;padding:13px 15px;margin:4px 0 14px;line-height:1.45}
+.elig-preview b{font-size:1.3rem;color:var(--accent);font-variant-numeric:tabular-nums;flex:none}
+:root[data-theme="dark"] .elig-preview b{color:var(--accent2)}
+.match-row{display:flex;align-items:center;gap:14px;padding:13px 2px;border-bottom:1px solid var(--border);min-width:0}
+.match-row:last-of-type{border-bottom:0}
+.match-row .logo,.match-row .logo-fallback{width:46px;height:46px}
+.match-main{flex:1;min-width:0}
+.match-main b{display:block;line-height:1.35;overflow-wrap:anywhere}
+.match-main span{color:var(--dim);font-size:.9rem;overflow-wrap:anywhere}
+.match-empty{text-align:center;padding:10px 6px 4px}
+.match-empty p{color:var(--dim);max-width:520px;margin:6px auto 14px}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.trust-item{background:var(--surface2);border-radius:14px;padding:15px}
+.trust-item .ph-ic{width:34px;height:34px;border-radius:10px;background:var(--surface);color:var(--accent);display:grid;place-items:center;margin-bottom:8px}
+:root[data-theme="dark"] .trust-item .ph-ic{color:var(--accent2)}
+.trust-item b{display:block;margin-bottom:3px}
+.trust-item p{margin:0;color:var(--dim);font-size:.92rem;line-height:1.5}
+@media(max-width:900px){.prof-stats{grid-template-columns:1fr 1fr}.trust-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.prof-hero{padding:22px 18px 19px}.prof-hero::after{display:none}.prof-ava{width:68px;height:68px;font-size:1.7rem}.prof-ring{margin-left:auto}.edu-pills{grid-template-columns:repeat(2,1fr)}.match-row{flex-wrap:wrap}.match-row .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){.prof-stat,.edu-pill{transition:none}}
+
 .note{background:var(--info-soft);border-radius:12px;padding:12px 14px;color:var(--text);font-size:.94rem}
 .warn{background:var(--amber-soft)}
 /* ---------- basket ---------- */
@@ -1505,6 +1578,24 @@ login_h:"Login / Account খোলো",login_p:"Circular দেখতে Login �
 email:"Email",password:"Password",signin:"Login করো",signup:"নতুন Account খোলো",google:"Google দিয়ে Login",
 logged_as:"Login করা আছে:",elig_h:"Eligibility Checker",edu:"তোমার Education",age:"তোমার Age",district:"তোমার District",
 save_elig:"Save করো",elig_saved:"Eligibility info Save হয়েছে — এখন Home-এ “শুধু আমার Eligible” চালু করতে পারো।",
+prof_guest:"Guest হিসেবে আছো",prof_guest_sub:"Login করলেই তোমার Basket, Tracking আর Profile সব Device-এ Sync থাকবে।",
+prof_synced:"সব Device-এ Sync হচ্ছে",prof_device_only:"শুধু এই Device-এ Save হচ্ছে",
+prof_complete:"Profile Complete",prof_fill:"তথ্য দিলে Match দেখা যাবে",
+ps_basket:"Basket-এ রাখা Post",ps_tracking:"Tracking-এ থাকা Application",ps_eligible:"তোমার জন্য Eligible Open Circular",ps_nearest:"সবচেয়ে কাছের Deadline",
+ps_none:"এখনো কিছু নেই",ps_days:function(n){return n===0?"আজই শেষ দিন!":n===1?"কাল শেষ দিন":n+" দিন বাকি";},
+account_h:"তোমার Account",account_sub:"এক Account-এই সব Device-এ তোমার Data।",
+login_benefits:["Phone, Laptop — সব Device-এ একই Basket ও Tracking","Deadline মিস হওয়ার ভয় নেই, সব Application এক জায়গায়","Profile-এর তথ্য দিয়ে Eligible Circular আগে দেখা যায়"],
+or_div:"অথবা Email দিয়ে",show_pass:"Password দেখাও",hide_pass:"Password লুকাও",
+acct_email:"Email",acct_status:"Sync Status",acct_provider:"Login Method",acct_since:"Account খোলা হয়েছে",
+elig_sub:"Education, Age আর District দিলে আমরা মিলিয়ে দেখি কোন Circular-এ তুমি আবেদন করতে পারো।",
+elig_preview:function(n){return "এখনকার Open Circular-গুলোর মধ্যে "+n+"টিতে তুমি Eligible";},
+elig_preview_none:"তথ্য দিলেই এখানে Live দেখা যাবে কয়টা Circular-এ তুমি Eligible।",
+clear_elig:"তথ্য মুছে ফেলো",elig_cleared:"Eligibility তথ্য মুছে ফেলা হয়েছে।",
+matches_h:"তোমার জন্য Eligible Circular",matches_sub:"Deadline অনুযায়ী সাজানো — কাছেরটা আগে। Apply করার আগে Official Circular পড়ে নিও।",
+matches_empty_h:"আগে তোমার তথ্য দাও",matches_empty:"Education, Age আর District Save করলেই এখানে তোমার জন্য Eligible Open Circular-গুলো Deadline অনুযায়ী সাজিয়ে দেখানো হবে।",
+matches_none:"তোমার তথ্য অনুযায়ী এখন কোনো Open Circular-এ Eligibility মেলেনি। নতুন Circular এলেই এখানে দেখা যাবে — তথ্য ঠিক আছে কিনা একবার দেখে নিও।",
+view_all_eligible:"সব Eligible Circular দেখো",
+trust:[["শুধু তোমারই Data","Basket, Tracking আর Profile শুধু তোমার Account-এ থাকে — অন্য User দেখতে বা বদলাতে পারে না।"],["Password আমাদের কাছে নেই","Login-এর নিরাপত্তা Google Firebase সামলায়; তোমার Password আমরা দেখতেও পাই না, রাখিও না।"],["Login ছাড়াও সব ফ্রি","Circular দেখা, Search আর Filter — সবই Login ছাড়া চলে। Login শুধু Sync-এর জন্য।"]],
 not_stated:"Circular-এ উল্লেখ নেই",min_edu:"Minimum Education",max_age:"Max Age",districts:"District",all_districts:"সব District",
 apply_method:"Apply Method",decoder:"সহজ ভাষায় মানে",official_source:"Official Source",official_pdf:"Official PDF",
 syllabus:"Syllabus",prev_q:"Previous Question",admit:"Admit Card Download",source_post:"Circular Post",
@@ -1584,6 +1675,24 @@ login_h:"Login / Create account",login_p:"No login needed to browse circulars. L
 email:"Email",password:"Password",signin:"Log in",signup:"Create account",google:"Continue with Google",
 logged_as:"Logged in as:",elig_h:"Eligibility Checker",edu:"Your education",age:"Your age",district:"Your district",
 save_elig:"Save",elig_saved:"Eligibility info saved — now turn on “Only posts I am eligible for” on Home.",
+prof_guest:"Browsing as guest",prof_guest_sub:"Log in and your basket, tracking and profile stay synced on every device.",
+prof_synced:"Synced across devices",prof_device_only:"Saved on this device only",
+prof_complete:"Profile complete",prof_fill:"Add your details to see matches",
+ps_basket:"Posts in your basket",ps_tracking:"Applications tracked",ps_eligible:"Open circulars you are eligible for",ps_nearest:"Nearest deadline",
+ps_none:"Nothing yet",ps_days:function(n){return n===0?"Last day today!":n===1?"Last day tomorrow":n+" days left";},
+account_h:"Your account",account_sub:"One account, your data on every device.",
+login_benefits:["Same basket and tracking on phone, laptop — every device","Every application in one place, so no deadline slips by","See eligible circulars first, matched to your profile"],
+or_div:"or with email",show_pass:"Show password",hide_pass:"Hide password",
+acct_email:"Email",acct_status:"Sync status",acct_provider:"Sign-in method",acct_since:"Account created",
+elig_sub:"Add your education, age and district and we check which circulars you can apply to.",
+elig_preview:function(n){return "You are eligible for "+n+" of the circulars open right now";},
+elig_preview_none:"Add your details and this updates live with how many circulars you are eligible for.",
+clear_elig:"Clear my details",elig_cleared:"Eligibility details cleared.",
+matches_h:"Circulars you are eligible for",matches_sub:"Sorted by deadline — soonest first. Always read the official circular before applying.",
+matches_empty_h:"Add your details first",matches_empty:"Save your education, age and district and the open circulars you are eligible for will appear here, sorted by deadline.",
+matches_none:"No open circular matches your details right now. New circulars will show up here — double-check your details once.",
+view_all_eligible:"See all eligible circulars",
+trust:[["Your data stays yours","Your basket, tracking and profile live only in your account — no other user can see or change them."],["We never hold your password","Sign-in security is handled by Google Firebase; we cannot see or store your password."],["Free without login","Browsing, searching and filtering circulars all work without logging in. Login is only for sync."]],
 not_stated:"Not stated in the circular",min_edu:"Minimum Education",max_age:"Max Age",districts:"District",all_districts:"All districts",
 apply_method:"Apply Method",decoder:"In plain words",official_source:"Official Source",official_pdf:"Official PDF",
 syllabus:"Syllabus",prev_q:"Previous Question",admit:"Admit Card Download",source_post:"Circular Post",
@@ -2415,44 +2524,177 @@ function renderAbout(){
   document.getElementById('app').innerHTML=html;
 }
 /* ---------- profile / login / eligibility ---------- */
+function profIcon(paths,size){return '<svg width="'+(size||20)+'" height="'+(size||20)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths+'</svg>';}
+var PROF_ICONS={
+  basket:'<path d="M5.5 8h13l-1.2 11a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8L5.5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/>',
+  track:'<circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.4 2.3 2.3 4.5-4.9"/>',
+  target:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/>',
+  cal:'<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+  user:'<circle cx="12" cy="8.1" r="3.6"/><path d="M5 20.4c1.4-3.3 4-4.9 7-4.9s5.6 1.6 7 4.9"/>',
+  sliders:'<path d="M5 7h9M18 7h1M5 12h3M12 12h7M5 17h11M20 17h-1"/><circle cx="16" cy="7" r="2.1"/><circle cx="10" cy="12" r="2.1"/><circle cx="18" cy="17" r="2.1"/>',
+  shield:'<path d="M12 3.5 5 5.8v5.4c0 4.4 2.9 7.6 7 9.3 4.1-1.7 7-4.9 7-9.3V5.8L12 3.5Z"/><path d="m9.2 11.8 2 2 3.6-4"/>',
+  lock:'<rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.2" r="1.4" fill="currentColor" stroke="none"/>',
+  free:'<path d="M4 12.5 9.5 18 20 6.5"/>',
+  eye:'<path d="M2.8 12S6 5.8 12 5.8 21.2 12 21.2 12 18 18.2 12 18.2 2.8 12 2.8 12Z"/><circle cx="12" cy="12" r="3"/>',
+  check:'<path d="m5 12.5 4.5 4.5L19 7.5"/>'
+};
+function eligibleOpenList(){
+  return CIRCULARS.filter(function(c){return isOpen(c)&&eligibility(c)==='yes';})
+    .sort(function(a,b){return String(a.deadline||'9999').localeCompare(String(b.deadline||'9999'));});
+}
 function renderProfile(){
-  var p=state.profile;
+  var p=state.profile, L=t();
+  var filled=[p.education,p.age,p.district].filter(function(v){return !!v;}).length;
+  var pct=Math.round(filled/3*100);
+  var matches=eligibleOpenList();
+  var trackedIds=Object.keys(state.tracked||{});
+  var watched={};state.basket.forEach(function(id){watched[String(id)]=1;});trackedIds.forEach(function(id){watched[String(id)]=1;});
+  var nearest=null;
+  Object.keys(watched).forEach(function(id){var c=byId(id);if(!c||!isOpen(c))return;var d=daysUntil(c.deadline);if(d!==null&&(nearest===null||d<nearest))nearest=d;});
+  var name=state.user?(state.user.displayName||(state.user.email||'').split('@')[0]):'';
+  var initial=state.user?(name||'U').trim().charAt(0).toUpperCase():'?';
+  var chips='<span class="prof-chip'+(state.user?' gold':'')+'">'+profIcon(state.user?PROF_ICONS.check:PROF_ICONS.free,14)+' '+esc(state.user?L.prof_synced:L.prof_device_only)+'</span>';
+  if(p.education)chips+='<span class="prof-chip">'+esc(L.education)+': '+esc(p.education)+'</span>';
+  if(p.age)chips+='<span class="prof-chip">'+esc(L.age.replace(/^তোমার |^Your /,''))+': '+esc(num(p.age))+'</span>';
+  if(p.district)chips+='<span class="prof-chip">'+esc(p.district+(DISTRICT_BN[p.district]&&state.lang==='bn'?' · '+DISTRICT_BN[p.district]:''))+'</span>';
+  var circ=2*Math.PI*30, off=circ*(1-pct/100);
+  var hero='<section class="prof-hero"><div class="prof-hero-in">'
+    +'<div class="prof-ava" aria-hidden="true">'+esc(initial)+'<span class="sync-dot'+(state.user?' on':'')+'"></span></div>'
+    +'<div class="prof-id"><h2>'+esc(state.user?name:L.prof_guest)+'</h2>'
+    +'<p class="prof-sub">'+esc(state.user?(state.user.email||''):L.prof_guest_sub)+'</p>'
+    +'<div class="prof-chips">'+chips+'</div></div>'
+    +'<div class="prof-ring"><svg width="76" height="76" viewBox="0 0 76 76" role="img" aria-label="'+esc(L.prof_complete)+' '+num(pct)+'%">'
+    +'<circle cx="38" cy="38" r="30" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="7"/>'
+    +'<circle cx="38" cy="38" r="30" fill="none" stroke="#f2c94c" stroke-width="7" stroke-linecap="round" stroke-dasharray="'+circ.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'" transform="rotate(-90 38 38)"/>'
+    +'<text x="38" y="44" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">'+num(pct)+'%</text></svg>'
+    +'<span>'+esc(pct===100?L.prof_complete:L.prof_fill)+'</span></div>'
+    +'</div></section>';
+  function stat(icon,value,label,page,go){
+    return '<button type="button" class="prof-stat" data-page="'+page+'"><span class="ps-ic">'+profIcon(icon)+'</span><b>'+esc(value)+'</b><span>'+esc(label)+'</span><span class="ps-go">'+esc(go)+' →</span></button>';
+  }
+  var stats='<div class="prof-stats">'
+    +stat(PROF_ICONS.basket,num(state.basket.length),L.ps_basket,'basket',L.basket)
+    +stat(PROF_ICONS.track,num(trackedIds.length),L.ps_tracking,'tracking',L.tracking)
+    +stat(PROF_ICONS.target,num(matches.length),L.ps_eligible,'home',L.home)
+    +stat(PROF_ICONS.cal,nearest===null?'—':num(nearest),nearest===null?L.ps_nearest+' · '+L.ps_none:L.ps_nearest+' · '+L.ps_days(nearest),'timeline',L.timeline)
+    +'</div>';
   var authHtml;
   if(state.user){
-    authHtml='<div class="row"><span class="avatar">'+esc((state.user.displayName||state.user.email||'U').trim().charAt(0).toUpperCase())+'</span>'
-      +'<div><b>'+esc(state.user.displayName||'')+'</b><div style="color:var(--dim)">'+esc(t().logged_as)+' '+esc(state.user.email||'')+'</div></div>'
-      +'<span class="spacer"></span><button type="button" class="btn" id="logoutBtn">'+esc(t().logout)+'</button></div>'
-      +'<p class="note" style="margin-top:14px">☁ '+esc(t().sync_on)+'</p>';
+    var prov='',since='';
+    try{
+      var pd=(state.user.providerData||[])[0];
+      if(pd)prov=pd.providerId==='google.com'?'Google':(pd.providerId==='password'?'Email':pd.providerId);
+      if(state.user.metadata&&state.user.metadata.creationTime)since=fmtDate(String(state.user.metadata.creationTime).slice(0,10));
+    }catch(e){}
+    authHtml='<div class="acct-rows">'
+      +'<div class="acct-row"><span>'+esc(L.acct_email)+'</span><b>'+esc(state.user.email||'—')+'</b></div>'
+      +(prov?'<div class="acct-row"><span>'+esc(L.acct_provider)+'</span><b>'+esc(prov)+'</b></div>':'')
+      +(since?'<div class="acct-row"><span>'+esc(L.acct_since)+'</span><b>'+esc(since)+'</b></div>':'')
+      +'<div class="acct-row"><span>'+esc(L.acct_status)+'</span><b>'+esc(L.prof_synced)+'</b></div></div>'
+      +'<p class="note" style="margin:14px 0">'+esc(L.sync_on)+'</p>'
+      +'<button type="button" class="btn danger-ghost" id="logoutBtn" style="width:100%">'+esc(L.logout)+'</button>';
   }else{
-    authHtml='<p>'+esc(t().login_p)+'</p>'
-      +(state.fbError?'<p class="note warn">'+esc(t().fb_off)+'</p>':'')
-      +'<form id="authForm"><div class="field" style="margin-bottom:12px"><label>'+esc(t().email)+'</label><input type="email" id="authEmail" required autocomplete="email" placeholder="you@example.com"></div>'
-      +'<div class="field" style="margin-bottom:14px"><label>'+esc(t().password)+'</label><input type="password" id="authPass" required minlength="6" autocomplete="current-password" placeholder="••••••••"></div>'
-      +'<div class="row"><button type="submit" class="btn primary grow" id="signinBtn">'+esc(t().signin)+'</button>'
-      +'<button type="button" class="btn grow" id="signupBtn">'+esc(t().signup)+'</button></div></form>'
-      +'<button type="button" class="btn" id="googleBtn" style="width:100%;margin-top:12px"><b style="color:#4285f4">G</b> '+esc(t().google)+'</button>'
-      +'<p class="note" style="margin-top:14px">📱 '+esc(t().sync_off)+'</p>';
+    var gSvg='<svg width="19" height="19" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.7 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>';
+    authHtml='<p style="margin:2px 0 0">'+esc(L.login_p)+'</p>'
+      +(state.fbError?'<p class="note warn" style="margin-top:12px">'+esc(L.fb_off)+'</p>':'')
+      +'<ul class="benefits">'+L.login_benefits.map(function(b){return '<li><span class="tick">'+profIcon(PROF_ICONS.check,12)+'</span><span>'+esc(b)+'</span></li>';}).join('')+'</ul>'
+      +'<button type="button" class="btn google-btn" id="googleBtn" style="margin-top:16px">'+gSvg+' '+esc(L.google)+'</button>'
+      +'<div class="or-div">'+esc(L.or_div)+'</div>'
+      +'<form id="authForm"><div class="field" style="margin-bottom:12px"><label for="authEmail">'+esc(L.email)+'</label><input type="email" id="authEmail" required autocomplete="email" placeholder="you@example.com"></div>'
+      +'<div class="field" style="margin-bottom:14px"><label for="authPass">'+esc(L.password)+'</label><div class="pass-wrap"><input type="password" id="authPass" required minlength="6" autocomplete="current-password" placeholder="••••••••">'
+      +'<button type="button" class="pass-eye" id="passEye" aria-label="'+esc(L.show_pass)+'">'+profIcon(PROF_ICONS.eye)+'</button></div></div>'
+      +'<div class="row"><button type="submit" class="btn primary grow" id="signinBtn">'+esc(L.signin)+'</button>'
+      +'<button type="button" class="btn grow" id="signupBtn">'+esc(L.signup)+'</button></div></form>'
+      +'<p class="note" style="margin-top:14px">'+esc(L.sync_off)+'</p>';
   }
-  var html='<div class="pagehead"><h2>'+esc(t().profile_h)+'</h2><p>'+esc(t().profile_sub)+'</p></div>'
-    +'<div class="authgrid"><div class="panel"><h3>'+esc(t().login_h)+'</h3>'+authHtml+'</div>'
-    +'<div class="panel"><h3>'+esc(t().elig_h)+'</h3><form id="eligForm">'
-    +'<div class="field" style="margin-bottom:12px"><label>'+esc(t().edu)+'</label><select id="eligEdu">'+opt('',t().all,p.education)+['SSC','HSC','Honours','Masters'].map(function(e){return opt(e,e,p.education);}).join('')+'</select></div>'
-    +'<div class="field" style="margin-bottom:12px"><label>'+esc(t().age)+'</label><input type="number" id="eligAge" min="15" max="60" value="'+esc(p.age||'')+'" placeholder="25"></div>'
-    +'<div class="field" style="margin-bottom:14px"><label>'+esc(t().district)+'</label><select id="eligDistrict">'+opt('',t().all,p.district)+DISTRICTS.map(function(d){return opt(d,d+(DISTRICT_BN[d]?' · '+DISTRICT_BN[d]:''),p.district);}).join('')+'</select></div>'
-    +'<button type="submit" class="btn primary" style="width:100%">'+esc(t().save_elig)+'</button></form></div></div>'
-    +'<div class="panel"><h3>'+esc(t().sec_h)+'</h3><p>'+esc(t().sec_p)+'</p></div>';
+  var eduPills=['SSC','HSC','Honours','Masters'].map(function(e){
+    return '<button type="button" class="edu-pill'+(p.education===e?' on':'')+'" data-edu="'+e+'" aria-pressed="'+(p.education===e)+'">'+e+'</button>';
+  }).join('');
+  var eligHtml='<form id="eligForm">'
+    +'<div class="field" style="margin-bottom:14px"><label>'+esc(L.edu)+'</label><div class="edu-pills" role="group" aria-label="'+esc(L.edu)+'">'+eduPills+'</div></div>'
+    +'<div class="field" style="margin-bottom:12px"><label for="eligAge">'+esc(L.age)+'</label><input type="number" id="eligAge" min="15" max="60" inputmode="numeric" value="'+esc(p.age||'')+'" placeholder="25"></div>'
+    +'<div class="field" style="margin-bottom:14px"><label for="eligDistrict">'+esc(L.district)+'</label><select id="eligDistrict">'+opt('',L.all,p.district)+DISTRICTS.map(function(d){return opt(d,d+(DISTRICT_BN[d]?' · '+DISTRICT_BN[d]:''),p.district);}).join('')+'</select></div>'
+    +'<div class="elig-preview" id="eligPreview" aria-live="polite"></div>'
+    +'<button type="submit" class="btn primary" style="width:100%">'+esc(L.save_elig)+'</button>'
+    +(filled?'<button type="button" class="btn danger-ghost" id="clearElig" style="width:100%;margin-top:10px">'+esc(L.clear_elig)+'</button>':'')
+    +'</form>';
+  var matchesHtml;
+  if(!filled){
+    matchesHtml='<div class="match-empty"><h3 style="margin:4px 0 0">'+esc(L.matches_empty_h)+'</h3><p>'+esc(L.matches_empty)+'</p>'
+      +'<button type="button" class="btn primary" id="gotoElig">'+esc(L.elig_h)+' ↓</button></div>';
+  }else if(!matches.length){
+    matchesHtml='<p style="color:var(--dim);margin:4px 0 2px">'+esc(L.matches_none)+'</p>';
+  }else{
+    matchesHtml=matches.slice(0,4).map(function(c){
+      return '<div class="match-row">'+logoHtml(c)+'<div class="match-main"><b>'+esc(c.organization||c.title)+'</b>'
+        +'<span>'+esc(c.post_name?L.post+': '+c.post_name:(c.title||''))+'</span></div>'
+        +deadlineBadge(c)
+        +'<button type="button" class="btn small" data-detail="'+esc(c.id)+'">'+esc(L.details)+'</button></div>';
+    }).join('')
+      +(matches.length>4?'<button type="button" class="btn" id="viewEligible" style="width:100%;margin-top:14px">'+esc(L.view_all_eligible)+' ('+num(matches.length)+') →</button>':'');
+  }
+  var trustIcons=[PROF_ICONS.shield,PROF_ICONS.lock,PROF_ICONS.free];
+  var html='<div class="pagehead"><h2>'+esc(L.profile_h)+'</h2><p>'+esc(L.profile_sub)+'</p></div>'
+    +hero+stats
+    +'<div class="authgrid">'
+    +'<div class="panel"><div class="panel-head"><span class="ph-ic">'+profIcon(PROF_ICONS.user)+'</span><div><h3>'+esc(state.user?L.account_h:L.login_h)+'</h3><p>'+esc(L.account_sub)+'</p></div></div>'+authHtml+'</div>'
+    +'<div class="panel" id="eligPanel"><div class="panel-head"><span class="ph-ic">'+profIcon(PROF_ICONS.target)+'</span><div><h3>'+esc(L.elig_h)+'</h3><p>'+esc(L.elig_sub)+'</p></div></div>'+eligHtml+'</div>'
+    +'</div>'
+    +'<div class="panel"><div class="panel-head"><span class="ph-ic">'+profIcon(PROF_ICONS.target)+'</span><div><h3>'+esc(L.matches_h)+'</h3><p>'+esc(L.matches_sub)+'</p></div></div>'+matchesHtml+'</div>'
+    +'<div class="panel"><div class="panel-head"><span class="ph-ic">'+profIcon(PROF_ICONS.shield)+'</span><div><h3>'+esc(L.sec_h)+'</h3></div></div>'
+    +'<div class="trust-grid">'+L.trust.map(function(tr,i){return '<div class="trust-item"><span class="ph-ic">'+profIcon(trustIcons[i],18)+'</span><b>'+esc(tr[0])+'</b><p>'+esc(tr[1])+'</p></div>';}).join('')+'</div></div>';
   document.getElementById('app').innerHTML=html;
   var form=document.getElementById('authForm');
   if(form)form.addEventListener('submit',function(e){e.preventDefault();authAction(false);});
   var su=document.getElementById('signupBtn');if(su)su.addEventListener('click',function(){authAction(true);});
   var gb=document.getElementById('googleBtn');if(gb)gb.addEventListener('click',googleLogin);
+  var eye=document.getElementById('passEye');
+  if(eye)eye.addEventListener('click',function(){
+    var inp=document.getElementById('authPass');
+    var show=inp.type==='password';inp.type=show?'text':'password';
+    eye.setAttribute('aria-label',show?t().hide_pass:t().show_pass);inp.focus();
+  });
   var lo=document.getElementById('logoutBtn');if(lo)lo.addEventListener('click',function(){
     if(state.fbReady)firebase.auth().signOut().then(function(){toast(t().bye);});
   });
+  var curEdu=p.education||'';
+  var ageInp=document.getElementById('eligAge'), distSel=document.getElementById('eligDistrict'), prev=document.getElementById('eligPreview');
+  function updatePreview(){
+    var tmp={education:curEdu,age:ageInp.value,district:distSel.value};
+    if(!tmp.education&&!tmp.age&&!tmp.district){prev.innerHTML='<span>'+esc(t().elig_preview_none)+'</span>';return;}
+    var saved=state.profile;state.profile=tmp;
+    var n=eligibleOpenList().length;state.profile=saved;
+    prev.innerHTML='<b>'+esc(num(n))+'</b><span>'+esc(t().elig_preview(num(n)))+'</span>';
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.edu-pill'),function(btn){
+    btn.addEventListener('click',function(){
+      curEdu=curEdu===btn.getAttribute('data-edu')?'':btn.getAttribute('data-edu');
+      Array.prototype.forEach.call(document.querySelectorAll('.edu-pill'),function(b){
+        var on=b.getAttribute('data-edu')===curEdu;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);
+      });
+      updatePreview();
+    });
+  });
+  ageInp.addEventListener('input',updatePreview);
+  distSel.addEventListener('change',updatePreview);
+  updatePreview();
   document.getElementById('eligForm').addEventListener('submit',function(e){
     e.preventDefault();
-    state.profile={education:document.getElementById('eligEdu').value,age:document.getElementById('eligAge').value,district:document.getElementById('eligDistrict').value};
-    persist();toast(t().elig_saved);
+    state.profile={education:curEdu,age:ageInp.value,district:distSel.value};
+    persist();toast(t().elig_saved);renderProfile();
+  });
+  var clr=document.getElementById('clearElig');
+  if(clr)clr.addEventListener('click',function(){
+    state.profile={education:'',age:'',district:''};state.eligibleOnly=false;
+    persist();toast(t().elig_cleared);renderProfile();
+  });
+  var ve=document.getElementById('viewEligible');
+  if(ve)ve.addEventListener('click',function(){state.eligibleOnly=true;goto('home');});
+  var ge=document.getElementById('gotoElig');
+  if(ge)ge.addEventListener('click',function(){
+    var panel=document.getElementById('eligPanel');
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+    var first=panel.querySelector('.edu-pill');if(first)first.focus({preventScroll:true});
   });
 }
 function authAction(signup){
