@@ -912,6 +912,7 @@ main{padding:22px 0 90px}
 .chip[data-chip="open"] .dot{background:#18a058;animation:dotPulse 1.9s ease-out infinite}
 .chip[data-chip="closing"] .dot{background:#e07b00;animation:dotPulseAmber 1.9s ease-out infinite}
 .chip[data-chip="fee"] .dot{background:#d9a400}
+.chip[data-chip="tech"] .dot{background:#1e6aa8}
 @keyframes dotPulse{0%{box-shadow:0 0 0 0 rgba(24,160,88,.45)}70%{box-shadow:0 0 0 7px rgba(24,160,88,0)}100%{box-shadow:0 0 0 0 rgba(24,160,88,0)}}
 @keyframes dotPulseAmber{0%{box-shadow:0 0 0 0 rgba(224,123,0,.45)}70%{box-shadow:0 0 0 7px rgba(224,123,0,0)}100%{box-shadow:0 0 0 0 rgba(224,123,0,0)}}
 .chip .chip-n{background:var(--surface2);color:var(--dim);border-radius:999px;padding:1px 9px;font-size:.82rem;font-weight:700;line-height:1.5;transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .25s ease,color .25s ease}
@@ -937,7 +938,7 @@ main{padding:22px 0 90px}
 .home-toolbar .spacer{display:none}
 .home-toolbar #resultCount{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:9px 14px;min-height:44px;display:inline-flex;align-items:center}
 .toolbar select,.field select,.field input{font:inherit;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:11px;padding:10px 12px;min-height:44px}
-.filters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:stretch;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
+.filters{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:stretch;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
 .filter-clear{grid-column:1/-1;display:flex;justify-content:center}
 .field{display:flex;flex-direction:column;min-width:0}.field label{display:block;font-size:.85rem;font-weight:600;color:var(--dim);margin-bottom:6px;line-height:1.35}.field select,.field input{margin-top:auto}
 .field select,.field input{width:100%}
@@ -963,6 +964,7 @@ main{padding:22px 0 90px}
 .badge.amber{background:var(--amber-soft);color:var(--amber);border-color:var(--amber)}
 .badge.red{background:var(--danger);color:#fff;border-color:var(--danger)}
 .badge.info{background:var(--info-soft);color:var(--info);border-color:transparent}
+.badge.tech{background:var(--info-soft);color:var(--info);border-color:transparent;font-weight:700}
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;align-items:start;align-content:start}
 .meta>div{background:var(--surface2);border:1px solid var(--border);border-radius:11px;padding:8px 11px;min-height:58px;display:flex;flex-direction:column;justify-content:center;min-width:0}
 .meta>div:only-child,.meta>div:nth-child(3):last-child{grid-column:1/-1}
@@ -1081,8 +1083,7 @@ footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:3px;b
 .authgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 /* ---------- profile ---------- */
 .prof-hero{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(125deg,#062f1c,#0b5d34 58%,#128a4c);color:#fff;padding:26px 26px 22px;margin-bottom:16px;box-shadow:var(--shadow-lg)}
-.prof-hero::before{content:"";position:absolute;right:-130px;top:50%;width:430px;height:430px;transform:translateY(-50%);border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 52px,rgba(255,255,255,.13) 52px 53.5px);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 72%);mask-image:radial-gradient(circle,#000 30%,transparent 72%);pointer-events:none}
-.prof-hero::after{content:"";position:absolute;right:64px;top:50%;width:11px;height:11px;margin-top:-5px;border-radius:50%;background:#f2c94c;box-shadow:0 0 0 6px rgba(242,201,76,.28),0 0 22px rgba(242,201,76,.85);pointer-events:none}
+.prof-hero::before{content:"";position:absolute;right:-190px;top:50%;width:430px;height:430px;transform:translateY(-50%);border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 52px,rgba(255,255,255,.06) 52px 53.5px);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 72%);mask-image:radial-gradient(circle,#000 30%,transparent 72%);pointer-events:none}
 .prof-hero-in{position:relative;z-index:1;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .prof-ava{position:relative;width:82px;height:82px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:2.1rem;font-weight:700;color:#073d22;background:linear-gradient(145deg,#fdf6d8,#f2c94c);box-shadow:0 0 0 4px rgba(255,255,255,.28),0 14px 30px rgba(2,32,18,.4)}
 .prof-ava .sync-dot{position:absolute;right:2px;bottom:4px;width:17px;height:17px;border-radius:50%;border:3px solid #0b5d34;background:#9db3a4}
@@ -1093,9 +1094,10 @@ footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:3px;b
 .prof-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
 .prof-chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:600;line-height:1.4}
 .prof-chip.gold{background:rgba(242,201,76,.2);border-color:rgba(242,201,76,.55)}
-.prof-ring{flex:none;text-align:center}
+.prof-ring{flex:none;text-align:center;background:rgba(2,32,18,.42);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:14px 16px 12px;min-width:128px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 14px 30px rgba(2,32,18,.28);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .prof-ring svg{display:block;margin:0 auto}
-.prof-ring span{display:block;font-size:.78rem;font-weight:600;opacity:.92;margin-top:2px;max-width:104px;line-height:1.35}
+.prof-ring text{font-family:inherit;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.prof-ring span{display:block;font-size:.78rem;font-weight:600;color:rgba(255,255,255,.92);margin-top:7px;max-width:116px;line-height:1.35}
 .prof-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
 .prof-stat{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:17px 18px;box-shadow:var(--shadow);text-align:left;color:var(--text);display:flex;flex-direction:column;gap:2px;min-width:0;transition:transform .24s cubic-bezier(.22,1,.36,1),border-color .24s ease,box-shadow .24s ease}
 @media(hover:hover){.prof-stat:hover{transform:translateY(-3px);border-color:var(--accent2);box-shadow:var(--shadow-lg)}}
@@ -1149,7 +1151,7 @@ footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:3px;b
 .trust-item b{display:block;margin-bottom:3px}
 .trust-item p{margin:0;color:var(--dim);font-size:.92rem;line-height:1.5}
 @media(max-width:900px){.prof-stats{grid-template-columns:1fr 1fr}.trust-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.prof-hero{padding:22px 18px 19px}.prof-hero::after{display:none}.prof-ava{width:68px;height:68px;font-size:1.7rem}.prof-ring{margin-left:auto}.edu-pills{grid-template-columns:repeat(2,1fr)}.match-row{flex-wrap:wrap}.match-row .btn{flex:1}}
+@media(max-width:560px){.prof-hero{padding:22px 18px 19px}.prof-ava{width:68px;height:68px;font-size:1.7rem}.prof-ring{margin-left:auto;padding:12px 13px 10px;min-width:118px}.edu-pills{grid-template-columns:repeat(2,1fr)}.match-row{flex-wrap:wrap}.match-row .btn{flex:1}}
 @media(prefers-reduced-motion:reduce){.prof-stat,.edu-pill{transition:none}}
 
 .note{background:var(--info-soft);border-radius:12px;padding:12px 14px;color:var(--text);font-size:.94rem}
@@ -1356,13 +1358,14 @@ footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:3px;b
  .tl-actions .btn{padding-inline:6px;font-size:.92rem}
 }
 @media(max-width:1024px){nav.tabs{display:none}}
-@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.authgrid{grid-template-columns:1fr}}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.filters .field:nth-child(5){grid-column:1/-1}.authgrid{grid-template-columns:1fr}}
 @media(max-width:640px){
  .wrap{padding:0 14px}
  .grid{grid-template-columns:1fr;gap:14px}.filters{grid-template-columns:1fr}
  .card{padding:16px}
  .home-chips{display:grid;grid-template-columns:1fr 1fr;width:100%}
  .home-chips .chip{justify-content:center;width:100%;height:100%;min-height:52px;padding-inline:8px;gap:6px;font-size:.95rem}.home-chips .chip-n{padding-inline:7px}
+ .home-chips .chip:last-child{grid-column:1/-1}
  .home-toolbar{width:100%}
  .home-toolbar select{flex:1 1 150px;min-width:0}
  .home-toolbar #resultCount{justify-content:center}
@@ -1523,10 +1526,10 @@ var STR = {
 bn:{tag:"সরকারি চাকরির সব Circular, Deadline ও Exam Date — Official Source থেকে, এক জায়গায়।",home:"Home",basket:"Basket",tracking:"Tracking",timeline:"Timeline",orgs:"Organisations",profile:"Profile",about:"About",login:"Login",logout:"Logout",
 hero_h:"সরকারি চাকরির Circular, এক Radar-এ",hero_p:"বাংলাদেশের সব সরকারি চাকরির নিয়োগ বিজ্ঞপ্তি (Govt Job Circulars) — Deadline, Fee, Grade, Exam Date আর Official Apply Link, সব এক জায়গায়। Login ছাড়াই সব দেখা যাবে; Login করলে তোমার Tracking সব Device-এ Sync থাকবে।",
 st_circ:"টা Circular track হচ্ছে",st_open:"টা Open আছে",st_closing:"টা 7 দিনে Closing",st_orgs:"টা Organisation",
-search_ph:"Organisation, Post বা Keyword খুঁজো…",latest:"Latest Circulars",latest_sub:"যেগুলোর Deadline কাছে, সেগুলো আগে। Search আর Filter দিয়ে তোমার Post খুঁজে নাও।",
-chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee জানা আছে",
+search_ph:"Organisation, Post বা Keyword খুঁজো…",latest:"Latest Circulars",latest_sub:"যেগুলোর Deadline কাছে, সেগুলো আগে। Technical Post খুঁজতে উপরের Technical chip বা Filters-এর Post Type ব্যবহার করো।",
+chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee জানা আছে",chip_tech:"Technical Post",
 sort_deadline:"Sort: Deadline অনুযায়ী",sort_newest:"Sort: Newest First",sort_fee_low:"Sort: Fee Low to High",sort_fee_high:"Sort: Fee High to Low",
-filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear All Filters",popular:"জনপ্রিয় Search:",show_more:function(n){return "আরও "+n+"টা Circular দেখাও";},showing:function(a,b){return a+" / "+b+"টা Circular দেখাচ্ছে";},basket_view:"Basket দেখো",tracking_view:"Tracking দেখো",back_top:"উপরে যাও",new_badge:"নতুন",no_match_h:"কিছু পাওয়া যায়নি",clear_search:"Search মুছো",search_mini:"Circular খুঁজো…",
+filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",f_type:"পদের ধরন (Post Type)",type_all_tech:"সব Technical Post",type_engineering:"প্রকৌশলী (Engineering)",type_it:"আইটি ও কম্পিউটার (IT)",type_technician:"টেকনিশিয়ান ও কারিগরি",type_health:"স্বাস্থ্য ও মেডিকেল",type_maritime:"নৌ ও পরিবহন কারিগরি",ts_engineering:"প্রকৌশলী",ts_it:"আইটি ও কম্পিউটার",ts_technician:"টেকনিশিয়ান",ts_health:"স্বাস্থ্য ও মেডিকেল",ts_maritime:"নৌ কারিগরি",all:"All",clear:"Clear All Filters",popular:"জনপ্রিয় Search:",show_more:function(n){return "আরও "+n+"টা Circular দেখাও";},showing:function(a,b){return a+" / "+b+"টা Circular দেখাচ্ছে";},basket_view:"Basket দেখো",tracking_view:"Tracking দেখো",back_top:"উপরে যাও",new_badge:"নতুন",no_match_h:"কিছু পাওয়া যায়নি",clear_search:"Search মুছো",search_mini:"Circular খুঁজো…",
 fee_100:"৳100 পর্যন্ত",fee_200:"৳101 – ৳200",fee_500:"৳201 – ৳500",fee_500plus:"৳500+",
 results:function(n){return n+"টা Circular পাওয়া গেছে";},no_match:"কোনো Circular মিলছে না — Filter কমিয়ে আবার চেষ্টা করো।",
 details:"Details",apply_now:"Apply Now",closed:"Closed",notice_exam:"Exam Notice",notice_app:"Appointment Notification",
@@ -1620,10 +1623,10 @@ generic:["Apply Link-এ গিয়ে Online Form পূরণ করো।",
 en:{tag:"Every government job circular, deadline and exam date — from official sources, in one place.",home:"Home",basket:"Basket",tracking:"Tracking",timeline:"Timeline",orgs:"Organisations",profile:"Profile",about:"About",login:"Login",logout:"Logout",
 hero_h:"Government job circulars, on one radar",hero_p:"Deadline, fee, grade and the official apply link — all in one place. Browse without logging in; log in to sync your tracking across devices.",
 st_circ:"circulars tracked",st_open:"open now",st_closing:"closing in 7 days",st_orgs:"organisations",
-search_ph:"Search organisation, post or keyword…",latest:"Latest Circulars",latest_sub:"Soonest deadlines first. Use search and filters to find your post.",
-chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee known",
+search_ph:"Search organisation, post or keyword…",latest:"Latest Circulars",latest_sub:"Soonest deadlines first. For technical posts, use the Technical chip above or the Post Type filter.",
+chip_all:"All",chip_open:"Open Now",chip_closing:"Closing Soon",chip_fee:"Fee known",chip_tech:"Technical Posts",
 sort_deadline:"Sort: by deadline",sort_newest:"Sort: newest first",sort_fee_low:"Sort: fee low to high",sort_fee_high:"Sort: fee high to low",
-filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",all:"All",clear:"Clear all filters",popular:"Popular:",show_more:function(n){return "Show "+n+" more circulars";},showing:function(a,b){return "Showing "+a+" of "+b+" circulars";},basket_view:"View Basket",tracking_view:"View Tracking",back_top:"Back to top",new_badge:"New",no_match_h:"Nothing found",clear_search:"Clear search",search_mini:"Search circulars…",
+filters:"Filters",f_org:"Organisation",f_grade:"Grade",f_edu:"Education",f_fee:"Fee Range",f_type:"Post Type",type_all_tech:"All Technical Posts",type_engineering:"Engineering",type_it:"IT & Computer",type_technician:"Technician & Technical",type_health:"Health & Medical",type_maritime:"Maritime & Transport Technical",ts_engineering:"Engineering",ts_it:"IT & Computer",ts_technician:"Technician",ts_health:"Health & Medical",ts_maritime:"Maritime",all:"All",clear:"Clear all filters",popular:"Popular:",show_more:function(n){return "Show "+n+" more circulars";},showing:function(a,b){return "Showing "+a+" of "+b+" circulars";},basket_view:"View Basket",tracking_view:"View Tracking",back_top:"Back to top",new_badge:"New",no_match_h:"Nothing found",clear_search:"Clear search",search_mini:"Search circulars…",
 fee_100:"Up to ৳100",fee_200:"৳101 – ৳200",fee_500:"৳201 – ৳500",fee_500plus:"৳500+",
 results:function(n){return n+" circulars found";},no_match:"No circulars match — try fewer filters.",
 details:"Details",apply_now:"Apply Now",closed:"Closed",notice_exam:"Exam Notice",notice_app:"Appointment Notification",
@@ -1720,7 +1723,7 @@ function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 var state = {
   lang: (function(){try{return localStorage.getItem('nr-lang')||'bn';}catch(e){return 'bn';}})(),
   page: 'home', search:'', chip:'all', sort:'deadline',
-  fOrg:'all', fGrade:'all', fEdu:'all', fFee:'all', eligibleOnly:false, showFilters:false,
+  fOrg:'all', fGrade:'all', fEdu:'all', fFee:'all', fType:'all', eligibleOnly:false, showFilters:false,
   trackFilter:'all', tlFilter:'all', tlOrg:'all', homeLimit:12,
   basket: lsGet('nr-basket',[]), tracked: lsGet('nr-tracked',{}),
   profile: lsGet('nr-profile',{education:'',age:'',district:''}),
@@ -1824,7 +1827,7 @@ function toast(msg,actLabel,actPage){
   toastTimer=setTimeout(function(){slot.innerHTML='';},actLabel?4600:2600);
 }
 function clearAllFilters(){
-  state.fOrg=state.fGrade=state.fEdu=state.fFee='all';state.chip='all';state.search='';
+  state.fOrg=state.fGrade=state.fEdu=state.fFee=state.fType='all';state.chip='all';state.search='';
   state.eligibleOnly=false;state.homeLimit=12;render();
 }
 function scrollToList(){
@@ -1966,7 +1969,7 @@ function renderHero(){
   if(state.page!=='home'){slot.innerHTML='';return;}
   var open=CIRCULARS.filter(isOpen).length;
   var closing=CIRCULARS.filter(function(c){var d=daysUntil(c.deadline);return isOpen(c)&&d!==null&&d<=7;}).length;
-  var quick=['BPSC','সহকারী পরিচালক','কম্পিউটার','অফিস সহকারী','SSC','HSC'];
+  var quick=['Technical','প্রকৌশলী','টেকনিশিয়ান','কম্পিউটার','সহকারী পরিচালক','অফিস সহকারী','SSC','HSC'];
   slot.innerHTML='<section class="hero"><div class="wrap"><h1>'+esc(t().hero_h)+'</h1><p>'+esc(t().hero_p)+'</p>'
     +'<div class="stats">'
     +'<button type="button" class="stat" data-stat="all"><b>'+num(CIRCULARS.length)+'</b><span>'+esc(t().st_circ)+'</span></button>'
@@ -1998,16 +2001,49 @@ function renderHero(){
 function normSearch(s){
   return String(s||'').toLowerCase().replace(/[০-৯]/g,function(d){return String('০১২৩৪৫৬৭৮৯'.indexOf(d));});
 }
+/* ---------- technical post categories ---------- */
+var TECH_CATS=[
+ ['engineering',/প্রকৌশলী|প্রকৌশল|engineer|engineering|স্থপতি|architect|সার্ভেয়ার|surveyor|ড্রাফটসম্যান|draftsman/i],
+ ['it',/কম্পিউটার|computer|প্রোগ্রামার|programmer|আইটি|\bit\b|software|সফটওয়্যার|data entry|ডাটা এন্ট্রি|মুদ্রাক্ষরিক|typist|stenographer|সাঁট-মুদ্রাক্ষরিক|network|নেটওয়ার্ক|system analyst|সিস্টেম অ্যানালিস্ট/i],
+ ['technician',/টেকনিশিয়ান|technician|টেকনোলজিস্ট|technologist|কারিগরি|technical|মেকানিক|mechanic|ইলেকট্রিশিয়ান|electrician|ওয়েল্ডার|welder|ফিটার|fitter|মেশিন অপারেটর|machine operator|ল্যাব সহকারী|lab assistant|কারিগর|artisan/i],
+ ['health',/স্বাস্থ্য|health|নার্স|nurse|মেডিকেল|medical|ফার্মাসিস্ট|pharmacist|এনেসথেসিওলজিস্ট|anesthesiologist|বায়োকেমিস্ট|biochemist|সাইকিয়াট্রিস্ট|সাইকি|psychiatrist|চিকিৎসক|মিডওয়াইফ|midwife|প্যারামেডিক|paramedic/i],
+ ['maritime',/নৌ-কারিগরি|nautical|lascar|লস্কর|class master|মেরিন|marine|নাবিক|seaman/i]
+];
+function techCats(c){
+  var hay=((c.post_name||'')+' '+(c.title||'')+' '+(c.organization||''));
+  var cats=[];
+  TECH_CATS.forEach(function(pair){if(pair[1].test(hay))cats.push(pair[0]);});
+  /* Some circulars name their technical posts only in the summary note (e.g. BIWTC nautical/master/lascar). */
+  if(cats.indexOf('maritime')<0&&/nautical|lascar|class master/i.test(c.decoder_note||''))cats.push('maritime');
+  return cats;
+}
+function isTechnical(c){return techCats(c).length>0;}
+var TECH_TERMS={
+  engineering:'technical কারিগরি engineering engineer প্রকৌশলী প্রকৌশল উপসহকারী প্রকৌশলী সহকারী প্রকৌশলী sub-assistant diploma ডিপ্লোমা',
+  it:'technical কারিগরি it computer কম্পিউটার programmer প্রোগ্রামার আইটি computer operator কম্পিউটার অপারেটর typist মুদ্রাক্ষরিক',
+  technician:'technical কারিগরি technician টেকনিশিয়ান technologist টেকনোলজিস্ট diploma ডিপ্লোমা',
+  health:'technical কারিগরি health স্বাস্থ্য medical মেডিকেল nurse নার্স',
+  maritime:'technical কারিগরি maritime নৌ nautical lascar master marine মেরিন'
+};
+function techTerms(c){return techCats(c).map(function(k){return TECH_TERMS[k]||'';}).join(' ');}
+function techBadge(c){
+  var cats=techCats(c);
+  if(!cats.length)return '';
+  return '<span class="badge tech">\u2699 '+esc(cats.map(function(k){return t()['ts_'+k];}).join(' \u00b7 '))+'</span>';
+}
 function filtered(){
   var words=normSearch(state.search).split(/\s+/).filter(Boolean);
   var list=CIRCULARS.filter(function(c){
     if(words.length){
-      var hay=normSearch((c.organization||'')+' '+(c.post_name||'')+' '+(c.title||'')+' '+(c.grade||'')+' '+(c.min_education||'')+' '+(c.districts||'')+' '+(c.apply_method||''));
+      var hay=normSearch((c.organization||'')+' '+(c.post_name||'')+' '+(c.title||'')+' '+(c.grade||'')+' '+(c.min_education||'')+' '+(c.districts||'')+' '+(c.apply_method||'')+' '+techTerms(c));
       for(var wi=0;wi<words.length;wi++)if(hay.indexOf(words[wi])<0)return false;
     }
     if(state.chip==='open'&&!isOpen(c))return false;
     if(state.chip==='closing'){var d=daysUntil(c.deadline);if(!(isOpen(c)&&d!==null&&d<=7))return false;}
     if(state.chip==='fee'&&c.fee_bdt==null)return false;
+    if(state.chip==='tech'&&!isTechnical(c))return false;
+    if(state.fType==='tech'&&!isTechnical(c))return false;
+    if(state.fType!=='all'&&state.fType!=='tech'&&techCats(c).indexOf(state.fType)<0)return false;
     if(state.fOrg!=='all'&&c.organization!==state.fOrg)return false;
     if(state.fGrade!=='all'&&String(gradeNum(c.grade))!==state.fGrade)return false;
     if(state.fEdu!=='all'&&c.min_education!==state.fEdu)return false;
@@ -2038,6 +2074,7 @@ function cardHtml(c){
   if(nk)badges+='<span class="badge info">'+esc(nk==='exam'?t().notice_exam:t().notice_app)+'</span>';
   badges+=deadlineBadge(c);
   if(c.grade)badges+='<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>';
+  badges+=techBadge(c);
   if(elig==='yes')badges+='<span class="badge green">'+esc(t().eligible_yes)+'</span>';
   if(elig==='no')badges+='<span class="badge amber">'+esc(t().eligible_no)+'</span>';
   var meta='';
@@ -2088,23 +2125,29 @@ function renderHome(){
     all:CIRCULARS.length,
     open:CIRCULARS.filter(isOpen).length,
     closing:CIRCULARS.filter(function(c){var d=daysUntil(c.deadline);return isOpen(c)&&d!==null&&d<=7;}).length,
-    fee:CIRCULARS.filter(function(c){return c.fee_bdt!=null;}).length
+    fee:CIRCULARS.filter(function(c){return c.fee_bdt!=null;}).length,
+    tech:CIRCULARS.filter(isTechnical).length
   };
-  var chips=[['all',t().chip_all],['open',t().chip_open],['closing',t().chip_closing],['fee',t().chip_fee]];
+  var typeCounts={tech:chipCounts.tech};
+  ['engineering','it','technician','health','maritime'].forEach(function(k){
+    typeCounts[k]=CIRCULARS.filter(function(c){return techCats(c).indexOf(k)>=0;}).length;
+  });
+  var chips=[['all',t().chip_all],['open',t().chip_open],['tech',t().chip_tech],['closing',t().chip_closing],['fee',t().chip_fee]];
   var html='<div class="pagehead home-head"><h2>'+esc(t().latest)+'</h2><p>'+esc(t().latest_sub)+'</p></div>'
     +'<div class="chips home-chips">'+chips.map(function(ch){return '<button type="button" class="chip '+(state.chip===ch[0]?'on':'')+'" data-chip="'+ch[0]+'" aria-pressed="'+(state.chip===ch[0])+'"><span class="dot" aria-hidden="true"></span>'+esc(ch[1])+'<span class="chip-n">'+num(chipCounts[ch[0]])+'</span></button>';}).join('')+'</div>'
     +'<div class="toolbar home-toolbar"><select id="sortSel" aria-label="Sort">'
     +opt('deadline',t().sort_deadline,state.sort)+opt('newest',t().sort_newest,state.sort)+opt('fee_low',t().sort_fee_low,state.sort)+opt('fee_high',t().sort_fee_high,state.sort)
     +'</select><button type="button" class="btn small" id="filterToggle" aria-expanded="'+state.showFilters+'">⚙ '+esc(t().filters)
-    +((state.fOrg!=='all')+(state.fGrade!=='all')+(state.fEdu!=='all')+(state.fFee!=='all')>0
-      ?' <span class="fcount">'+num((state.fOrg!=='all')+(state.fGrade!=='all')+(state.fEdu!=='all')+(state.fFee!=='all'))+'</span>':'')
+    +((state.fOrg!=='all')+(state.fGrade!=='all')+(state.fEdu!=='all')+(state.fFee!=='all')+(state.fType!=='all')>0
+      ?' <span class="fcount">'+num((state.fOrg!=='all')+(state.fGrade!=='all')+(state.fEdu!=='all')+(state.fFee!=='all')+(state.fType!=='all'))+'</span>':'')
     +'</button>'
-    +((state.search||state.chip!=='all'||state.eligibleOnly||state.fOrg!=='all'||state.fGrade!=='all'||state.fEdu!=='all'||state.fFee!=='all')
+    +((state.search||state.chip!=='all'||state.eligibleOnly||state.fOrg!=='all'||state.fGrade!=='all'||state.fEdu!=='all'||state.fFee!=='all'||state.fType!=='all')
       ?'<button type="button" class="btn small" data-clear-all>✕ '+esc(t().clear)+'</button>':'')
     +'<label class="row" style="gap:7px;font-weight:600"><input type="checkbox" id="eligOnly" '+(state.eligibleOnly?'checked':'')+' style="width:20px;height:20px"> '+esc(t().eligible_only)+'</label>'
     +'<span class="spacer"></span><span id="resultCount" style="color:var(--dim);font-weight:600"></span></div>';
   if(state.showFilters){
     html+='<div class="filters">'
+      +'<div class="field"><label>'+esc(t().f_type)+'</label><select id="fType">'+opt('all',t().all,state.fType)+opt('tech',t().type_all_tech+' ('+num(typeCounts.tech)+')',state.fType)+['engineering','it','technician','health','maritime'].map(function(k){return opt(k,t()['type_'+k]+' ('+num(typeCounts[k])+')',state.fType);}).join('')+'</select></div>'
       +'<div class="field"><label>'+esc(t().f_org)+'</label><select id="fOrg">'+opt('all',t().all,state.fOrg)+orgNames.map(function(o){return opt(o,o,state.fOrg);}).join('')+'</select></div>'
       +'<div class="field"><label>'+esc(t().f_grade)+'</label><select id="fGrade">'+opt('all',t().all,state.fGrade)+grades.map(function(g){return opt(String(g),t().grade+'-'+num(g),state.fGrade);}).join('')+'</select></div>'
       +'<div class="field"><label>'+esc(t().f_edu)+'</label><select id="fEdu">'+opt('all',t().all,state.fEdu)+['SSC','HSC','Honours','Masters'].map(function(e){return opt(e,e,state.fEdu);}).join('')+'</select></div>'
@@ -2117,7 +2160,7 @@ function renderHome(){
   document.getElementById('sortSel').addEventListener('change',function(e){state.sort=e.target.value;state.homeLimit=12;renderHomeList();});
   document.getElementById('filterToggle').addEventListener('click',function(){state.showFilters=!state.showFilters;renderHome();});
   document.getElementById('eligOnly').addEventListener('change',function(e){state.eligibleOnly=e.target.checked;state.homeLimit=12;renderHomeList();});
-  [['fOrg','fOrg'],['fGrade','fGrade'],['fEdu','fEdu'],['fFee','fFee']].forEach(function(pair){
+  [['fType','fType'],['fOrg','fOrg'],['fGrade','fGrade'],['fEdu','fEdu'],['fFee','fFee']].forEach(function(pair){
     var el=document.getElementById(pair[0]);if(el)el.addEventListener('change',function(e){state[pair[1]]=e.target.value;state.homeLimit=12;renderHome();});
   });
   var cf=document.getElementById('clearFilters');
@@ -2145,7 +2188,7 @@ function openDetail(id){
     +'<div class="row"><div class="card-top" style="flex:1;min-width:0">'+logoHtml(c)+'<div style="min-width:0"><div class="org" style="font-size:1.2rem">'+esc(c.organization||c.title)+'</div>'
     +(c.post_name?'<div class="post">'+esc(t().post)+': '+esc(c.post_name)+'</div>':'')+'</div></div>'
     +'<button type="button" class="iconbtn" id="modalClose" aria-label="'+esc(t().close)+'">✕</button></div>'
-    +'<div class="badges" style="margin-top:12px">'+(nk?'<span class="badge info">'+esc(nk==='exam'?t().notice_exam:t().notice_app)+'</span>':'')+deadlineBadge(c)+(c.grade?'<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>':'')+'</div>'
+    +'<div class="badges" style="margin-top:12px">'+(nk?'<span class="badge info">'+esc(nk==='exam'?t().notice_exam:t().notice_app)+'</span>':'')+deadlineBadge(c)+(c.grade?'<span class="badge">'+esc(t().grade)+': '+esc(c.grade)+'</span>':'')+techBadge(c)+'</div>'
     +'<div style="margin-top:14px">'+feeChip(c)+'</div>'
     +'<div class="kv">'
     +kv(t().deadline,c.deadline?fmtDate(c.deadline):null)
@@ -2557,16 +2600,17 @@ function renderProfile(){
   if(p.education)chips+='<span class="prof-chip">'+esc(L.education)+': '+esc(p.education)+'</span>';
   if(p.age)chips+='<span class="prof-chip">'+esc(L.age.replace(/^তোমার |^Your /,''))+': '+esc(num(p.age))+'</span>';
   if(p.district)chips+='<span class="prof-chip">'+esc(p.district+(DISTRICT_BN[p.district]&&state.lang==='bn'?' · '+DISTRICT_BN[p.district]:''))+'</span>';
-  var circ=2*Math.PI*30, off=circ*(1-pct/100);
+  var circ=2*Math.PI*33, off=circ*(1-pct/100);
   var hero='<section class="prof-hero"><div class="prof-hero-in">'
     +'<div class="prof-ava" aria-hidden="true">'+esc(initial)+'<span class="sync-dot'+(state.user?' on':'')+'"></span></div>'
     +'<div class="prof-id"><h2>'+esc(state.user?name:L.prof_guest)+'</h2>'
     +'<p class="prof-sub">'+esc(state.user?(state.user.email||''):L.prof_guest_sub)+'</p>'
     +'<div class="prof-chips">'+chips+'</div></div>'
-    +'<div class="prof-ring"><svg width="76" height="76" viewBox="0 0 76 76" role="img" aria-label="'+esc(L.prof_complete)+' '+num(pct)+'%">'
-    +'<circle cx="38" cy="38" r="30" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="7"/>'
-    +'<circle cx="38" cy="38" r="30" fill="none" stroke="#f2c94c" stroke-width="7" stroke-linecap="round" stroke-dasharray="'+circ.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'" transform="rotate(-90 38 38)"/>'
-    +'<text x="38" y="44" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">'+num(pct)+'%</text></svg>'
+    +'<div class="prof-ring"><svg width="84" height="84" viewBox="0 0 84 84" role="img" aria-label="'+esc(L.prof_complete)+' '+num(pct)+'%">'
+    +'<circle cx="42" cy="42" r="29" fill="rgba(2,28,16,.72)" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+    +'<circle cx="42" cy="42" r="33" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="6"/>'
+    +(pct>0?'<circle cx="42" cy="42" r="33" fill="none" stroke="#e8c15a" stroke-width="6" stroke-linecap="round" stroke-dasharray="'+circ.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'" transform="rotate(-90 42 42)"/>':'')
+    +'<text x="42" y="49" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">'+num(pct)+'%</text></svg>'
     +'<span>'+esc(pct===100?L.prof_complete:L.prof_fill)+'</span></div>'
     +'</div></section>';
   function stat(icon,value,label,page,go){
