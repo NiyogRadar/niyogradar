@@ -1,9 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://niyogradar.github.io/niyogradar/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://niyogradar.github.io/niyogradar/#basket</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://niyogradar.github.io/niyogradar/#tracking</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://niyogradar.github.io/niyogradar/#timeline</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://niyogradar.github.io/niyogradar/#orgs</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://niyogradar.github.io/niyogradar/#about</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/govt-job-circulars/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/closing-soon/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/about/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/faq/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/nsi-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/barishal-divisional-commissioner-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-inland-water-transport-corporation-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/civil-surgeon-sylhet-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-police-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-bank-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/customs-sylhet-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/postmaster-general-dhaka-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/health-engineering-department-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/directorate-madrasa-education-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-bureau-statistics-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/civil-surgeon-jashore-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/jashore-dc-office-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/khagrachhari-dc-office-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-water-development-board-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/geological-survey-bangladesh-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/baccp-bangladesh-army-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/ministry-religious-affairs-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-rice-research-institute-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/ministry-of-land-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/lged-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/eastern-refinery-limited-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bitac-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/feni-dc-office-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/customs-intelligence-investigation-directorate-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-inland-water-transport-authority-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-public-service-commission-job-circular-2026/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://niyogradar.github.io/niyogradar/circular/bangladesh-public-service-commission-job-circular-2026-76/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
