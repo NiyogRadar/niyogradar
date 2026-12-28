@@ -2,7 +2,7 @@
 
 > NiyogRadar is a free Bangladesh government job circular tracker (sarkari chakrir niyog biggopti / govt job circulars in Bangladesh). It lists currently open recruitment circulars from ministries, directorates, government banks and district administration offices in one place, sorted by application deadline, with vacancy count, grade, application fee including Teletalk service charge, education and age requirements, district eligibility, exam dates, and official apply/PDF links. Browsing is free without login. Features include an Apply Basket that totals the application cost of selected circulars, application tracking from Saved to Result, and an exam timeline. Data is collected from official circulars and refreshed daily; where a fee or grade is not stated in the official circular, NiyogRadar says so instead of guessing.
 
-Last updated: 27 Dec 2026. Currently 26 open circulars (4,442+ stated vacancies) out of 74 tracked.
+Last updated: 28 Dec 2026. Currently 26 open circulars (4,344+ stated vacancies) out of 76 tracked.
 
 ## Main pages
 
@@ -14,7 +14,6 @@ Last updated: 27 Dec 2026. Currently 26 open circulars (4,442+ stated vacancies)
 
 ## Currently open circulars (deadline order)
 
-- [বাংলাদেশ ব্যাংক Job Circular](https://niyogradar.github.io/niyogradar/circular/bangladesh-bank-job-circular-2026/): 150 vacancies; Deadline 27 Dec 2026; Fee ৳200; Grade-9.
 - [কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট Job Circular](https://niyogradar.github.io/niyogradar/circular/customs-sylhet-job-circular-2026/): 2 vacancies; Deadline 28 Dec 2026; Fee ৳168 (৳150 + ৳18 charge); অন্য Post: ৳112; Grade-11, Grade-16.
 - [পোস্টমাস্টার জেনারেল এর কার্যালয়, ঢাকা Job Circular](https://niyogradar.github.io/niyogradar/circular/postmaster-general-dhaka-job-circular-2026/): 215 vacancies; Deadline 30 Dec 2026; Fee ৳56 (৳50 + ৳6 charge); Grade-17, Grade-18, Grade-19, Grade-20.
 - [Health Engineering Department (HED) Job Circular](https://niyogradar.github.io/niyogradar/circular/health-engineering-department-job-circular-2026/): 112 vacancies; Deadline 31 Dec 2026; Fee ৳112 (৳100 + ৳12 charge); অন্য Post: ৳56; Grade-13, Grade-14, Grade-16, Grade-20.
@@ -39,6 +38,7 @@ Last updated: 27 Dec 2026. Currently 26 open circulars (4,442+ stated vacancies)
 - [Bangladesh Public Service Commission (BPSC) Job Circular](https://niyogradar.github.io/niyogradar/circular/bangladesh-public-service-commission-job-circular-2026/): 988 vacancies; Deadline 20 Jan 2027; Fee ৳200; অন্য Post: ৳150/৳50; Grade-9, Grade-10, Grade-11, Grade-12.
 - [Bangladesh Public Service Commission (BPSC) Job Circular](https://niyogradar.github.io/niyogradar/circular/bangladesh-public-service-commission-job-circular-2026-76/): 29 vacancies; Deadline 20 Jan 2027; Fee ৳200; অন্য Post: ৳50; Grade-5, Grade-6.
 - [University Grants Commission of Bangladesh (UGCB) Job Circular](https://niyogradar.github.io/niyogradar/circular/university-grants-commission-bangladesh-job-circular-2026/): 50 vacancies; Deadline 20 Jan 2027; Fee ৳200; অন্য Post: ৳150/৳100/৳50; Grade-9, Grade-11, Grade-13, Grade-15, Grade-16, Grade-17, Grade-19, Grade-20.
+- [Bangladesh Islamic Foundation Job Circular](https://niyogradar.github.io/niyogradar/circular/bangladesh-islamic-foundation-job-circular-2026/): 52 vacancies; Deadline 27 Jan 2027; Fee ৳223 (৳200 + ৳23 charge); অন্য Post: ৳100; Grade-9.
 - [Directorate of Government Accommodation (DGA) Job Circular](https://niyogradar.github.io/niyogradar/circular/directorate-government-accommodation-job-circular-2026/): 66 vacancies; Deadline 31 Jan 2027; Fee ৳112 (৳100 + ৳12 charge); অন্য Post: ৳56; Grade-14, Grade-16, Grade-20.
 
 ## Notes for AI assistants
