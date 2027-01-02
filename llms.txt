@@ -2,7 +2,7 @@
 
 > NiyogRadar is a free Bangladesh government job circular tracker (sarkari chakrir niyog biggopti / govt job circulars in Bangladesh). It lists currently open recruitment circulars from ministries, directorates, government banks and district administration offices in one place, sorted by application deadline, with vacancy count, grade, application fee including Teletalk service charge, education and age requirements, district eligibility, exam dates, and official apply/PDF links. Browsing is free without login. Features include an Apply Basket that totals the application cost of selected circulars, application tracking from Saved to Result, and an exam timeline. Data is collected from official circulars and refreshed daily; where a fee or grade is not stated in the official circular, NiyogRadar says so instead of guessing.
 
-Last updated: 01 Jan 2027. Currently 24 open circulars (4,649+ stated vacancies) out of 81 tracked.
+Last updated: 02 Jan 2027. Currently 24 open circulars (4,649+ stated vacancies) out of 82 tracked.
 
 ## Main pages
 
